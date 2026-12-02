@@ -1,0 +1,17 @@
+{
+ "Base/Buttons/Button1/Text": "通報する",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/Reason/Check1/Label": "スパム/宣伝目的のため",
+ "Base/Reason/Check2/Label": "交際/出会い目的のため",
+ "Base/Reason/Check3/Label": "迷惑行為/攻撃的のため",
+ "Base/Reason/Check4/Label": "その他",
+ "Base/Reason/ReasonText": "通報する理由を選んでください。",
+ "Base/Text/Label": "発言の内容",
+ "Base/Text/Message": "発言内容は最大４０文字入る４５６７８９０１２３４５６７８９０１２３４５６７８９０",
+ "Base/Time/Label": "発言した時刻",
+ "Base/Time/Time": "XXXX/XX/XX",
+ "Base/Title/SubTitleText": "- REPORT -",
+ "Base/Title/TitleText": "メッセージの通報",
+ "Base/User/Label": "発言したユーザー",
+ "Base/User/Name": "ユーザー名６７８９０"
+}

@@ -1,0 +1,14 @@
+{
+ "01/Player1/Team/Text": "攻撃チーム",
+ "01/Player1/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "01/Player2/Team/Text": "防衛チーム",
+ "01/Player2/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "01/ReplayBtn/Title": "リプレイ",
+ "02/Player1/Team/Text": "攻撃チーム",
+ "02/Player1/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "02/Player2/Team/Text": "防衛チーム",
+ "02/Player2/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "02/ReplayBtn/Title": "リプレイ",
+ "PointBtn/Title": "ポイント内訳",
+ "Title": "1戦目"
+}

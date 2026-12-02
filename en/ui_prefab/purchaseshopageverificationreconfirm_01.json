@@ -1,0 +1,9 @@
+{
+ "Base/Ago": "2017年 12月 生まれ",
+ "Base/BottomWarning/Text": "一度登録した生年月は変更できません。",
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button3/Text": "キャンセル",
+ "Base/Title/SubTitleText": "- AGE CONFIRMATION -",
+ "Base/Title/TitleText": "生年月の登録",
+ "Base/TopText": "以下の生年月で登録します。"
+}

@@ -1,0 +1,17 @@
+{
+    "LeftObjects/CharaInfo/CpGauge/Label": "CP Rank",
+    "LeftObjects/CharaInfo/MyCharaName": "WWWWWWWWWWWWWWW",
+    "LeftObjects/CharaInfo/RewardListBtn/RewardList/Text": "CP Rank Reward",
+    "LeftObjects/CharaInfo/SwitchImageEffect/SwitchImageEffectBaseOFF/Label": "★6\nIllustration",
+    "LeftObjects/CharaInfo/SwitchImageEffect/SwitchImageEffectBaseON/Label": "★6\nIllustration",
+    "RightObjects/Base/CharaListBase/Title1/Text": "Character Select",
+    "RightObjects/Base/CostumeListBase/CostumeList/Title2/Text": "Coordinate Select",
+    "RightObjects/Base/SortBtn/SortBtn/Text": "Sort",
+    "RightObjects/CharaSelect/ConfirmButton/ConfirmButtonText": "Set",
+    "RightObjects/CharaSelect/Slot/EmptyIcon0/Text2": "EMPTY",
+    "RightObjects/CharaSelect/Slot/EmptyIcon1/Text2": "EMPTY",
+    "RightObjects/CharaSelect/Slot/EmptyIcon2/Text2": "EMPTY",
+    "RightObjects/CharaSelect/Slot/EmptyIcon3/Text2": "EMPTY",
+    "RightObjects/CharaSelect/Slot/EmptyIcon4/Text2": "EMPTY",
+    "RightObjects/CharaSelect/Slot/EmptyIcon5/Text2": "EMPTY"
+}

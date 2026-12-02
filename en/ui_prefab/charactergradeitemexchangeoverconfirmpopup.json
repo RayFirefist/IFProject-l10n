@@ -1,0 +1,7 @@
+{
+ "Base/Buttons/BtnCancel/Text": "キャンセル",
+ "Base/Buttons/BtnConfirm/Text": "OK",
+ "Base/MessageText": "必要な素材数を超えて交換しようとしています。\nよろしいですか？",
+ "Base/Title/SubTitleText": "- EXCHANGE CONFIRMATION -",
+ "Base/Title/TitleText": "交換確認"
+}

@@ -1,0 +1,9 @@
+{
+ "Base/CloseButton/CloseButton": "閉じる",
+ "Base/InnerBase/ClearBtn/Button": "チームを解散する",
+ "Base/InnerBase/CopyAndPasteBtn/Button": "チームを保存する・使う",
+ "Base/InnerBase/HistoryBtn/Button": "最近使用したチーム",
+ "Base/InnerBase/SwapBtn/Button": "チームを入れ替える",
+ "Base/Title/SubTitleText": "- TEAM MENU -",
+ "Base/Title/TitleText": "チームメニュー"
+}

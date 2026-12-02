@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/Settings/AutoMode/Title/TitleText": "オートモード種類設定",
+ "Base/Settings/AutoMode/Toggle/Text": "キャラクター配置演出を\nスキップしない",
+ "Base/Settings/InheritAutoMode/Title/TitleText": "オートモード引き継ぎ設定",
+ "Base/Settings/InheritAutoMode/Toggle/Text": "OFF",
+ "Base/Settings/InheritSpeedMode/Title/TitleText": "倍速モード引き継ぎ設定",
+ "Base/Settings/InheritSpeedMode/Toggle/Text": "ON",
+ "Base/Title/SubTitleText": "- OPTION -",
+ "Base/Title/TitleText": "オプション"
+}

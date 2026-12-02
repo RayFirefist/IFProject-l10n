@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Text": "リセットする",
+ "Base/Buttons/Button2/Text": "後でリセットする",
+ "Base/InnerBase/Image/Icon/Text": "組織コイン",
+ "Base/InnerBase/Message": "奪還ショップでの交換アイテムのラインナップ変更に伴い、\r\n所持されている「奪還コイン」のリセットが行われます。 \r\nリセットの場合は、全ての「奪還コイン」は「組織コイン」に変換されます。\r\n",
+ "Base/Title/SubTitleText": "- EVENTCOIN EXCHANGE -",
+ "Base/Title/TitleText": "奪還コインのリセットと変換\r",
+ "Base/Warning/WarningText": "0000/00/00 00:00時点で所持している「奪還コイン」は、\n自動的にリセットされ変換されます。"
+}

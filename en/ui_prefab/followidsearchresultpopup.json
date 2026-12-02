@@ -1,0 +1,8 @@
+{
+ "Base/Btn/Button1/Button1Text": "キャンセル / 閉じる",
+ "Base/Btn/Button2/STR_KO_BTN": "OK",
+ "Base/Message/AttentionText/AlreadyFollow/STR_MSG_ALREADY_FOLLOW": "フォロー済みのユーザーです",
+ "Base/Message/STR_MSG_FOLLOW": "フォローしますか？",
+ "Base/Title/STR_SUB_TITLE": "- SEARCH RESULT -",
+ "Base/Title/STR_TITLE": "ID検索結果"
+}

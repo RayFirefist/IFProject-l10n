@@ -1,0 +1,14 @@
+{
+ "DetailsBase/BestScoreButton/Text": "ベストスコア",
+ "DetailsBase/BreadNumBG01/Label/Text": "食べた数",
+ "DetailsBase/BreadNumBG02/Label/Text": "食べた数",
+ "DetailsBase/ClearStageNumBG/Label/Text": "クリアステージ数",
+ "DetailsBase/EnemyKillBG/Label/Text": "倒した数",
+ "DetailsBase/PlayerName/PlayerNameText": "プレイヤー名７８９０",
+ "DetailsBase/ScoreBG/Label/Text": "スコア",
+ "PlayerRanking/Rank/Unit": "i",
+ "RankingBase/InnerBase/Blank": "現在ランキング集計中です",
+ "RankingBase/TimeBG/Time": "YYYY/MM/DD HH:MM",
+ "RankingBase/TimeBG/Title": "集計日時：",
+ "RankingBase/Title/Text": "ランキングTOP100"
+}

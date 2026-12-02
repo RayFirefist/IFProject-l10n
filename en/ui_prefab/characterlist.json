@@ -1,0 +1,10 @@
+{
+    "ChangeButton/InfoLabel": "Chara Rank",
+    "ListBase/Items/CautionText": "No characters found matching the filter",
+    "SortButton/Button/Label": "Sort",
+    "ToggleGroup/Assist/Background/Checkmark/LabelOn": "Assist",
+    "ToggleGroup/Assist/Label": "Assist",
+    "ToggleGroup/Battle/Background/Checkmark/LabelOn": "Battle",
+    "ToggleGroup/Battle/Label": "Battle",
+    "TotalInfo/TotalInfo": "<size=22>099</size>/999"
+}

@@ -1,0 +1,21 @@
+{
+ "Base/BackButton/Text": "スカウトに戻る",
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/CampaignBadge/Num": "あと<size=20>◯</size>名加入で\n報酬◯が成立！",
+ "Base/CampaignInfo/InfoBtn/BtnImage/Text": "i",
+ "Base/CampaignInfo/Message/Text": "メンバー増員キャンペーン開催中！",
+ "Base/FollowButton/Text": "フォロー管理からスカウト",
+ "Base/InnerBase/ListMsg ": "リストに表示するプレイヤーがいません",
+ "Base/Param1/Num": "<color=#cccccc>00</color>999",
+ "Base/Param1/Text": "スカウト中",
+ "Base/Param2/Num": "<color=#cccccc>00</color>999",
+ "Base/Param2/Text": "残りスカウト枠",
+ "Base/ScoutButton/Text": "おすすめ",
+ "Base/SortButton/Text": "最終プレイ:▲昇順",
+ "Base/TabRoot/TabJoin/Text": "承認待ちプレイヤー",
+ "Base/TabRoot/TabScout/Text": "スカウト中のプレイヤー",
+ "Base/Title/SubTitleText": "- Scout -",
+ "Base/Title/TitleText": "スカウト",
+ "Base/UpdateButton/Text": "リスト更新"
+}

@@ -1,0 +1,12 @@
+{
+    "BtnLayout1/MainStoryBtn/BottomText": "Main Story\n",
+    "BtnLayout1/MainStoryBtn/TopText": "Main Story",
+    "BtnLayout1/OriginalStoryBtn/BottomText": "Original Story",
+    "BtnLayout1/OriginalStoryBtn/TopText": "Original Story",
+    "BtnLayout2/ExtraBtn/BottomText": "Extra",
+    "BtnLayout2/ExtraBtn/TopText": "Extra",
+    "BtnLayout2/SideStoryBtn/BottomText": "Side Story",
+    "BtnLayout2/SideStoryBtn/TopText": "Side Story",
+    "BtnLayout2/SpotStoryBtn/BottomText": "Spot Story",
+    "BtnLayout2/SpotStoryBtn/TopText": "Spot Story"
+}

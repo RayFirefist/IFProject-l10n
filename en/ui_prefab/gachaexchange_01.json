@@ -1,0 +1,11 @@
+{
+ "Base/Button/Button": "閉じる",
+ "Base/Information/Text": "既に入手済みのキャラは覚醒結晶として交換できます",
+ "Base/Title/DecorationText": "- MEDAL EXCHANGE -",
+ "Base/Title/TitleText": "ゲコ太メダル交換",
+ "Base/Top/2Banners/Title/Title": "該当ガチャ",
+ "Base/Top/Attention/Label": "注意事項",
+ "Base/Top/BannerList/Title/Title": "該当ガチャ",
+ "Base/Top/HowToGetIt/Label": "入手方法",
+ "Base/Top/Point/PointBase/PointLabel": "所持数\n"
+}

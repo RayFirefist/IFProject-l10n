@@ -1,0 +1,13 @@
+{
+    "Base/After/InnerBase/DetailAfter": "AAA\nAA\nA\nA\nAA\nAAA",
+    "Base/After/Text1": "New Alias",
+    "Base/After/Text2": "Alias Unlock Condition",
+    "Base/Before/InnerBase/DetailBefore": "AAA\nAA\nA\nA\nAA\nAAA",
+    "Base/Before/Text1": "Active Alias",
+    "Base/Before/Text2": "Alias Unlock Condition",
+    "Base/BottomText": "Do you want to change your current alias?",
+    "Base/Buttons/Button1/Button1": "OK",
+    "Base/Buttons/Button3/Button3": "Cancel",
+    "Base/Title/SubTitleText": "- 異名変更 -",
+    "Base/Title/TitleText": "Change Alias"
+}

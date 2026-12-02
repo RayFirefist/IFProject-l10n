@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/CloseButton/Text": "閉じる",
+ "Base/InnerBase/Base/ConsumeMoney/Label": "所持数",
+ "Base/InnerBase/Base/GetMoney/Label": "所持数",
+ "Base/InnerBase/Message": "奪還コインをリセットして、組織コインに変換しました。",
+ "Base/Title/SubTitleText": "- EVENTCOIN EXCHANGE -",
+ "Base/Title/TitleText": "奪還コインのリセットと変換完了",
+ "Base/Warning/WarningText": "組織コインの超過分の組織コインは破棄されました。"
+}

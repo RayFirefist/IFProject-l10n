@@ -1,0 +1,22 @@
+{
+ "Base/Buttons/Button1/Button1": "決定",
+ "Base/Buttons/Button2/Button2": "キャンセル",
+ "Base/Element/BlueBtn/Label": "青属性",
+ "Base/Element/GreenBtn/Label": "緑属性",
+ "Base/Element/NoneBtn/Label": "なし",
+ "Base/Element/PurpleBtn/Label": "紫属性",
+ "Base/Element/RedBtn/Label": "赤属性",
+ "Base/Element/Title/Text": "属性指定",
+ "Base/Element/YellowBtn/Label": "黄属性",
+ "Base/Other/AssistBtn/Label": "アシストも変更する",
+ "Base/Other/CharacterBonusBtn/Label": "キャラクターボーナスを優先する",
+ "Base/Other/ElementBonusBtn/Label": "属性ボーナス重視",
+ "Base/Other/EventBonusBtn/Label": "イベントボーナスを優先する",
+ "Base/Other/Title/Text": "その他",
+ "Base/Status/IntBtn/Label": "異攻が高い",
+ "Base/Status/PowBtn/Label": "戦力が高い",
+ "Base/Status/StrBtn/Label": "物攻が高い",
+ "Base/Status/Title/Text": "ステータス設定",
+ "Base/Title/DecorationText": "- RECOMMENDED CONFIG -",
+ "Base/Title/TitleText": "オススメ編成"
+}

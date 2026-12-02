@@ -1,0 +1,15 @@
+{
+ "Window/Bonus/Now/Text": "前日まで",
+ "Window/Bonus/TitleBase/Title": "参加蓄積型",
+ "Window/Bonus/Tomorrow/Text": "現時点",
+ "Window/Button/Text": "閉じる",
+ "Window/Info": "あと <color=\"#FF0060\">10</color>名 参加で翌日のボーナスがアップグレードされます。",
+ "Window/Participation/Completion/Text": "本日バトルに参加済み",
+ "Window/Participation/Join/Text": "本日まだバトルに未参加です",
+ "Window/Text01": "組織バトル参加で効果がアップする\nイベント専用の蓄積型ボーナスです。",
+ "Window/Text02": "・前日までの蓄積値が反映される\n・1日1回、初回のバトル時に１段階上がる\n・ボーナス効果はメンバー全員に発動する",
+ "Window/Title/DecorationText": "- PARTICIPATION BONUS -",
+ "Window/Title/TitleText": "参加ボーナス",
+ "Window/Title01/Text": "参加ボーナスとは",
+ "Window/Title02/Text": "ルール"
+}

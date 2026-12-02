@@ -1,0 +1,12 @@
+{
+ "Base/Buttons/Button1/Button1": "限定ショップへ",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/CheckBox/Label": "本日は表示しない",
+ "Base/InnerBase/Count/Base/Num": "10回",
+ "Base/InnerBase/Count/Base/Remaining": "残り",
+ "Base/InnerBase/Count/HaveLabel": "本日のチャージ可能回数",
+ "Base/InnerBase/Message": "【限定ショップ】の更新回数がチャージされました。\nショップへ行きますか？",
+ "Base/Title/SubTitleText": "- LIMITED SHOP UPDATES -",
+ "Base/Title/TitleText": "限定ショップ更新回数",
+ "Base/UpdatePointGauge/GaugeBase/Text": "更新回数:"
+}

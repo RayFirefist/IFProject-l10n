@@ -1,0 +1,23 @@
+{
+ "Window/CloseButton/Text": "閉じる",
+ "Window/DetailsBase/ClassPoint/Text": "クラス値",
+ "Window/DetailsBase/PlayerName/PlayerName": "プレイヤー名",
+ "Window/DetailsBase/VSNum/Text": "対戦回数",
+ "Window/DetailsBase/WinNum/Text": "勝利数",
+ "Window/DetailsBase/WinPoint/Text": "バトルポイント",
+ "Window/RankListDropdown/Label": "１位～",
+ "Window/RankListDropdown/Template/Viewport/Content/Item/Item Label": "257位～",
+ "Window/Ranking/InfoBase/Text": "8192位以内で二部トーナメント進出",
+ "Window/Ranking/InfoBtn/Label": "i",
+ "Window/Ranking/RankingBase/LowRank": "9999999i",
+ "Window/RankingListBase/InnerBase/Text": "対象者となるプレイヤーが存在しません。",
+ "Window/Tabs/Tab_LowLeague/ActiveText": "二部トーナメント",
+ "Window/Tabs/Tab_LowLeague/NonActiveText": "二部トーナメント",
+ "Window/Tabs/Tab_Matching/ActiveText": "マッチング",
+ "Window/Tabs/Tab_Matching/NonActiveText": "マッチング",
+ "Window/Tabs/Tab_TopLeague/ActiveText": "一部トーナメント想定進出プレイヤー",
+ "Window/Tabs/Tab_TopLeague/NonActiveText": "一部トーナメント想定進出プレイヤー",
+ "Window/Title/DecorationText": "- PRELIMINARY RANKING -",
+ "Window/Title/TitleText": "トーナメント予選 ランキング",
+ "Window/UpdateDate/Text": "更新日時："
+}

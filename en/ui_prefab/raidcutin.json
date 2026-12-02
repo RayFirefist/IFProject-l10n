@@ -1,0 +1,12 @@
+{
+ "Root/CutinPopup/Base/BottomText": "RAID_BOSS_APPROACHING",
+ "Root/CutinPopup/Base/MiddleText": "(警告)",
+ "Root/CutinPopup/Base/TopText": "Error.Break_code_No?#$%\\!",
+ "Root/FrontUI/Buttons/CheckBoxBtn/Text": "本日はもう表示しない",
+ "Root/FrontUI/Buttons/EventTopBtn/Text": "イベントトップ",
+ "Root/FrontUI/Buttons/MainBtn/RaidChallengeButton/Label/Text1": "レイドに挑戦!",
+ "Root/FrontUI/Buttons/MainBtn/RaidChallengeButton/Label/Text2": "Raid Challenge",
+ "Root/FrontUI/Buttons/MainBtn/ReliefRaidButton/Label/Text1": "救援レイド一覧",
+ "Root/FrontUI/Buttons/MainBtn/ReliefRaidButton/Label/Text2": "Raid Rescue",
+ "Root/FrontUI/Title/Difficulty": "NORMAL"
+}

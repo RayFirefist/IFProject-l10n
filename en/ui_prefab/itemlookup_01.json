@@ -1,0 +1,21 @@
+{
+ "Base/GradeItemExchange/BtnCancel/Label": "キャンセル\n",
+ "Base/GradeItemExchange/BtnExchange/ExchangeItemNum": "個交換",
+ "Base/GradeItemExchange/ExchangeItem/Num": "<size=21>999</size><size=18>/</size>999",
+ "Base/GradeItemExchange/ExchangeItemName/Text": "WWWWWWWWWWWWWWWWWWWW",
+ "Base/GradeItemExchange/ExchangeRate/Text": "左の素材１個の交換に必要な他　　   素材数:",
+ "Base/GradeItemExchange/ExchangeRateUpEvent/Text_Rate": "交換に必要な素材数が減少",
+ "Base/GradeItemExchange/ExchangeRateUpEvent/Text_Title": "キャンペーン中",
+ "Base/GradeItemExchange/GradeItemListBase/NoGradeItemText": "交換に使用できる素材を所持していません",
+ "Base/GradeItemExchange/SortButton/Text": "ソート",
+ "Base/GradeItemExchange/UseGradeItemListBase/Label/Text": "選択中の素材",
+ "Base/ItemLookup/Button/Label": "閉じる",
+ "Base/ItemLookup/CoutionText": "現在このアイテムは\nクエストやショップなどでは入手できません。",
+ "Base/ItemLookup/PickUpItem/NumberOfItems": "<size=21>999</size><size=18>/</size>999",
+ "Base/Tab/Tab01/CheckMark/Text": "クエスト・ショップ",
+ "Base/Tab/Tab01/Text": "クエスト・ショップ",
+ "Base/Tab/Tab02/CheckMark/Text": "素材交換",
+ "Base/Tab/Tab02/Text": "素材交換",
+ "Base/Title/DecorationText": "- MESSAGE -",
+ "Base/Title/TitleText": "素材入手"
+}

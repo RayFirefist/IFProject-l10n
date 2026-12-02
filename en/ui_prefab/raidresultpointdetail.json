@@ -1,0 +1,16 @@
+{
+ "Base/CancelButton/Text": "閉じる",
+ "Base/InfoBase/Contribution/Label": "貢献度",
+ "Base/InfoBase/Drop/Label": "ドロップ",
+ "Base/InfoBase/LastAttack/Label": "救援ラストアタックボーナス",
+ "Base/InfoBase/Title/Label": "報 酬",
+ "Base/InfoBase/Title/Point": "獲得ポイント",
+ "Base/InfoBase/Total/Label": "合計\n",
+ "Base/Tab/Tab1/TextOn": "撃破Pt詳細",
+ "Base/Tabs/Tab1/Text": "救援Pt詳細",
+ "Base/Tabs/Tab1/TextOn": "救援Pt詳細",
+ "Base/Tabs/Tab2/Text": "撃破Pt詳細",
+ "Base/Tabs/Tab2/TextOn": "撃破Pt詳細",
+ "Base/Title/DecorationText": "- RAID DETAILS\n -",
+ "Base/Title/TitleText": "ポイント詳細"
+}

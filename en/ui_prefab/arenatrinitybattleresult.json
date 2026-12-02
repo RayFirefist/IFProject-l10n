@@ -1,0 +1,19 @@
+{
+ "Contents/Battle01/Base/Atk/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle01/Base/Def/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle01/Base/Title": "1戦目",
+ "Contents/Battle02/Base/Atk/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle02/Base/Def/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle02/Base/Title": "2戦目",
+ "Contents/Battle03/Base/Atk/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle03/Base/Def/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle03/Base/Title": "最終決戦",
+ "Contents/NextButton/Label": "NEXT",
+ "Contents/OpponentDetail/PlayerLv/Text": "プレイヤーLv.",
+ "Contents/OpponentDetail/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Contents/PlayerDetail/PlayerLv/Text": "プレイヤーLv.",
+ "Contents/PlayerDetail/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Contents/ReplayButtonGroup/ReplayBtn01/Title": "リプレイ",
+ "Contents/ReplayButtonGroup/ReplayBtn02/Title": "リプレイ",
+ "Contents/ReplayButtonGroup/ReplayBtn03/Title": "リプレイ"
+}

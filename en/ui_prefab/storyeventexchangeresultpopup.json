@@ -1,0 +1,16 @@
+{
+ "Base/BottomWarning01/Text": "プレゼントボックスに送られたアイテムがあります。",
+ "Base/BottomWarning02/Text": "ゲコ太石はプレゼントボックスに送られます。",
+ "Base/Buttons/Button1/Button1": "リセット",
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/InnerBase/ItemText": "アイテムの名前ｘ999",
+ "Base/Title/ResultTitleText": "イベントポイント交換の結果",
+ "Base/Title/ResultTitleText/DecorationTextResult": "- EXCHANGE RESULT -",
+ "Base/Title/StepCheckTitleText": "現在のステップ確認",
+ "Base/Title/StepCheckTitleText/DecorationTextStepCheck": "- STEP CHECK -\n",
+ "Base/TopText/Result/LineUpText": "イベントポイントを消費してアイテムを獲得しました",
+ "Base/TopText/ResultReset/Text01": "イベントポイントを消費してアイテムを獲得しました",
+ "Base/TopText/ResultReset/Text02": "連続交換を行い<color=#13BF86>2回</color>リセットしました",
+ "Base/TopText/StepCheck/LineUpText": "<color=\"#ff0060\">1</color>回目の交換ラインナップ",
+ "Base/TopText/StepCheck/RemainingLabel": "残り"
+}

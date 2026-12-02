@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/Rules/Rule1/Label": "ルール１２３",
+ "Base/Rules/Rule2/Label": "ルール１２３",
+ "Base/Rules/Rule3/Label": "ルール１２３",
+ "Base/Rules/Rule4/Label": "ルール１２３",
+ "Base/SortName": "表示順",
+ "Base/Title/SubTitleText": "- SORT -",
+ "Base/Title/TitleText": "ソート"
+}

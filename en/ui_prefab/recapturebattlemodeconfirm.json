@@ -1,0 +1,20 @@
+{
+ "Base/2Buttons/Button1/Button1": "モードの詳細",
+ "Base/2Buttons/Button2/Button2": "閉じる",
+ "Base/3Buttons/Button1/Button1": "設定する",
+ "Base/3Buttons/Button2/Button2": "モードの詳細",
+ "Base/3Buttons/Button3/Button3": "閉じる",
+ "Base/BottomText/Text": "イベント開始までに未設定の場合は、<color=#ff0060>ノーマルモード</color>での開催となります。\r\nモードの変更は組織の<color=#ff0060>リーダー</color>及び<color=#ff0060>サブリーダー</color>が行うことができます。",
+ "Base/BottomWarning": "学園都市奪還戦のイベント開始後に、モードの変更はできません。",
+ "Base/Mode/Hard/Hard/Text": "組織のメンバー数やチーム編成などが\r\n高く設定されている<color=#ff0060>チャレンジ</color>モード！",
+ "Base/Mode/Hard/ModeName": "ハード",
+ "Base/Mode/None/ModeName": "未設定",
+ "Base/Mode/Normal/ModeName": "ノーマル",
+ "Base/Mode/Normal/Normal/Text": "全体奪還率100％を目指す組織向け\n比較的<color=#ff0060>カジュアル</color>に遊べるモード！",
+ "Base/Title/SubTitleText": "- MODE CONFIRMATION -",
+ "Base/Title/TitleText": "学園都市奪還戦 XX月 モード確認",
+ "Base/TopText/01": "モードが設定されていません。",
+ "Base/TopText/02": "下記のモードに設定されています。",
+ "Base/TopText/03": "引き続き、このモードで挑戦しますか？",
+ "Base/TopText/03/Text02/Text": "前回挑戦したモードになります。"
+}

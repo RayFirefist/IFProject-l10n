@@ -1,0 +1,10 @@
+{
+    "Base/Buttons/Button1/Button1": "Apply Changes",
+    "Base/Buttons/Button3/Button3": "Cancel",
+    "Base/InnerBase/BottomMessage": "※ 1 to 10 characters",
+    "Base/InnerBase/BottomWarning/Text": "Do not enter personal information or content that violates public morals",
+    "Base/InnerBase/TopMessage": "Please enter a player name.",
+    "Base/InnerBase/UserName/Name": "WWWWWWWWWW",
+    "Base/Title/SubTitleText": "- プレイヤー名編集 -",
+    "Base/Title/TitleText": "Edit Player Name"
+}

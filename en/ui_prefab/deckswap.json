@@ -1,0 +1,12 @@
+{
+ "Window/CloseButton/CloseButton": "閉じる",
+ "Window/Message": "入れ替えたいチームを２つ選択して下さい。",
+ "Window/Team1/Title": "チーム１",
+ "Window/Team1/TotalPower/Text": "チーム総戦力",
+ "Window/Team2/Title": "チーム2",
+ "Window/Team2/TotalPower/Text": "チーム総戦力",
+ "Window/Team3/Title": "チーム3",
+ "Window/Team3/TotalPower/Text": "チーム総戦力",
+ "Window/Title/SubTitleText": "- TEAM CHANGE -",
+ "Window/Title/TitleText": "チーム入れ替え"
+}

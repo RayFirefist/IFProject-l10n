@@ -1,0 +1,13 @@
+{
+ "Base/Buttons/Button1/Button1": "受け取る",
+ "Base/Day/Text": "◯◯日目",
+ "Base/Icon/Icon_01/InfoBtn/BtnImage/Text": "i",
+ "Base/Icon/Icon_01/Select/Text": "選択",
+ "Base/Icon/Icon_02/InfoBtn/BtnImage/Text": "i",
+ "Base/Icon/Icon_02/Select/Text": "選択",
+ "Base/Icon/Icon_03/InfoBtn/BtnImage/Text": "i",
+ "Base/Icon/Icon_03/Select/Text": "選択",
+ "Base/Title/SubTitleText": "- ITEM SELECTION -",
+ "Base/Title/TitleText": "アイテム選択",
+ "Base/TopText": "受け取るアイテムを選択してください"
+}

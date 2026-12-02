@@ -1,0 +1,12 @@
+{
+ "Base/BottomWarning/Text": "Wi-Fi環境でのダウンロードを推奨します。",
+ "Base/Buttons/Button1/Button1": "一括ダウンロード",
+ "Base/Buttons/Button3/Button3": "後で",
+ "Base/CheckBox01/Voice/Label": "ストーリーボイスもダウンロードする",
+ "Base/CheckBox02/Image/Label": "ストーリーシーングラフィックもダウンロードする",
+ "Base/DataSize": "( 0 MB )",
+ "Base/MidMessage": "一括ダウンロードを行うことでプレイ中の通信量の節約ができ、\n\r快適にゲームをプレイすることができます。\n\r※ゲーム内のメニュー画面からでも一括ダウンロードは可能です。",
+ "Base/Title/SubTitleText": "- DATA DOWNLOAD -",
+ "Base/Title/TitleText": "データダウンロード",
+ "Base/TopMessage": "アプリに必要なデータの一括ダウンロードを行いますか？"
+}

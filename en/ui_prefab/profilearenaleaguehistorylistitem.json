@@ -1,0 +1,11 @@
+{
+    "Btn/ClassPoint/Num": "<color=#808080>0</color>000000",
+    "Btn/ClassPoint/Text": "Class Value",
+    "Btn/Name/EventName": "Round 0: Esper Rank Battle - Season Final",
+    "Btn/Ranking/LowRank": "9999999i",
+    "Btn/RankingButton/Text": "Ranking\nDetails",
+    "Btn/Schedule": "YYYY/MM/DD XX:XX～YYYY/MM/DD XX:XX\n",
+    "Btn/TextAbsence": "Not Participating",
+    "Btn/WinPoint/Num": "<color=#808080>0</color>000000",
+    "Btn/WinPoint/Text": "Battle Points"
+}

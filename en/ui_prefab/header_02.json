@@ -1,0 +1,14 @@
+{
+ "Base/Elements/Gekota/GekotaOverlay/Charges": "有償ゲコ太石",
+ "Base/Elements/Gekota/GekotaOverlay/FreeCharges": "無償ゲコ太石",
+ "Base/Elements/Gekota/GetGekota": "<color=#525252>0000</color>9999",
+ "Base/Elements/MC/Text": "<color=#525252>000</color>999999",
+ "Base/Elements/PlayerLevel/GetPlayerLevel": "<color=#525252>00</color>9",
+ "Base/Elements/PlayerStamina/GetStamina": "<color=#525252>00</color>9",
+ "Base/Elements/PlayerStamina/PlayerStaminaOverlay/TitleExp": "次のプレイヤーLv.まで",
+ "Base/Elements/PlayerStamina/PlayerStaminaOverlay/TitlePlayerLevel": "プレイヤーLv.",
+ "Base/Elements/PlayerStamina/PlayerStaminaOverlay/TitleTime": "スタミナ回復まで残り",
+ "Base/Elements/PlayerStamina/TotalStamina": "/<color=#525252>00</color>9",
+ "Base/Title/TweenTop/SubTutorialBtn/TapArea/SubTutorialButton/Text": "i",
+ "Base/Title/TweenTop/Title": "WWWW"
+}

@@ -1,0 +1,15 @@
+{
+ "Base/CloseButton/Text": "閉じる",
+ "Base/Title/DecorationText": "- CLASS INFOMATION -",
+ "Base/Title/TitleText": "クラス情報",
+ "Base/TopBase/Infomation/01PlayerInfo/01Base/Text": "現在のクラス情報",
+ "Base/TopBase/Infomation/01PlayerInfo/02Base/01/Text": "クラス",
+ "Base/TopBase/Infomation/01PlayerInfo/02Base/ClassStatus": "シルバーⅡ",
+ "Base/TopBase/Infomation/01PlayerInfo/03Base/01/Text": "クラス値",
+ "Base/TopBase/Infomation/01PlayerInfo/03Base/ClassNum": "<color=#808080>0</color>999999",
+ "Base/TopBase/Infomation/02SelectInfo/01Base/Text": "選択中のクラス情報",
+ "Base/TopBase/Infomation/02SelectInfo/02Base/01/Text": "クラス",
+ "Base/TopBase/Infomation/02SelectInfo/02Base/ClassStatus": "シルバーⅡ",
+ "Base/TopBase/Infomation/02SelectInfo/03Base/01/Text": "クラス値",
+ "Base/TopBase/Infomation/02SelectInfo/03Base/ClassNum": "<color=#808080>0</color>999999"
+}

@@ -1,0 +1,8 @@
+{
+ "Base/BottomText/Text": "プレゼントを受け取りました",
+ "Base/BottomWarning/Text": "報酬一覧は最大表示は300件、及び過去30日間で表示されます",
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/InnerBase/PresentNoneMessage": "受け取り履歴はありません。",
+ "Base/Title/DecorationText": "- PRESENT HISTORY -",
+ "Base/Title/TitleText": "受け取り履歴一覧"
+}

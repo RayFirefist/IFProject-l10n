@@ -1,0 +1,7 @@
+{
+    "Base/Buttons/Button1/Button1": "Start Over",
+    "Base/Buttons/Button2/Button2": "Data Migration",
+    "Base/InnerBase/Message": "Please select how to start the offline version.",
+    "Base/Title/SubTitleText": "- 開始方法の選択 -",
+    "Base/Title/TitleText": "Select Start Method"
+}

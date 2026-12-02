@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/CloseButton/CloseButton": "閉じる",
+ "Base/Complete/Label": "COMPLETE",
+ "Base/DetailBtn/Label": "内訳詳細",
+ "Base/Lose/Label": "LOSE",
+ "Base/Title/DecorationText": "- RESULT -",
+ "Base/Title/TitleText": "リザルト",
+ "Base/WarningText/Text": "他プレイヤーが挑戦中のバトルの報酬はバトル終了後に別途表示されます"
+}

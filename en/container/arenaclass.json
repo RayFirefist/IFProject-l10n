@@ -1,0 +1,92 @@
+{
+    "10": {
+        "className": "アイアンⅠ"
+    },
+    "11": {
+        "className": "アイアンⅡ"
+    },
+    "12": {
+        "className": "アイアンⅢ"
+    },
+    "13": {
+        "className": "アイアンⅣ"
+    },
+    "14": {
+        "className": "アイアンV"
+    },
+    "20": {
+        "className": "BronzeⅠ"
+    },
+    "21": {
+        "className": "BronzeⅡ"
+    },
+    "22": {
+        "className": "BronzeⅢ"
+    },
+    "23": {
+        "className": "BronzeⅣ"
+    },
+    "24": {
+        "className": "BronzeV"
+    },
+    "30": {
+        "className": "SilverⅠ"
+    },
+    "31": {
+        "className": "SilverⅡ"
+    },
+    "32": {
+        "className": "SilverⅢ"
+    },
+    "33": {
+        "className": "SilverⅣ"
+    },
+    "34": {
+        "className": "SilverV"
+    },
+    "40": {
+        "className": "GoldⅠ"
+    },
+    "41": {
+        "className": "GoldⅡ"
+    },
+    "42": {
+        "className": "GoldⅢ"
+    },
+    "43": {
+        "className": "GoldⅣ"
+    },
+    "44": {
+        "className": "GoldV"
+    },
+    "50": {
+        "className": "PlatinumⅠ"
+    },
+    "51": {
+        "className": "PlatinumⅡ"
+    },
+    "52": {
+        "className": "PlatinumⅢ"
+    },
+    "53": {
+        "className": "PlatinumⅣ"
+    },
+    "54": {
+        "className": "PlatinumV"
+    },
+    "60": {
+        "className": "DiamondⅠ"
+    },
+    "61": {
+        "className": "DiamondⅡ"
+    },
+    "62": {
+        "className": "DiamondⅢ"
+    },
+    "63": {
+        "className": "DiamondⅣ"
+    },
+    "64": {
+        "className": "DiamondV"
+    }
+}

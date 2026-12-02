@@ -1,0 +1,13 @@
+{
+ "Base/DropItem/Text": "ドロップアイテム ",
+ "Base/Enemy/Dungeon/WaveLabel": "Wave",
+ "Base/Enemy/Text": "出現エネミー",
+ "Base/PlaySelect/BossTicket/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/BossTicket/EventBossPlayButton/Text": "挑戦準備",
+ "Base/PlaySelect/Dungeon/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/Dungeon/StaminaUseButton/Text": "挑戦準備",
+ "Base/PlaySelect/FreeQuestPointDetail/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/FreeQuestPointDetail/QuestPointUseButton/Text": "挑戦準備",
+ "Base/PlaySelect/FreeQuestPointDetail/Text": "挑戦回数:",
+ "Base/Title/DecorationText": "- QUEST INFORMATION -"
+}

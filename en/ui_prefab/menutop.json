@@ -1,0 +1,23 @@
+{
+    "BottomBtns/Btn13/Text": "Achievement",
+    "MiddleButtons1/Btn1/Text": "Option",
+    "MiddleButtons1/Btn2/Text": "Inquiry",
+    "MiddleButtons1/Btn3/Text": "Help",
+    "MiddleButtons1/Btn5/Text": "Data Related",
+    "MiddleButtons1/Btn6/Text": "ToS",
+    "MiddleButtons1/Btn7/Text": "Official Info",
+    "MiddleButtons2/Btn8/Text": "Gacha History",
+    "MiddleButtons3/Btn10/Text": "Friend Invitation",
+    "MiddleButtons3/Btn11/Text": "Login Bonus",
+    "MiddleButtons3/Btn12/Text": "Return to Title",
+    "MiddleButtons3/Btn9/Text": "Follow Management",
+    "TopButtons/Btn1/BottomText": "Gekota Stone Shop\n",
+    "TopButtons/Btn1/SaleBadge/Text": "SALE！",
+    "TopButtons/Btn1/TopText": "Gekota Shop",
+    "TopButtons/Btn2/BottomText": "Item List",
+    "TopButtons/Btn2/TopText": "Item Inventory",
+    "TopButtons/Btn3/BottomText": "Memories\n",
+    "TopButtons/Btn3/TopText": "Memories",
+    "TopButtons/Btn4/BottomText": "Profile",
+    "TopButtons/Btn4/TopText": "Profile"
+}

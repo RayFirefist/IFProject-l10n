@@ -1,0 +1,8 @@
+{
+ "Base/Button/Button/Button": "閉じる",
+ "Base/InnerBase/Message/Text": "挑戦して<color=#13bf86>奪還コイン</color>を集めよう！",
+ "Base/InnerBase/Text": "拠点のボスを撃破するたびに、再撃破報酬として\n何度でも奪還コインが獲得できます！ ",
+ "Base/Title/SubTitleText": "- RECAPTURE COIN GET CHANCE -",
+ "Base/Title/TitleText": "再挑戦可能な拠点が発生しました",
+ "Base/TopText": "[ボスタイプ]の拠点に再挑戦が可能になりました。"
+}

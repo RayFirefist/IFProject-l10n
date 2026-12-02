@@ -1,0 +1,9 @@
+{
+ "Base/CloseButton/CloseButton": "閉じる",
+ "Base/InnerBase/AccountDeleteBtn/Button": "アカウント削除",
+ "Base/InnerBase/DataRepairBtn/Button": "データ修復",
+ "Base/InnerBase/DataTakeoverBtn/Button": "データ連携",
+ "Base/InnerBase/DownloadBtn/Button": "一括ダウンロード",
+ "Base/Title/SubTitleText": "- DATE RELATED -",
+ "Base/Title/TitleText": "データ関連"
+}

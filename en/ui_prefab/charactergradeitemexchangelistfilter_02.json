@@ -1,0 +1,22 @@
+{
+ "Panel/Button1/Button1": "OK",
+ "Panel/Button2/Button2": "キャンセル",
+ "Panel/Title/DecorationText": "-MESSAGE -",
+ "Panel/Title/TitleText": "フィルター・ソート",
+ "Panel/ToggleRoot/FilterPanel/Assist/AssistToggle/Label": "アシストキャラクター用",
+ "Panel/ToggleRoot/FilterPanel/Battle/BattleToggle/Label": "バトルキャラクター用",
+ "Panel/ToggleRoot/FilterPanel/Panel/Blue/BlueToggle/Label": "青",
+ "Panel/ToggleRoot/FilterPanel/Panel/Exchange/ExchangeToggle/Label": "虹",
+ "Panel/ToggleRoot/FilterPanel/Panel/Green/GreenToggle/Label": "緑",
+ "Panel/ToggleRoot/FilterPanel/Panel/Purple/PurpleToggle/Label": "紫",
+ "Panel/ToggleRoot/FilterPanel/Panel/Rainbow/RainbowToggle/Label": "虹",
+ "Panel/ToggleRoot/FilterPanel/Panel/Red/RedToggle/Label": "赤\n",
+ "Panel/ToggleRoot/FilterPanel/Panel/Yellow/YellowToggle/Label": "黄",
+ "Panel/ToggleRoot/FilterPanel/Title/Text": "絞り込み",
+ "Panel/ToggleRoot/SortPanel/OrderBtn/DownOrder": "▼ 降順",
+ "Panel/ToggleRoot/SortPanel/OrderBtn/Text": "▼ 降順",
+ "Panel/ToggleRoot/SortPanel/Panel/GrowTarget/GrowTargetToggle/ToggleTarget/Label": "成長対象順",
+ "Panel/ToggleRoot/SortPanel/Panel/Num/NumToggle/ToggleTarget/Label": "所持数順",
+ "Panel/ToggleRoot/SortPanel/Title/Text": "並び替え",
+ "Panel/ToggleRoot/SubButton/Text": "リセット"
+}

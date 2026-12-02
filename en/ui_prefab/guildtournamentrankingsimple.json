@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/CautionMessage": "※この組織イベントは本戦出場者でないと参加できないため、\r\nトーナメントランキングの表示のみとなっております。",
+ "Base/MemberList/InnerBase/ListMsg ": "履歴がありません",
+ "Base/RankingDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "Base/Title/SubTitleText": "- BATTLR RANKING -",
+ "Base/Title/TitleText": "組織頂上決戦 ランキング"
+}

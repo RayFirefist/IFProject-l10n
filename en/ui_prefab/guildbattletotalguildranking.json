@@ -1,0 +1,12 @@
+{
+ "Base/CloseBtn/Button3": "閉じる",
+ "Base/GuildName/Text": "所属：とある組織のイマジナリーフェスト",
+ "Base/GuildScore/Text": "スコア",
+ "Base/InnerBase/ListTitle02/Text": "位報酬",
+ "Base/MVPRanking/MVPText": "MVP",
+ "Base/MVPRankingText": "(1位/10人)\r",
+ "Base/PlayerRanking/CurrentRank/Unit": "i\n",
+ "Base/Text": "報酬はプレゼントボックスに配布済みです。",
+ "Base/Title/SubTitleText": "- RANKING RESULT -",
+ "Base/Title/TitleText": "バトルリザルト"
+}

@@ -1,0 +1,18 @@
+{
+    "Base/CloseButton/CloseButton": "Close",
+    "Base/InnerBase/01/AgreementBtn/Button": "Agreement",
+    "Base/InnerBase/01/GekotaBtn/Button": "Gekota Refund",
+    "Base/InnerBase/01/InfoButton/Button": "Info",
+    "Base/InnerBase/01/LicenseBtn/Button": "License",
+    "Base/InnerBase/01/NoticeBtn/Button": "Notice",
+    "Base/InnerBase/01/RefundBtn/Button": "Refund",
+    "Base/InnerBase/01/RefundInfoBtn/Button": "Refund Info",
+    "Base/InnerBase/02/MigrateBtn/Button2": "Migrate User",
+    "Base/InnerBase/02/RepairBtn/Button2": "Repair",
+    "Base/Tabs/Tab1/Text": "Offline",
+    "Base/Tabs/Tab1/TextOn": "Offline",
+    "Base/Tabs/Tab2/Text": "General",
+    "Base/Tabs/Tab2/TextOn": "General",
+    "Base/Title/SubTitleText": "- メニュー -",
+    "Base/Title/TitleText": "Menu"
+}

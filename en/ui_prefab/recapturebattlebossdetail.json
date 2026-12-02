@@ -1,0 +1,9 @@
+{
+ "Base/BossDetail/Name/BossName": "ボスの名前略称８",
+ "Base/Break/BreakPoint/BreakPointBase/BreakPointNum": "i",
+ "Base/Button/Button/Button2": "閉じる",
+ "Base/HpGauge/Text": "残りHP",
+ "Base/Title/SubTitleText": "- ENEMY INFO -",
+ "Base/Title/TitleText": "出現エネミー",
+ "Base/TotalPower/TotalPowerText": "基準総戦力"
+}

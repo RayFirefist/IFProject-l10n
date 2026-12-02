@@ -1,0 +1,7 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/InnerBase/ListMsg": "ダメージログはありません。",
+ "Window/MaxWarningText/Text": "最新のダメージログが50件表示されます。",
+ "Window/Title/DecorationText": "- DAMAGE LOG -",
+ "Window/Title/TitleText": "ダメージログ"
+}

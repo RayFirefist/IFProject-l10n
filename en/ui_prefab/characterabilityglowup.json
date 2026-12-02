@@ -1,0 +1,13 @@
+{
+ "Base/Bottom/2Buttons/Button1/Button1": "強化する",
+ "Base/Bottom/2Buttons/Button2/Button2": "キャンセル",
+ "Base/Bottom/BtnSet/MaxBtn/Text": "10回<size=15>(MAX)</size>",
+ "Base/Bottom/BtnSet/MinusBtn/Text": "ー",
+ "Base/Bottom/BtnSet/ResetBtn/Text": "リセット",
+ "Base/Bottom/CheckButtons/Label": "レアリティが上がったら強化を停止する",
+ "Base/Bottom/ItemNum/HaveLabel": "所持",
+ "Base/Center/Text": "現在の覚醒能力",
+ "Base/Title/SubTitleText": "- REINFORCEMENT -",
+ "Base/Title/TitleText": "覚醒能力の強化",
+ "Base/TopText": "【物攻・異攻】の覚醒能力を強化しますか？"
+}

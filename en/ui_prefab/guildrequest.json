@@ -1,0 +1,14 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/InfoText/Text": "メンバーからのリクエスト",
+ "Base/InnerBase/ListMsg ": "メンバーからのリクエストはありません",
+ "Base/RemainRequest/Num": "<size=22>0</size>/0",
+ "Base/RemainRequest/Text": "残り承認回数",
+ "Base/RequestButton01/Text": "リクエストする",
+ "Base/RequestButton02/Badge/LimitedLabel": "残り時間 00:00:00",
+ "Base/RequestButton02/Text": "リクエスト中",
+ "Base/Title/SubTitleText": "- REQUEST -",
+ "Base/Title/TitleText": "リクエスト",
+ "InfoBtn/Text": "i"
+}

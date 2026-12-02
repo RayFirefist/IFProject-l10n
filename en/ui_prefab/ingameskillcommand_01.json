@@ -1,0 +1,16 @@
+{
+ "Base/Skill/AttackButton/Overlay/OverlayText/LeftText": "あと",
+ "Base/Skill/AttackButton/Overlay/OverlayText/RightText": "ターン",
+ "Base/Skill/Skill2Button/Overlay/OverlayText/LeftText": "あと",
+ "Base/Skill/Skill2Button/Overlay/OverlayText/RightText": "ターン",
+ "Base/Skill/SkillButton/Overlay/OverlayText/LeftText": "あと",
+ "Base/Skill/SkillButton/Overlay/OverlayText/RightText": "ターン",
+ "Base/Skill/SkillDescriptPanelSkill1/SkillDescript": "WWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWM",
+ "Base/Skill/SkillDescriptPanelSkill1/SkillName": "WWWWWWWWWWWWWWW",
+ "Base/Skill/SkillDescriptPanelSkill2/SkillDescript": "WWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWM",
+ "Base/Skill/SkillDescriptPanelSkill2/SkillName": "WWWWWWWWWWWWWWW",
+ "Base/Skill/SpecialButton/Overlay/OverlayText/LeftText": "あと",
+ "Base/Skill/SpecialButton/Overlay/OverlayText/RightText": "ターン",
+ "Base/Skill/SpecialDescriptPanelSkill/SkillDescript": "WWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWM",
+ "Base/Skill/SpecialDescriptPanelSkill/SkillName": "WWWWWWWWWWWWWWW"
+}

@@ -1,0 +1,11 @@
+{
+ "Base/2Banners/Title/Title": "該当ガチャ",
+ "Base/BannerList /Title/Title": "該当ガチャ",
+ "Base/BottomText": "所持していたゲコ太メダルはｎ個につき、\nアイテム名×ｎ個に変換されました。",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/InnerBase/ItemGet/ItemNum/Item": "アイテム名×",
+ "Base/InnerBase/Point/HaveLabel": "所持数",
+ "Base/Title/SubTitleText": "- MEDAL EXCHANGE -",
+ "Base/Title/TitleText": "ゲコ太メダルリセット",
+ "Base/TopText": "ガチャが更新されました。\n所持していたゲコ太メダルはリセットされました。"
+}

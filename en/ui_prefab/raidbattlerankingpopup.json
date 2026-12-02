@@ -1,0 +1,18 @@
+{
+ "Window/DetailsBase/Points/BeatPoint/LabelBase/BeatPointNum": "<color=#CCCCCC>0000</color>99999",
+ "Window/DetailsBase/Points/HighScorePoint/LabelBase/HighScorePointNum": "<color=#CCCCCC>00000</color>99999",
+ "Window/DetailsBase/Points/RaidScorePoint/LabelBase/RaidScorePointNum": "<color=#CCCCCC>00000</color>99999",
+ "Window/DetailsBase/Points/RescuePoint/LabelBase/RescuePointNum": "<color=#CCCCCC>0000</color>99999",
+ "Window/DetailsBase/PrayerName/PlayerNameText": "WWWWWWWWWW",
+ "Window/FootBtn/BtnClose/Text": "閉じる",
+ "Window/PlayerRanking/CurrentRank/Unit": "i\n",
+ "Window/RankingBase/InnerBase/ListMsg": "ランキングはまだ集計されていません",
+ "Window/RankingBase/Tab/Tab1/Title/Title": "撃破",
+ "Window/RankingBase/Tab/Tab2/Title/Title": "救援",
+ "Window/RankingBase/Tab/Tab3/Title/Title": "ハイスコア",
+ "Window/RankingBase/Tab/Tab4/Title/Title": "レイドスコア",
+ "Window/RankingRewardBtn/STR_RANKING_REWARD": "ランキング報酬",
+ "Window/Title/STR_SUB_TITLE": "-BATTLE RANKING -",
+ "Window/Title/STR_TITLE": "バトルランキング",
+ "Window/TotalDateBase/STR_SUMMARY": "集計日時 :"
+}

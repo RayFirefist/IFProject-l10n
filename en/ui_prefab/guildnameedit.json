@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/Button1/Button1": "変更する",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/InnerBase/BottomMessage": "※3文字以上2０文字以内",
+ "Base/InnerBase/BottomWarning/Text": "個人情報や公序良俗に反する内容は入力しないでください",
+ "Base/InnerBase/TopMessage": "組織名を入力してください。",
+ "Base/InnerBase/UserName/Name": "WWWWWWWWWW",
+ "Base/Title/SubTitleText": "- EDIT NAME -",
+ "Base/Title/TitleText": "組織名編集"
+}

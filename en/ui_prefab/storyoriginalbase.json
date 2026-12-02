@@ -1,0 +1,16 @@
+{
+ "StoryOriginalBase/PointDetail/InfoBtn/Text": "i",
+ "StoryOriginalBase/PointDetail/Text": "ゲージMAXで挑戦ポイント増加",
+ "StoryOriginalBase/PointDetail/Time/Text": "リセットされるまで",
+ "StoryOriginalBase/StoryOriginal/Series/Button1/Label/Label": "禁書目録\n",
+ "StoryOriginalBase/StoryOriginal/Series/Button1/Label/LabelSub": "Index",
+ "StoryOriginalBase/StoryOriginal/Series/Button2/Label/Label": "超電磁砲",
+ "StoryOriginalBase/StoryOriginal/Series/Button2/Label/LabelSub": "Railgun",
+ "StoryOriginalBase/StoryOriginal/Series/Button3/Label/Label": "一方通行",
+ "StoryOriginalBase/StoryOriginal/Series/Button3/Label/LabelSub": "Accelerator",
+ "StoryOriginalBase/StoryOriginalChapter/Title/SummaryButton/Label": "あらすじ",
+ "StoryOriginalBase/TabRoot/TabHard/TextOff": "HARD",
+ "StoryOriginalBase/TabRoot/TabHard/TextOn": "HARD",
+ "StoryOriginalBase/TabRoot/TabNormal/TextOff": "NORMAL",
+ "StoryOriginalBase/TabRoot/TabNormal/TextOn": "NORMAL"
+}

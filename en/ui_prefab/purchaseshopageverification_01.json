@@ -1,0 +1,10 @@
+{
+ "Base/BottomText": "正しい生年月を登録して下さい。",
+ "Base/Buttons/Button1/Text": "登録する",
+ "Base/Buttons/Button3/Text": "キャンセル",
+ "Base/Title/SubTitleText": "- AGE CONFIRMATION -",
+ "Base/Title/TitleText": "生年月の登録",
+ "Base/TopText": "ゲコ太石を購入する為には、生年月を登録する必要があります。\r\n年齢によって1ヶ月に購入できる金額が決まっています。\r",
+ "Base/UserAge/InputField/Placeholder": "(記入例) 199801",
+ "Base/UserAge/SampleText": "(記入例) 199801"
+}

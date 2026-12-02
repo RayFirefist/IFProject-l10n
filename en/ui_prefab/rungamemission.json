@@ -1,0 +1,11 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/Schedule01/TermText": "YYYY/MM/DD hh:mm",
+ "Window/Schedule01/Text": "まで",
+ "Window/Schedule01/Title": "開催期間：",
+ "Window/Schedule02/TermText": "YYYY/MM/DD hh:mm",
+ "Window/Schedule02/Text": "まで",
+ "Window/Schedule02/Title": "報酬受取可能期間：",
+ "Window/Title/DecorationText": "- MISSION -",
+ "Window/Title/TitleText": "ミニゲーム・ミッション"
+}

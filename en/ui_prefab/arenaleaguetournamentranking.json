@@ -1,0 +1,20 @@
+{
+ "Window/CloseButton/Text": "閉じる",
+ "Window/DetailsBase/ClassPoint/Text": "クラス値",
+ "Window/DetailsBase/PlayerName/PlayerName": "プレイヤー名",
+ "Window/DetailsBase/Status/Text": "状況",
+ "Window/DetailsBase/WinLose/Text": "勝敗",
+ "Window/DetailsBase/WinPoint/Text": "バトルポイント",
+ "Window/RankListDropdown/Label": "１位～",
+ "Window/RankListDropdown/Template/Viewport/Content/Item/Item Label": "257位～",
+ "Window/Ranking/RankingBase/LowRank": "b9999",
+ "Window/RankingListBase/InnerBase/Text": "ランキングが集計されておりません。\r\n※1回戦目が終わりしだい集計されます。",
+ "Window/RewardButton/Text": "ランキング報酬",
+ "Window/Tabs/Tab_LowLeague/ActiveText": "二部トーナメント",
+ "Window/Tabs/Tab_LowLeague/NonActiveText": "二部トーナメント",
+ "Window/Tabs/Tab_TopLeague/ActiveText": "一部トーナメント",
+ "Window/Tabs/Tab_TopLeague/NonActiveText": "一部トーナメント",
+ "Window/Title/DecorationText": "- RANKING -",
+ "Window/Title/TitleText": "ランキング",
+ "Window/UpdateDate/Text": "更新日時："
+}

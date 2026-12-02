@@ -1,0 +1,12 @@
+{
+ "Counter/CounterBass01/Text01": "全",
+ "Counter/CounterBass01/Text02": "体",
+ "Counter/CounterBass02/Text01": "個",
+ "Counter/CounterBass02/Text02": "人",
+ "Counter/InfoBtn/BtnImage/TextOn": "i",
+ "Counter/Text": "ポイント数",
+ "List/EventInfoBtn/Icon/Label": "i",
+ "List/LimitTimeText": "： あと〇〇時間",
+ "List/RewardButton/UpdateLabel": "報酬一覧",
+ "List/Text": "受け取り\n可能期間"
+}

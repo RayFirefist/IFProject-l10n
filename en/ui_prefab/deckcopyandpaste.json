@@ -1,0 +1,15 @@
+{
+ "Base/Buttons/CloseButton/Label": "閉じる",
+ "Base/Buttons/CopyButton/Label": "保存する",
+ "Base/Buttons/PasteButton/Label": "このチームを使う",
+ "Base/InfoBtn/BtnImage/Text": "i",
+ "Base/NameCopyAndPasteBox/Label": "チーム名も保存する・使う",
+ "Base/Tabs/Tab1/Text": "チーム１",
+ "Base/Tabs/Tab1/TextOn": "チーム１",
+ "Base/Tabs/Tab2/Text": "チーム２",
+ "Base/Tabs/Tab2/TextOn": "チーム２",
+ "Base/Tabs/Tab3/Text": "チーム３",
+ "Base/Tabs/Tab3/TextOn": "チーム３",
+ "Base/Title/SubTitleText": "- TEAM COPY & PASTE -",
+ "Base/Title/TitleText": "チームを保存する・使う"
+}

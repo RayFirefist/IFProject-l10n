@@ -1,0 +1,9 @@
+{
+ "Base/BottomText": "所持していたゲコ太メダルはｎ個につき、\nアイテム名×ｎ個に変換されました。",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/ItemGet/ItemNum/Item": "アイテム名×",
+ "Base/Point/HaveLabel": "所持数",
+ "Base/Title/SubTitleText": "- MEDAL EXCHANGE -",
+ "Base/Title/TitleText": "ゲコ太メダルリセット",
+ "Base/TopText": "【ガチャ名】\nが更新されました。所持していたゲコ太メダルはリセットされました。"
+}

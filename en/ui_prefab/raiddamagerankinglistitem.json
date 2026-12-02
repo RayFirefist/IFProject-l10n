@@ -1,0 +1,10 @@
+{
+ "Base/Btn/FollowBtn/STR_FOLLOW": "フォロー",
+ "Base/Btn/ReleaseBtn/STR_RELEASE": "解除",
+ "Base/PlayerLv/STR_PLAYER_LV": "プレイヤーLv.",
+ "Base/PlayerTotalPower/STR_PLAYER_POWER": "チーム総戦力",
+ "Base/Point/PointNum": "<color=#CCCCCC>00000</color>99999",
+ "Base/Point/STR_POINT_LABEL": "スコア:",
+ "Base/PrayerName/PlayerNameText": "WWWWWWWWWW",
+ "Base/Ranking/Rank": "MVP"
+}

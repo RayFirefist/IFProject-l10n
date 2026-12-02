@@ -1,0 +1,12 @@
+{
+ "Base/Buttons/BuyMoneyButton/BuyMoneyButtonText": "ゲコ太石購入",
+ "Base/Buttons/CancelButton/CancelButtonText": "キャンセル",
+ "Base/Buttons/DecideButton/DecideButtonText": "OK",
+ "Base/Buttons/DecideButton02/DecideButtonText": "OK",
+ "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/CostBase/PiriodoArea/Piriodo/Text": "終了時刻：YYYY/MM/DD XX:XX まで",
+ "Base/InnerBase/ExplanationButton/Text": "支払/提供時期・解除・期限",
+ "Base/InnerBase/Fitter/Message1": "有償ゲコ太石を消費してガチャを10回引いて、\r\nセットアイテムを入手しますか？\r",
+ "Base/InnerBase/GachaBonus/ScrollText/DynamicList/Viewport/Content/Warning/WarningText": "※引き直し可能回数が0になるまで再度抽選に挑戦することができます\r\n※引き直しを行った場合、前の抽選結果に戻すことはできません\r\n※ガチャの結果は抽選内容を確定することで獲得となります\r\n※ガチャのセット内容やおまけは抽選結果の確定時に獲得となります\r\n※開催期間を過ぎると引き直しはできなくなり、最終結果で確定します\r\n",
+ "Base/Title/SubTitleText": "- STAMINA RECOVERY -"
+}

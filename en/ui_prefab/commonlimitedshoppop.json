@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Text": "閉じる",
+ "Base/Buttons/Button2/Text": "限定ショップへ",
+ "Base/InnerBase/TimeLimit/Label/Time": "あと　00:00:00",
+ "Base/InnerBase/TimeLimit/LabelText": "残り時間",
+ "Base/Message": "【限定ショップ】が出現しました。\r\nショップへ行きますか？",
+ "Base/Title/SubTitleText": "- MESSAGE -",
+ "Base/Title/TitleText": "限定ショップ出現"
+}

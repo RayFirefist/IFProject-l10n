@@ -1,0 +1,13 @@
+{
+ "Base/BottomWarning/HealCount/HealCountText": "本日の回復可能回数: 30/30回",
+ "Base/Buttons/BuyMoneyButton/BuyMoneyButtonText": "ゲコ太石購入",
+ "Base/Buttons/CancelButton/CancelButtonText": "キャンセル",
+ "Base/Buttons/DecideButton/DecideButtonText": "OK",
+ "Base/Buttons/DecideButton02/DecideButtonText": "OK",
+ "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/Fitter/Message1": "ゲコ太石を消費して挑戦回数を追加することが可能です。",
+ "Base/InnerBase/Message2": "※ 無償アイテムを優先して消費します。",
+ "Base/Serif/TimerLabel": "待ち合わせまで",
+ "Base/Title/SubTitleText": "- STAMINA RECOVERY -"
+}

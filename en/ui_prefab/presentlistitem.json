@@ -1,0 +1,9 @@
+{
+ "Base/Button1/Text": "受け取る",
+ "Base/Icon/Amount": "x999",
+ "Base/ItemDescription": "アイテム説明",
+ "Base/ItemName": "アイテム名",
+ "Base/Label1/Text": "獲得日時",
+ "Base/Label2/GetTime": "あと23時間",
+ "Base/Label2/Text": "受取期限"
+}

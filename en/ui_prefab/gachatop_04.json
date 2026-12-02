@@ -1,0 +1,18 @@
+{
+ "Onscreen01/AgainMessage": "※引き直し可能回数が0になるまで再度抽選に挑戦することができます",
+ "Onscreen01/ButtonBase/Buttons02/StepupInfo/StepupInfoLabel01": "残りセット数",
+ "Onscreen01/ButtonBase/Buttons02/StepupInfo/StepupInfoLabel02": "残り[99]回",
+ "Onscreen01/Info/Info/Item/HaveGachaPTLabel/Label": "所持数",
+ "Onscreen01/Info/Info/Item/HaveItemLabel/Label": "所持数",
+ "Onscreen01/Info/Info/Item/HaveItemLabel02/Label": "所持数",
+ "Onscreen01/Info/Info/Money/FreeMoneyBase/Label": "無償",
+ "Onscreen01/Info/Info/Money/PayMoneyBase/Label": "有償",
+ "Onscreen01/InfoButtons/BonusDetailBtn/Label": "おまけ詳細",
+ "Onscreen01/InfoButtons/CharacterDetailBtn/Label": "キャラ詳細",
+ "Onscreen01/InfoButtons/GachaPTBtn/Label": "ゲコ太メダル交換",
+ "Onscreen01/LineupBase/Detail/Label": "ガチャ詳細/提供割合",
+ "Onscreen01/LineupBase/Schedule02/LimitText": "終了まで",
+ "Onscreen01/LineupBase/Schedule02/LimitTime": "残り　72 : 00 : 00",
+ "Onscreen01/StampCard/Button/InfoLabel": "スタンプ詳細",
+ "Onscreen02/LineupBtn/Open/Text": "Lineup"
+}

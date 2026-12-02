@@ -1,0 +1,14 @@
+{
+ "Base/Boss/Break/BreakPoint/BreakPointBase/BreakPointNum": "i",
+ "Base/Boss/HpGauge /Text": "HP",
+ "Base/Enemy/NoHpInheritText": "HPは引き継がれません",
+ "Base/Enemy/Text": "出現エネミー",
+ "Base/Mission/Label": "プレイ評価",
+ "Base/Mission/MissionBase/MissionComplete/MissionCompleteText": "プレイ評価コンプリート",
+ "Base/Mission/MissionBlank": "プレイ評価がありません",
+ "Base/PlaySelect/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/StaminaUseButton/Text": "挑戦準備",
+ "Base/Title/DecorationText": "- QUEST INFORMATION -",
+ "Base/Title/QuestName": "強敵クエスト：キャラ名　難易度",
+ "Base/TotalPower/TotalPowerText": "推奨総戦力"
+}

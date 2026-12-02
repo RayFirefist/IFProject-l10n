@@ -1,0 +1,19 @@
+{
+ "ListBase/ItemList/Information": "開催中のイベントはありません。",
+ "ListBase/Tabs/Tab1/TextOff": "NORMAL",
+ "ListBase/Tabs/Tab1/TextOn": "NORMAL",
+ "ListBase/Tabs/Tab2/TextOff": "HARD",
+ "ListBase/Tabs/Tab2/TextOn": "HARD",
+ "ListBase/Tabs/Tab3/TextOff": "ボスクエスト",
+ "ListBase/Tabs/Tab3/TextOn": "ボスクエスト",
+ "StoryEventStoryTop/EventRogo/Label/EventSchedule": "XX月YY日～ZZ月AA日まで開催！",
+ "StoryEventStoryTop/ExchangeBtn/Label/Subtitle": "Exchange Event Point",
+ "StoryEventStoryTop/ExchangeBtn/Label/Title": "ポイント交換所",
+ "StoryEventStoryTop/StoryBtn/CampaignBadge/Text": "キャンペーン中",
+ "StoryEventStoryTop/StoryBtn/Label/Subtitle": "Event Quest",
+ "StoryEventStoryTop/StoryBtn/Label/Title": "イベントクエスト",
+ "StoryEventTop/Button/Text": "レイド\nテスト",
+ "StoryEventTop/CharaSerif/SerifLabel/NameText": "初春 飾利",
+ "StoryEventTop/CharaSerif/SerifText": "イベントでは珍しいアイテムが\n手に入りますので、\n積極的に遊んでくださいね。",
+ "TopListBase/ItemList/Information": "開催中のイベントはありません。"
+}

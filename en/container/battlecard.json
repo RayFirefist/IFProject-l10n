@@ -1,0 +1,1564 @@
+{
+ "100111001": {
+  "second_name": "不幸体質",
+  "description": "上条 当麻"
+ },
+ "100123001": {
+  "second_name": "ヒーロー志願",
+  "description": "上条 当麻"
+ },
+ "100130002": {
+  "second_name": "謹賀新年",
+  "gachaText": "今年こそは……！\n不幸なことが起こりませんように！",
+  "description": "上条 当麻"
+ },
+ "100130004": {
+  "second_name": "『魔神』の採点者",
+  "gachaText": "ま、てよ……\n待てっつってんだろうが！！",
+  "description": "上条 当麻"
+ },
+ "100130006": {
+  "second_name": "無能力者アイドル",
+  "gachaText": "歯を食いしばれよ、\n――俺の歌はちっとばっか響くぞ。",
+  "description": "上条 当麻"
+ },
+ "100131001": {
+  "second_name": "幻想殺し",
+  "gachaText": "くだらない幻想なんか\n何度でもぶち殺してやるよ",
+  "description": "上条 当麻"
+ },
+ "100230002": {
+  "second_name": "ネコ耳メイド",
+  "gachaText": "チョコに囲まれて幸せにゃんだよ",
+  "description": "インデックス"
+ },
+ "100230003": {
+  "second_name": "チアリングシスター",
+  "gachaText": "私の応援で勝利間違いなしなんだよ！",
+  "description": "インデックス"
+ },
+ "100230004": {
+  "second_name": "パティシエの探求心",
+  "gachaText": "みんなが笑顔になるお菓子を、\n私が作ってみせるんだよ！",
+  "description": "インデックス"
+ },
+ "100230005": {
+  "second_name": "飽食祈願",
+  "gachaText": "待った方が美味しいって言うから\n頑張ってるんだよ！",
+  "description": "インデックス"
+ },
+ "100230006": {
+  "second_name": "屋台めぐり",
+  "gachaText": "出店の食べ物を\nコンプリートするんだよ！",
+  "description": "インデックス"
+ },
+ "100233001": {
+  "second_name": "腹ペコシスター",
+  "gachaText": "何も出来ないと思っていたら大間違いだよ！",
+  "description": "インデックス"
+ },
+ "100313001": {
+  "second_name": "デルタフォース",
+  "description": "土御門 元春"
+ },
+ "100323001": {
+  "second_name": "多角スパイ",
+  "description": "土御門 元春"
+ },
+ "100330002": {
+  "second_name": "バトラー",
+  "gachaText": "この俺が仕えるに値するのは\nオマエだけだと思っているぜい",
+  "description": "土御門 元春"
+ },
+ "100330003": {
+  "gachaText": "黒キ色ハ水ノ象徴\n其ノ暴力ヲ以テ道ヲ開ケ！！",
+  "description": "土御門 元春"
+ },
+ "100332001": {
+  "second_name": "グループ",
+  "gachaText": "オレの術式でまるごと吹き飛ばしてやるぜ",
+  "description": "土御門 元春"
+ },
+ "100412001": {
+  "second_name": "常盤台中学生",
+  "description": "御坂 美琴"
+ },
+ "100422001": {
+  "second_name": "電撃使い",
+  "description": "御坂 美琴"
+ },
+ "100430002": {
+  "second_name": "エンドレスサマー",
+  "gachaText": "だから、そんなにじろじろ見んなって\n言ってんでしょーが！！",
+  "description": "御坂 美琴"
+ },
+ "100430003": {
+  "second_name": "聖夜の祝福",
+  "gachaText": "サンタがミニスカである必要性は\nあるのかしら……？",
+  "description": "御坂美琴"
+ },
+ "100430004": {
+  "second_name": "大覇星祭",
+  "gachaText": "うっしゃー！捕まえたわよ、私の勝利条件！",
+  "description": "御坂 美琴"
+ },
+ "100430005": {
+  "second_name": "電撃の花嫁",
+  "gachaText": "し、幸せにしなさいよね！\n私もその、がんばるから……",
+  "description": "御坂 美琴"
+ },
+ "100430006": {
+  "second_name": "水着の乙女",
+  "gachaText": "こ、こら黒子！\nちょっとはしゃぎ過ぎよ、もう……",
+  "description": "御坂 美琴"
+ },
+ "100430007": {
+  "second_name": "電撃堕天使",
+  "gachaText": "見せてあげるわ！最高のパフォーマンスを！",
+  "description": "御坂 美琴"
+ },
+ "100430008": {
+  "second_name": "ネコ耳メイド",
+  "gachaText": "い、いいから早く注文しなさいにゃん……！",
+  "description": "御坂 美琴"
+ },
+ "100430009": {
+  "second_name": "傍にいる存在",
+  "gachaText": "えっ、えっ、何これ？\n映画の中の話じゃないわよね",
+  "description": "御坂 美琴"
+ },
+ "100430012": {
+  "second_name": "治安役",
+  "gachaText": "不審者は逮捕♪\nしちゃうんだからね",
+  "description": "御坂 美琴"
+ },
+ "100430014": {
+  "second_name": "電撃アイドル",
+  "gachaText": "私の電撃で、夜空を照らしてあげる！",
+  "description": "御坂 美琴"
+ },
+ "100430015": {
+  "second_name": "アラビアンナイト",
+  "gachaText": "魅惑のダンスを、見せてあげる",
+  "description": "御坂 美琴"
+ },
+ "100430016": {
+  "second_name": "ビューティースマイル",
+  "gachaText": "この水着……どうかな。\nって、なんだかちょっと照れ臭いわね。",
+  "description": "御坂 美琴"
+ },
+ "100430018": {
+  "second_name": "荘厳な調べ",
+  "gachaText": "照れくさいけど……。\nせっかくだから、披露するわね。",
+  "description": "御坂 美琴"
+ },
+ "100430019": {
+  "second_name": "同じ道を進む決意",
+  "gachaText": "いきなり海外だよ寮監も\n黒子の目もないよどうしよう！",
+  "description": "御坂 美琴"
+ },
+ "100433001": {
+  "second_name": "超電磁砲",
+  "gachaText": "学園都市第三位をなめないでよね！",
+  "description": "御坂 美琴"
+ },
+ "100514001": {
+  "second_name": "常盤台中学生",
+  "description": "白井 黒子"
+ },
+ "100521001": {
+  "second_name": "空間移動",
+  "description": "白井 黒子"
+ },
+ "100530002": {
+  "second_name": "炎天下の誘惑",
+  "gachaText": "下種な視線を向けないでくださいな",
+  "description": "白井 黒子"
+ },
+ "100530003": {
+  "second_name": "おてんばメイド",
+  "gachaText": "メイド黒子にかかれば空間転移で\n配膳から片付けまで一瞬ですの！",
+  "description": "白井 黒子"
+ },
+ "100530004": {
+  "second_name": "聖なる風紀委員",
+  "gachaText": "聖なる夜に愛をお届け！\nサンタ黒子、発進準備完了ですの！",
+  "description": "白井黒子"
+ },
+ "100530005": {
+  "second_name": "運動後の一休み",
+  "gachaText": "お姉様の体操服……\nぜひとも黒子のものに……",
+  "description": "白井 黒子"
+ },
+ "100530006": {
+  "second_name": "サマーレスキュー",
+  "gachaText": "燃える太陽の如く、愛を求める夏戦士黒子、\nここに参上ですの！",
+  "description": "白井 黒子"
+ },
+ "100530007": {
+  "second_name": "治安維持",
+  "gachaText": "わたくしにはわたくしの\n風紀委員としての役割がありますの！",
+  "description": "白井 黒子"
+ },
+ "100530008": {
+  "second_name": "ラブビースト",
+  "gachaText": "お姉様の愛を求め……\nわたくしは獣になりますの！",
+  "description": "白井 黒子"
+ },
+ "100530009": {
+  "second_name": "アラビアンナイト",
+  "gachaText": "ランプの魔神でも、ご所望ですの？",
+  "description": "白井 黒子"
+ },
+ "100530010": {
+  "second_name": "スウィートモーメント",
+  "gachaText": "黒子で甘い体験をして頂きたいのは\nお姉様、ただお一人ですの。",
+  "description": "白井 黒子"
+ },
+ "100533001": {
+  "second_name": "風紀委員",
+  "gachaText": "風紀委員として見過ごせませんの！",
+  "description": "白井 黒子"
+ },
+ "100730001": {
+  "second_name": "子ども達を守る信念",
+  "gachaText": "可愛い生徒たちを守るのが、\n私たち大人の役目じゃん？",
+  "description": "黄泉川 愛穂"
+ },
+ "100913001": {
+  "second_name": "常盤台中学生",
+  "description": "婚后 光子"
+ },
+ "100930001": {
+  "second_name": "究極の水着モデル",
+  "gachaText": "お友達と過ごす夏…胸が躍りますわね",
+  "description": "婚后 光子"
+ },
+ "100930002": {
+  "second_name": "華やぐ新春",
+  "gachaText": "今年も皆様と\nたくさん思い出を作れますように",
+  "description": "婚后 光子"
+ },
+ "100930003": {
+  "second_name": "空力使い",
+  "gachaText": "わたくしにお任せください！",
+  "description": "婚后 光子"
+ },
+ "100930004": {
+  "second_name": "トンデモ発射場ガール",
+  "gachaText": "常盤台の風神とは\nまさにわたくしのことですわ！",
+  "description": "婚后 光子"
+ },
+ "100930005": {
+  "second_name": "令嬢サンタ",
+  "gachaText": "婚后サンタが皆様に\nプレゼントを届けに参りましたわーっ！",
+  "description": "婚后 光子"
+ },
+ "101022001": {
+  "second_name": "心理掌握",
+  "description": "食蜂 操祈"
+ },
+ "101030002": {
+  "second_name": "瑞祥新春",
+  "gachaText": "心が乱れてるわねぇ。この振り袖\nそんなに刺激力が強いかしらぁ？",
+  "description": "食蜂 操祈"
+ },
+ "101030003": {
+  "second_name": "選手宣誓",
+  "gachaText": "選手も審判も操って\n汗ひとつかかずに楽々トップだしぃ～♪",
+  "description": "食蜂 操祈"
+ },
+ "101030004": {
+  "second_name": "夢見る女王",
+  "gachaText": "アナタが末永く幸せにしてくれるように、\n頭の中弄っちゃうゾ☆",
+  "description": "食蜂 操祈"
+ },
+ "101030005": {
+  "second_name": "希望の水着",
+  "gachaText": "アナタ、ものすっごく興奮力\nしているけどぉ、私のせいかしらぁ？",
+  "description": "食蜂 操祈"
+ },
+ "101030006": {
+  "second_name": "小さな奇跡を待つ少女",
+  "gachaText": "それでも\nそれでも、私は奇跡を待ってるわぁ",
+  "description": "食蜂 操祈"
+ },
+ "101030007": {
+  "second_name": "聖夜の計画",
+  "gachaText": "クリスマスは乙女にとって\n『特別』なんダゾ☆",
+  "description": "食蜂 操祈"
+ },
+ "101030008": {
+  "second_name": "クイーンウサ耳メイド",
+  "gachaText": "奉仕力に自信はないケド、\n失敗しても記憶を弄れば問題ないわぁ～",
+  "description": "食蜂 操祈"
+ },
+ "101030009": {
+  "second_name": "クイーンオブパイレーツ",
+  "gachaText": "財宝もお宝（ハート）も、\n全部奪っちゃうんダゾ☆",
+  "description": "食蜂 操祈"
+ },
+ "101030010": {
+  "second_name": "告白",
+  "gachaText": "チョコレートよりも甘い体験を\nさせてあげるわぁ",
+  "description": "食蜂 操祈"
+ },
+ "101030011": {
+  "second_name": "幸せなリベンジ",
+  "gachaText": "大丈夫、後の事は\nお姉さん達に任せておきなっさい☆",
+  "description": "食蜂 操祈"
+ },
+ "101030012": {
+  "second_name": "お気楽トレーニング",
+  "gachaText": "今どき特訓とか……\n流行らないわよねぇ",
+  "description": "食蜂 操祈"
+ },
+ "101032001": {
+  "second_name": "女王サマ",
+  "gachaText": "『命令』しちゃおうかしらぁ？",
+  "description": "食蜂 操祈"
+ },
+ "101121001": {
+  "second_name": "原子崩し",
+  "description": "麦野 沈利"
+ },
+ "101130001": {
+  "second_name": "エレガントナイト",
+  "gachaText": "こんな程度じゃ足りないわね",
+  "description": "麦野 沈利"
+ },
+ "101130002": {
+  "second_name": "アイテム",
+  "gachaText": "順位なんて関係ないってこと\n証明してやるよ",
+  "description": "麦野 沈利"
+ },
+ "101130003": {
+  "second_name": "学園都市第四位",
+  "gachaText": "はーい、残念。逃がさないわよ",
+  "description": "麦野 沈利"
+ },
+ "101130004": {
+  "second_name": "艶浴衣",
+  "gachaText": "ま、たまには温泉でゆるむっつーのも\n悪くないわね",
+  "description": "麦野 沈利"
+ },
+ "101130005": {
+  "second_name": "共棲の花嫁",
+  "gachaText": "……まぁ、こういうのも悪くないかもね。",
+  "description": "麦野 沈利"
+ },
+ "101130006": {
+  "second_name": "サマーモナーク",
+  "gachaText": "ったく、こちとら休暇中だっての……。",
+  "description": "麦野 沈利"
+ },
+ "101212001": {
+  "second_name": "アステカの魔術師",
+  "description": "海原 光貴"
+ },
+ "101320001": {
+  "second_name": "第一候補"
+ },
+ "101330002": {
+  "second_name": "黒い翼",
+  "gachaText": "ihbf殺wq",
+  "description": "一方通行"
+ },
+ "101330003": {
+  "second_name": "恭賀新年",
+  "gachaText": "年が明けンのがそンなにめでてェか？\nわっかンねェなァ…",
+  "description": "一方通行"
+ },
+ "101330004": {
+  "second_name": "潜入捜査",
+  "gachaText": "執事ほど\n俺に似合わねェ仕事もねェよなァ、オイ",
+  "description": "一方通行"
+ },
+ "101330005": {
+  "second_name": "束の間の休息",
+  "gachaText": "あン？　何呆けた目で見てやがる\nついて来ねェなら置いてくぞ",
+  "description": "一方通行"
+ },
+ "101330006": {
+  "second_name": "浴衣の保護者",
+  "gachaText": "仕方なく着てやってンだ\n和の心なンざ知るかよ",
+  "description": "一方通行"
+ },
+ "101330007": {
+  "second_name": "ヴィラン・サンタ",
+  "gachaText": "仕方ねェな……\n要はガキの夢を叶えりゃいいンだろ？",
+  "description": "一方通行"
+ },
+ "101330010": {
+  "second_name": "慣れない平和",
+  "gachaText": "……俺がココにいることに\nなンか文句でもあンのかよ？",
+  "description": "一方通行"
+ },
+ "101330011": {
+  "second_name": "白い怪物",
+  "gachaText": "……面倒臭せェ状況だな。",
+  "description": "一方通行"
+ },
+ "101332001": {
+  "second_name": "グループ",
+  "gachaText": "悪ィが、こっから先は一方通行だ",
+  "description": "一方通行（杖）"
+ },
+ "101335001": {
+  "second_name": "学園都市最強",
+  "gachaText": "手間ァかけさせやがって\nクソッタレが",
+  "description": "一方通行"
+ },
+ "101430001": {
+  "second_name": "神秘の否定者",
+  "gachaText": "まぁ、本来ここは\n私の出てくるべき段階ではないのだがね",
+  "description": "アレイスター＝クロウリー"
+ },
+ "101530001": {
+  "second_name": "ヒューズ＝カザキリ",
+  "gachaText": "もう誰も傷つけさせたりなんかしない！",
+  "description": "風斬 氷華"
+ },
+ "101630001": {
+  "second_name": "猟犬部隊",
+  "gachaText": "テメェは安心してここで潰れて\n壁の染みにでもなっててくれ",
+  "description": "木原 数多"
+ },
+ "101725001": {
+  "second_name": "座標移動",
+  "description": "結標 淡希"
+ },
+ "101730001": {
+  "second_name": "グループ",
+  "gachaText": "言ったでしょう？\n物体に手を触れる必要なんかないって",
+  "description": "結標 淡希"
+ },
+ "101730002": {
+  "second_name": "真心ご奉仕",
+  "gachaText": "やるからには全力で行かせてもらうわね",
+  "description": "結標 淡希"
+ },
+ "101730003": {
+  "second_name": "聖夜の座標移動",
+  "gachaText": "あなたもプレゼントが欲しいの？\n……願いが叶うといいわね",
+  "description": "結標 淡希"
+ },
+ "101821001": {
+  "second_name": "窒素装甲",
+  "description": "絹旗 最愛"
+ },
+ "101830001": {
+  "second_name": "水上遊泳",
+  "gachaText": "私の水着に、超見蕩れてしまいましたか？",
+  "description": "絹旗 最愛"
+ },
+ "101830002": {
+  "second_name": "アイテム",
+  "gachaText": "分かってないですね\n実は私は超スタイルいいですよ",
+  "description": "絹旗 最愛"
+ },
+ "101830003": {
+  "second_name": "一点突破",
+  "gachaText": "命以外何もかも失った\n超クソッタレな人生がお待ちかねです",
+  "description": "絹旗 最愛"
+ },
+ "101830004": {
+  "second_name": "湯涼み",
+  "gachaText": "浴衣姿の私を超見られるなんて\nラッキーですね",
+  "description": "絹旗 最愛"
+ },
+ "101830005": {
+  "second_name": "振袖日和",
+  "gachaText": "お正月を満喫しないと\n超勿体ないですよ",
+  "description": "絹旗 最愛"
+ },
+ "101830006": {
+  "second_name": "暗部のくノ一",
+  "gachaText": "見せてあげましょう\n私の忍術に超お任せです",
+  "description": "絹旗 最愛"
+ },
+ "101830008": {
+  "second_name": "ビューティフル・アーマー",
+  "gachaText": "超気分爽快ってやつですかね。",
+  "description": "絹旗 最愛"
+ },
+ "101922001": {
+  "second_name": "トラップマスター",
+  "description": "フレンダ"
+ },
+ "101930001": {
+  "second_name": "水辺の悪戯",
+  "gachaText": "水着は、やっぱ誰かに見せるために\nあるよねー",
+  "description": "フレンダ"
+ },
+ "101930002": {
+  "second_name": "アイテム",
+  "gachaText": "秋冬のサバは脂がノって美味いって訳よ",
+  "description": "フレンダ＝セイヴェルン"
+ },
+ "101930003": {
+  "second_name": "待ち伏せ",
+  "gachaText": "衝撃注意でキュートなドール達と、\n美少女登場！",
+  "description": "フレンダ＝セイヴェルン"
+ },
+ "101930004": {
+  "second_name": "和傘小町",
+  "gachaText": "結局、私の魅力は\n振袖でさらに輝くって訳よ",
+  "description": "フレンダ＝セイヴェルン"
+ },
+ "101930005": {
+  "second_name": "楽天的花嫁",
+  "gachaText": "結局、私の花嫁姿が一番って訳よ！",
+  "description": "フレンダ＝セイヴェルン"
+ },
+ "101930007": {
+  "second_name": "夏満喫レディ",
+  "gachaText": "結局、夏を満喫しちゃうって訳よ！",
+  "description": "フレンダ＝セイヴェルン"
+ },
+ "102111001": {
+  "second_name": "量産型クローン",
+  "description": "御坂妹"
+ },
+ "102125001": {
+  "second_name": "欠陥電気",
+  "description": "御坂妹"
+ },
+ "102130002": {
+  "second_name": "真夏の休日",
+  "gachaText": "何故だか今日は視線を多く感じます、\nとミサカは首を傾げます",
+  "description": "御坂妹"
+ },
+ "102130003": {
+  "second_name": "メイド訓練中",
+  "gachaText": "炊事に洗濯、敵対者の排除など、\n全てミサカにお任せください",
+  "description": "御坂妹"
+ },
+ "102130004": {
+  "second_name": "バルーンハンター",
+  "gachaText": "ミサカを捉えるのは容易ではありませんよ、\nとミサカは忠告します",
+  "description": "御坂妹"
+ },
+ "102130005": {
+  "second_name": "超電磁投射砲実験装備型",
+  "gachaText": "いまこそ真の実力を……\nとミサカは窮地に参上します",
+  "description": "御坂妹"
+ },
+ "102130006": {
+  "second_name": "鋼鉄破り",
+  "gachaText": "ミサカなら、反動の衝撃を受け流し\nフルオート連射も可能です",
+  "description": "御坂妹"
+ },
+ "102130007": {
+  "second_name": "ドクターS",
+  "gachaText": "どんな病も見逃しませんよ、\nとミサカはメガネを光らせます",
+  "description": "御坂妹"
+ },
+ "102130008": {
+  "second_name": "シスターズ・コップ",
+  "gachaText": "何故ミサカに捕まるのか……\n自分の胸に聞いてみることです",
+  "description": "御坂妹"
+ },
+ "102130009": {
+  "second_name": "気分上々",
+  "gachaText": "ミサカの可愛さ大爆発です、\nとミサカは自分で言ってみます",
+  "description": "妹達"
+ },
+ "102131001": {
+  "second_name": "被検体",
+  "gachaText": "これより標的の排除を開始します",
+  "description": "御坂妹"
+ },
+ "102230001": {
+  "second_name": "二〇〇〇一号",
+  "gachaText": "もう大丈夫だよ、\nってミサカはミサカは手を伸ばしてみる",
+  "description": "打ち止め"
+ },
+ "102230002": {
+  "second_name": "万全介護",
+  "gachaText": "心配ご無用！\nミサカの手厚い看護は完璧なのだー！",
+  "description": "打ち止め"
+ },
+ "102230003": {
+  "second_name": "両手の中のクリスマス",
+  "gachaText": "素敵なクリスマスになる\nってミサカはミサカは信じてみる。",
+  "description": "打ち止め"
+ },
+ "102411001": {
+  "second_name": "魔術師",
+  "description": "ステイル"
+ },
+ "102421001": {
+  "second_name": "ルーンの使い手",
+  "description": "ステイル"
+ },
+ "102430002": {
+  "second_name": "仮面の男",
+  "gachaText": "ハッピーハロウィン\nチッ、慣れないことは言うものじゃないな！",
+  "description": "ステイル＝マグヌス"
+ },
+ "102430003": {
+  "second_name": "バトラー",
+  "gachaText": "これも任務というなら、こなしてみせるさ",
+  "description": "ステイル＝マグヌス"
+ },
+ "102430004": {
+  "second_name": "傾奇者",
+  "gachaText": "かぶきもの？　上等だね\n元々型にはまるのが嫌いでね",
+  "description": "ステイル=マグヌス"
+ },
+ "102431001": {
+  "second_name": "天才魔術師",
+  "gachaText": "残らず焼き尽してやる",
+  "description": "ステイル"
+ },
+ "102512001": {
+  "second_name": "魔術師",
+  "description": "神裂 火織"
+ },
+ "102522001": {
+  "second_name": "七天七刀",
+  "description": "神裂 火織"
+ },
+ "102530002": {
+  "second_name": "サンセットビーチ",
+  "gachaText": "何か言いたそうな顔をしていますが……",
+  "description": "神裂 火織"
+ },
+ "102530003": {
+  "second_name": "黒衣の令嬢",
+  "gachaText": "神裂火織？誰のことですか？\n私は通りすがりの謎の魔女です",
+  "description": "神裂 火織"
+ },
+ "102530004": {
+  "second_name": "堕天使メイド",
+  "gachaText": "どうしてこの服を着てしまったのか、\n私にも分からないのです",
+  "description": "神裂 火織"
+ },
+ "102530005": {
+  "second_name": "月華の兎",
+  "gachaText": "な、何がバニーですかっ！\nこんな格好では戦闘など、ううっ……",
+  "description": "神裂 火織"
+ },
+ "102530006": {
+  "second_name": "天草式十字凄教",
+  "gachaText": "新生天草式十字凄教の女教皇として！",
+  "description": "神裂 火織"
+ },
+ "102530007": {
+  "second_name": "大太刀の花嫁",
+  "gachaText": "あなたからの愛に応え、\n永遠に守ることを誓いましょう",
+  "description": "神裂 火織"
+ },
+ "102530008": {
+  "second_name": "凛々華麗",
+  "gachaText": "さぁ、来なさい\nこの私が相手です",
+  "description": "神裂 火織"
+ },
+ "102530009": {
+  "second_name": "狼メイド",
+  "gachaText": "少し思い切り過ぎましたかね……\nって、どこを見てるのですか！",
+  "description": "神裂 火織"
+ },
+ "102530010": {
+  "second_name": "浴衣弁天",
+  "gachaText": "たまには、ゆっくり\nしていきませんか？",
+  "description": "神裂 火織"
+ },
+ "102530011": {
+  "second_name": "部活少女",
+  "gachaText": "何を呆けてるんです？\n朝礼に遅刻しますよ",
+  "description": "神裂 火織"
+ },
+ "102530012": {
+  "second_name": "聖夜の付添人",
+  "gachaText": "あくまで仕事として\n来ていたつもりだったんですけどね。",
+  "description": "神裂 火織"
+ },
+ "102530013": {
+  "second_name": "鋼鉄の羽の霊装",
+  "gachaText": "目視でターゲットを確認。\n……突入します。",
+  "description": "神裂 火織"
+ },
+ "102532001": {
+  "second_name": "聖人",
+  "gachaText": "あなたの相手は、この私です",
+  "description": "神裂 火織"
+ },
+ "102713001": {
+  "second_name": "魔術師",
+  "description": "シェリー＝クロムウェル"
+ },
+ "102731001": {
+  "second_name": "ゴーレム使い",
+  "gachaText": "とっとと殺し合いましょうか",
+  "description": "シェリー＝クロムウェル"
+ },
+ "102830001": {
+  "second_name": "暗号解読の専門家",
+  "gachaText": "立ち上がり、戦わねばならない時、\nなのでございますね",
+  "description": "オルソラ＝アクィナス"
+ },
+ "102830002": {
+  "second_name": "サンタのお仕事",
+  "gachaText": "あなたにも素敵なプレゼントを\n用意しているのでございますよ。",
+  "description": "オルソラ＝アクィナス"
+ },
+ "102924001": {
+  "second_name": "天草式十字凄教",
+  "description": "建宮 斎字"
+ },
+ "102930002": {
+  "second_name": "奇術師",
+  "gachaText": "天草式ショータイムの時間だ\n瞬きは厳禁……なのよな",
+  "description": "建宮 斎字"
+ },
+ "102933001": {
+  "second_name": "兄貴分",
+  "gachaText": "建宮斎字、参る",
+  "description": "建宮 斎字"
+ },
+ "103023001": {
+  "second_name": "天草式十字凄教",
+  "description": "五和"
+ },
+ "103030001": {
+  "second_name": "サマーバケーション",
+  "gachaText": "きょ、今日は暑いので……\nよかったら、おしぼりどうぞ！",
+  "description": "五和"
+ },
+ "103030002": {
+  "second_name": "魅惑のサンタ服",
+  "gachaText": "メリークリスマス、です。\nた、丈が短すぎます、かね……？",
+  "description": "五和"
+ },
+ "103030003": {
+  "second_name": "大精霊チラメイド",
+  "gachaText": "こ、この衣装はそのっ、最終兵器なんです！\nい、いかがでしょうか？",
+  "description": "五和"
+ },
+ "103030004": {
+  "second_name": "月華の兎",
+  "gachaText": "似合って、ますか？\nぴょ、ぴょーん。なんて、言ってみたり……",
+  "description": "五和"
+ },
+ "103030005": {
+  "second_name": "七教七刃",
+  "gachaText": "ようやく、あなたはボロを出してくれました\n決定的なボロを",
+  "description": "五和"
+ },
+ "103030006": {
+  "second_name": "渚のブライド",
+  "gachaText": "ふ、不束者ですが……\nよ、よろしくお願いします！",
+  "description": "五和"
+ },
+ "103030007": {
+  "second_name": "カジノディーラー",
+  "gachaText": "アツい勝負、してみませんか？",
+  "description": "五和"
+ },
+ "103030008": {
+  "second_name": "海軍用船上槍",
+  "gachaText": "敵が何であれ、\n私たちのやるべきことは一つです",
+  "description": "五和"
+ },
+ "103030009": {
+  "second_name": "助っ人パティシエ",
+  "gachaText": "お菓子を召し上がる前に\nおしぼりをどうぞ！",
+  "description": "五和"
+ },
+ "103030010": {
+  "second_name": "湯上り撫子",
+  "gachaText": "すみません\nお先にお湯、頂いてしまいました",
+  "description": "五和"
+ },
+ "103030011": {
+  "second_name": "図書委員",
+  "gachaText": "ちゃんと文学少女っぽく見えてますかね？",
+  "description": "五和"
+ },
+ "103114001": {
+  "second_name": "シスター",
+  "description": "アニェーゼ"
+ },
+ "103130001": {
+  "second_name": "適正者",
+  "gachaText": "ハッ、貴方の疑問通りですよ",
+  "description": "アニェーゼ"
+ },
+ "103211001": {
+  "second_name": "シスター",
+  "description": "ルチア"
+ },
+ "103315001": {
+  "second_name": "シスター",
+  "description": "アンジェレネ"
+ },
+ "103422001": {
+  "second_name": "御使堕し",
+  "description": "ミーシャ＝クロイツェフ"
+ },
+ "103430001": {
+  "second_name": "双翼の大天使",
+  "gachaText": "問一\n『御使堕し』を引き起こしたのは貴方か",
+  "description": "ミーシャ=クロイツェフ"
+ },
+ "103530001": {
+  "second_name": "今の居場所",
+  "gachaText": "女だからって、甘く見ないで！\nさぁ大人しくなさい！",
+  "description": "固法 美偉"
+ },
+ "103630001": {
+  "second_name": "正義への憧れ",
+  "gachaText": "風紀委員として、この場を収めてみせます！",
+  "description": "初春 飾利"
+ },
+ "103630002": {
+  "second_name": "金魚との大一番",
+  "gachaText": "目指せ！　露店全制覇、です！",
+  "description": "初春 飾利"
+ },
+ "103730001": {
+  "second_name": "ピンチヒッター",
+  "gachaText": "あたしの友達に、手を……出すなあーっ！",
+  "description": "佐天 涙子"
+ },
+ "103730002": {
+  "second_name": "いたずら夢魔",
+  "gachaText": "正直、ちょっと照れちゃう気持ちもなくはないんだけどね",
+  "description": "佐天 涙子"
+ },
+ "103730003": {
+  "second_name": "無病息災",
+  "gachaText": "今年こそ、念願成就。頑張るよー",
+  "description": "佐天 涙子"
+ },
+ "103730004": {
+  "second_name": "穴場スポットにご招待",
+  "gachaText": "忘れられない思い出にしましょう♪",
+  "description": "佐天 涙子"
+ },
+ "103730006": {
+  "second_name": "才気煥発",
+  "gachaText": "どうです？\nえへへ……似合ってますか？",
+  "description": "佐天 涙子"
+ },
+ "103730007": {
+  "second_name": "トナカイスケーター",
+  "gachaText": "素敵なクリスマスに、\nあたしがしてみせますよ！",
+  "description": "佐天 涙子"
+ },
+ "103730008": {
+  "second_name": "夏満喫ガール",
+  "gachaText": "細かいことは気にせずに\n楽しまなきゃ損ってもんですよ！",
+  "description": "佐天 涙子"
+ },
+ "103823001": {
+  "second_name": "黄金錬成",
+  "description": "アウレオルス"
+ },
+ "103830001": {
+  "second_name": "叛逆の錬金術師",
+  "gachaText": "我が黄金錬成に逃げ道はなし",
+  "description": "アウレオルス＝イザード"
+ },
+ "104013001": {
+  "second_name": "魔術師",
+  "description": "オリアナ＝トムソン"
+ },
+ "104021001": {
+  "second_name": "速記原典",
+  "description": "オリアナ＝トムソン"
+ },
+ "104030001": {
+  "second_name": "追跡封じ",
+  "gachaText": "私は、私の名は――\n――礎を担いし者（Basis104)！！",
+  "description": "オリアナ＝トムソン"
+ },
+ "104030002": {
+  "second_name": "一夜限りのサンタ",
+  "gachaText": "お姉さんにこんな服を着せるなんて、\nイケナイ子ねぇ",
+  "description": "オリアナ"
+ },
+ "104030004": {
+  "second_name": "トワイライトメモリー",
+  "gachaText": "お姉さんの水着姿……\nちょっと刺激が強すぎるかしら？",
+  "description": "オリアナ＝トムソン"
+ },
+ "104030005": {
+  "second_name": "愛の運び屋",
+  "gachaText": "熱い視線にお姉さん、\nチョコみたいに溶けちゃいそう♪",
+  "description": "オリアナ=トムソン"
+ },
+ "104030006": {
+  "second_name": "月夜の秘匿",
+  "gachaText": "あら、困った子ね。\nお月様を見に来たんじゃなかったの？",
+  "description": "オリアナ＝トムソン"
+ },
+ "104130001": {
+  "second_name": "多才能力",
+  "gachaText": "この街全てを敵に回しても……\nやめる訳にはいかないんだぁ！",
+  "description": "木山 春生"
+ },
+ "104230001": {
+  "second_name": "学園都市第二位",
+  "gachaText": "俺の『未元物質』に、常識は通用しねぇ",
+  "description": "垣根 帝督"
+ },
+ "104230002": {
+  "second_name": "潜入捜査",
+  "gachaText": "結構サマになってきたんじゃね？",
+  "description": "垣根 帝督"
+ },
+ "104230003": {
+  "second_name": "煌めく聖夜",
+  "gachaText": "クリスマスにまで、クソご苦労だな",
+  "description": "垣根 帝督"
+ },
+ "104230004": {
+  "second_name": "暗闇の風雅",
+  "gachaText": "暑苦しいのはごめんだね。",
+  "description": "垣根 帝督"
+ },
+ "104230005": {
+  "second_name": "超能力者の価値",
+  "gachaText": "本当の超能力者の価値を\n教えてやるよ。",
+  "description": "垣根 帝督"
+ },
+ "104330001": {
+  "second_name": "真夏の魔術師",
+  "gachaText": "さては見惚れているな？\n無理もない事だ。許してやろう",
+  "description": "レイヴィニア"
+ },
+ "104330002": {
+  "second_name": "クリスマスパーティー",
+  "gachaText": "クリスマスはこの私が征服する。\nさあ、パーティーを始めるぞ！",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "104330003": {
+  "second_name": "サディスティックメイド",
+  "gachaText": "お帰りしやがりなさいませ、ご主人様",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "104330004": {
+  "second_name": "ブライドサンシャイン",
+  "gachaText": "最高の人生を噛みしめろよ\nこの私が付いてるんだからな",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "104330005": {
+  "second_name": "純白バニー様",
+  "gachaText": "兎と同じく私もデリケートだ。\n扱いには気をつけろよ。",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "104330007": {
+  "second_name": "スターマイン",
+  "gachaText": "べ、別に\nはしゃいでなどいないからな！",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "104430001": {
+  "second_name": "新入生",
+  "gachaText": "このどす黒い真っ黒が\n学園都市の『闇』だァァァ！！",
+  "description": "黒夜 海鳥"
+ },
+ "104530003": {
+  "second_name": "大海の魔神",
+  "gachaText": "ただ浮いているだけなのだが……\n見ていて楽しいか？",
+  "description": "オティヌス"
+ },
+ "104530006": {
+  "second_name": "黄昏の女神",
+  "gachaText": "この水着が、\n私に似合わない訳が無かろう。",
+  "description": "オティヌス"
+ },
+ "104530008": {
+  "second_name": "闇に堕ちる",
+  "gachaText": "私と共に、\nお前も闇に堕ちてみるか……？",
+  "description": "オティヌス"
+ },
+ "104613001": {
+  "second_name": "梓弓",
+  "description": "闇咲 逢魔"
+ },
+ "105330001": {
+  "second_name": "戦う決意",
+  "gachaText": "わたくしの友人に……\nこれ以上、手出しはさせません！",
+  "description": "湾内 絹保"
+ },
+ "105530001": {
+  "second_name": "挑む決意",
+  "gachaText": "わたくしだって\n黙って見過ごすわけにはいきません",
+  "description": "泡浮 万彬"
+ },
+ "106330001": {
+  "second_name": "神の右席",
+  "gachaText": "『神の右席』の一人、前方のヴェント",
+  "description": "前方のヴェント"
+ },
+ "106330002": {
+  "second_name": "『神の火』",
+  "gachaText": "科学なんかに頼らない、\n温かい法則で世界を満たしてみせる",
+  "description": "前方のヴェント"
+ },
+ "106430001": {
+  "second_name": "神の右席",
+  "gachaText": "後方のアックアである\nすべて行動で示してみせよう",
+  "description": "後方のアックア"
+ },
+ "106430002": {
+  "gachaText": "傭兵崩れであるが\n期待には応えてみせよう",
+  "description": "後方のアックア"
+ },
+ "106430003": {
+  "second_name": "大海の守護者",
+  "gachaText": "傭兵崩れの……\n今は、ライフセーバーである",
+  "description": "後方のアックア"
+ },
+ "106630001": {
+  "second_name": "守るべきもの",
+  "gachaText": "ちくしょう、絶対だ。絶対離さないからな！",
+  "description": "浜面 仕上"
+ },
+ "107030001": {
+  "second_name": "黒鴉部隊隊長",
+  "gachaText": "私は「奇蹟」を信じない。何があろうとも、絶対に",
+  "description": "シャットアウラ=セクウェンツィア"
+ },
+ "107630001": {
+  "second_name": "依頼遂行",
+  "gachaText": "やっぱり、最初から\n能力を使っていれば良かったわね",
+  "description": "心理定規"
+ },
+ "107630002": {
+  "second_name": "ブライドライズ",
+  "gachaText": "気を付けてね、\n女には秘密があるものよ",
+  "description": "心理定規"
+ },
+ "107730001": {
+  "second_name": "カーテナ＝オリジナル",
+  "gachaText": "――遅いぞ豚。そんな事では切断だし",
+  "description": "キャーリサ"
+ },
+ "107730002": {
+  "second_name": "浜辺の太陽",
+  "gachaText": "私の水着姿を拝めるなんて、\nお前は本当に果報者だし",
+  "description": "キャーリサ"
+ },
+ "107930001": {
+  "second_name": "フルンティング",
+  "gachaText": "……私を殺して止めたければ、\nあの『男』を連れてこい",
+  "description": "騎士団長"
+ },
+ "108030001": {
+  "second_name": "『尻尾』の霊装",
+  "gachaText": "大正解\n『新たなる光』のレッサーです",
+  "description": "レッサー"
+ },
+ "108030002": {
+  "second_name": "せくしぃプレゼント",
+  "gachaText": "今年のクリスマスは\nせくしぃ＆ぷりてぃに盛り上がりましょう！",
+  "description": "レッサー"
+ },
+ "108030003": {
+  "second_name": "せくしぃマーメイド",
+  "gachaText": "ついに私のせくしぃボディを晒す機会が！\nこれで勝てる！",
+  "description": "レッサー"
+ },
+ "108030004": {
+  "second_name": "めるてぃすいーつ",
+  "gachaText": "小悪魔な私のバレンタインで\nあなたを魅了してあげましょう！",
+  "description": "レッサー"
+ },
+ "108230001": {
+  "second_name": "『知の角杯』",
+  "gachaText": "『知の角杯』を\n使わせてもらおうかしら。",
+  "description": "ベイロープ"
+ },
+ "108430001": {
+  "second_name": "立ちはだかる悪意",
+  "gachaText": "第三次製造計画って言えば、\nミサカの事は分かるかな？",
+  "description": "番外個体"
+ },
+ "109230001": {
+  "second_name": "死霊術師",
+  "gachaText": "私にはやらなければならないことがあるんだ",
+  "description": "エステル＝ローゼンタール"
+ },
+ "109230002": {
+  "second_name": "恩返しバレンタイン",
+  "gachaText": "恩義に報いるためにも\nこのチョコを完成させてみせる！",
+  "description": "エステル＝ローゼンタール"
+ },
+ "109230003": {
+  "second_name": "フラワリングブライド",
+  "gachaText": "わ、私にだって、\nお嫁さんへの憧れはあるぞ……！",
+  "description": "エステル＝ローゼンタール"
+ },
+ "109330001": {
+  "second_name": "天衣装着",
+  "gachaText": "あまり使いたくはないのですが・・・\n本気を出します！",
+  "description": "帆風 潤子"
+ },
+ "109330002": {
+  "second_name": "能力の本質",
+  "gachaText": "淑女を舐めると火傷しますわよ",
+  "description": "帆風 潤子"
+ },
+ "109430001": {
+  "second_name": "『神の如き者』",
+  "gachaText": "……俺様を誰だと思っている？",
+  "description": "右方のフィアンマ"
+ },
+ "109530001": {
+  "second_name": "神の右席",
+  "gachaText": "優先する\n――人体を下位に、小麦粉を上位に",
+  "description": "左方のテッラ"
+ },
+ "109630001": {
+  "second_name": "鉄の秩序",
+  "gachaText": "規則破りには罰が必要だ\nそうは思わんか……？",
+  "description": "寮監"
+ },
+ "109930001": {
+  "second_name": "雷神",
+  "gachaText": "雷神トールとでも自己紹介しておこうかね",
+  "description": "トール"
+ },
+ "110030001": {
+  "second_name": "『北欧王座』",
+  "gachaText": "この世で最も恐ろしい攻撃は、\n『説明のできない力』だ",
+  "description": "オッレルス"
+ },
+ "110230001": {
+  "second_name": "学園都市第七位",
+  "gachaText": "見せてやるよ、本物の根性ってヤツを！！",
+  "description": "削板 軍覇"
+ },
+ "110230002": {
+  "second_name": "根性サンタ",
+  "gachaText": "クリスマスの根性、見せてやるぜ！",
+  "description": "削板 軍覇"
+ },
+ "110230003": {
+  "second_name": "特訓",
+  "gachaText": "特訓を欠かさなきゃ\nこれぐらいは余裕だ！",
+  "description": "削板 軍覇"
+ },
+ "110230004": {
+  "second_name": "必然的なトラブル遭遇",
+  "gachaText": "めでたい時に、後味が悪いような\n真似は出来ねぇからなぁ！",
+  "description": "削板 軍覇"
+ },
+ "110530001": {
+  "second_name": "馳せる願い",
+  "gachaText": "さあ、この恋を終わらせましょう",
+  "description": "烏丸 府蘭"
+ },
+ "111230001": {
+  "second_name": "屍喰部隊",
+  "gachaText": "ボクの叩きつぶしっぷりを\nちゃんと見て勉強するといいよ",
+  "description": "ナル"
+ },
+ "111230002": {
+  "second_name": "夏休みの暗部組織",
+  "gachaText": "やっぱりボクが\nお祭りのフィナーレを飾るべきだよね。",
+  "description": "ナル"
+ },
+ "111330001": {
+  "second_name": "屍喰部隊",
+  "gachaText": "半径１メートルの摩擦係数の制御\nそれがオレの能力さ",
+  "description": "清ヶ"
+ },
+ "111630001": {
+  "second_name": "魂の不在",
+  "gachaText": "‥…ようこそ、歓迎するよ",
+  "description": "ドッペルゲンガー"
+ },
+ "111830001": {
+  "second_name": "スクール",
+  "gachaText": "せめて楽しめる狩りであってくださいよ",
+  "description": "弓箭 猟虎"
+ },
+ "112030001": {
+  "second_name": "夢の舞踏会",
+  "gachaText": "ガラスの靴の試練をくださいな。",
+  "description": "サンドリヨン"
+ },
+ "112330001": {
+  "second_name": "『近衛侍女』",
+  "gachaText": "もうお前の事情なんてどうでも良いんだよ",
+  "description": "シルビア"
+ },
+ "113930001": {
+  "second_name": "液化人影",
+  "gachaText": "あの世で「彼女」に詫びろッッ、学園都市！",
+  "description": "警策 看取"
+ },
+ "114130001": {
+  "second_name": "死体職人",
+  "gachaText": "あの男を処分するため、\n私は全てを捨てて、ここに立っている",
+  "description": "ショチトル"
+ },
+ "115330001": {
+  "second_name": "『原典』の力",
+  "gachaText": "たとえこの身を滅ぼそうとも\n倒さなければならない敵がいる！！",
+  "description": "エツァリ"
+ },
+ "115530001": {
+  "second_name": "絶滅犯",
+  "gachaText": "上里翔流の妹とでも呼んでちょうだい\nああ、義理の方でね",
+  "description": "去鳴"
+ },
+ "116830001": {
+  "second_name": "念動使い",
+  "gachaText": "良い機会です……\nオレの実力を見せてやりますよ",
+  "description": "誉望 万化"
+ },
+ "117430001": {
+  "second_name": "心理穿孔",
+  "gachaText": "私はね、蜜蟻愛愉\n蜂になれなかった蟻",
+  "description": "蜜蟻 愛愉"
+ },
+ "124120001": {
+  "second_name": "死神",
+  "gachaText": "私は一三枚目に描かれる死神なり。\nすなわちサーティーンデス。",
+  "description": "サーティーンデス"
+ },
+ "124130001": {
+  "second_name": "グリムディーヴァ",
+  "gachaText": "恐怖に震えろっ！\n私が新たなるアイドル像を見せてやる！",
+  "description": "サーティーンデス"
+ },
+ "124220001": {
+  "second_name": "Re：死神",
+  "gachaText": "わたしは目的を見つけた。\nもう、止まらない。",
+  "description": "シティマカーブル"
+ },
+ "124230001": {
+  "second_name": "リザレクションスター",
+  "gachaText": "希望を与えてみせるんダヨ。",
+  "description": "シティマカーブル"
+ },
+ "129230001": {
+  "second_name": "拒絶",
+  "gachaText": "チカラが争いを生むのなら……",
+  "description": "一方通行（幼少期）"
+ },
+ "152630001": {
+  "second_name": "大天使",
+  "gachaText": "ｈｂｏ……帰る。正しい。\n在るべき。ｑｅ場所……",
+  "description": "神の力"
+ },
+ "350315000": {
+  "description": "【物理攻撃タイプ】\n異能防御が低い\n味方全体のクリティカル発生率を\n上昇させるスキルを使用"
+ },
+ "351713000": {
+  "description": "【物理攻撃タイプ】\n異能防御が低い\n正面と左右の敵にダメージを与え\n弱体化状態にさせるスキルを使用"
+ },
+ "353412000": {
+  "description": "【物理攻撃タイプ】\n異能防御が低い\n自身の物理攻撃を上昇させ\n不屈状態にさせるスキルを使用"
+ },
+ "500130001": {
+  "second_name": "赤鼻のトナカイ",
+  "gachaText": "どうして上条さんがトナカイに\nならなきゃならないんでせう？",
+  "description": "上条 当麻"
+ },
+ "510630001": {
+  "second_name": "魔神",
+  "gachaText": "お主らの可能性は\nこんなものではないじゃろう！",
+  "description": "僧正"
+ },
+ "700130001": {
+  "second_name": "魔神の理解者",
+  "gachaText": "幸せになる事から背を向けてんじゃねえ！！",
+  "description": "上条 当麻"
+ },
+ "700130002": {
+  "second_name": "竜王の顎",
+  "gachaText": "どうした、言葉にしてみろよ\n言葉のままに歪めてみろよ",
+  "description": "上条 当麻"
+ },
+ "700130003": {
+  "second_name": "竜王の顎・八竜",
+  "gachaText": "他人には任せられねーよ",
+  "description": "上条 当麻"
+ },
+ "700130004": {
+  "second_name": "決着の右腕",
+  "gachaText": "言ったろ、もう終わりだ。",
+  "description": "上条 当麻"
+ },
+ "700230001": {
+  "second_name": "自動書記",
+  "gachaText": "警告…結界の貫通を確認…敵性…\n確認次第…自動排除を開始します",
+  "description": "インデックス"
+ },
+ "700230002": {
+  "second_name": "修道巫女",
+  "gachaText": "巫女さんの役目も、\nしっかり果たしてみせるんだよ！",
+  "description": "インデックス"
+ },
+ "700230003": {
+  "second_name": "超機動少女カナミン",
+  "gachaText": "いまこそ、\n超機動少女カナミンの出番なんだよ！",
+  "description": "インデックス"
+ },
+ "700430001": {
+  "gachaText": "（もう二度とあんな思いをする人を出さないよう止めなくちゃ）",
+  "description": "御坂 美琴"
+ },
+ "700430002": {
+  "second_name": "月夜の妖花",
+  "gachaText": "い、いくら無礼講だからって\nこんな格好であの馬鹿の前に……！？",
+  "description": "御坂 美琴"
+ },
+ "700430003": {
+  "second_name": "対魔術式駆動鎧改良版",
+  "gachaText": "命中確認、撃破完了、と",
+  "description": "御坂 美琴"
+ },
+ "700530001": {
+  "second_name": "確かな絆",
+  "gachaText": "この幸せを守るためなら\n黒子はなんだってやり遂げますの",
+  "description": "白井 黒子"
+ },
+ "701030001": {
+  "second_name": "蜂蜜色の少女",
+  "gachaText": "これが夢なら、\nずっと覚めないでいてくれないかしらぁ",
+  "description": "食蜂 操祈"
+ },
+ "701030002": {
+  "second_name": "蜂蜜色のアイドル",
+  "gachaText": "ようやく本当の私の出番力、\nなんダゾ☆",
+  "description": "食蜂 操祈"
+ },
+ "701030003": {
+  "second_name": "ＦＯＭＯ",
+  "gachaText": "彼を助けるためだったら、\n切り札なんか大人気なく連発するわ。",
+  "description": "食蜂 操祈"
+ },
+ "701130001": {
+  "second_name": "『体晶』",
+  "gachaText": "これが『アイテム』……\nそうなんだろ？",
+  "description": "麦野 沈利"
+ },
+ "701330001": {
+  "second_name": "白い翼",
+  "gachaText": " ……そォだな\n俺も、ずっと一緒にいたかった",
+  "description": "一方通行"
+ },
+ "701330002": {
+  "second_name": "『絶対偶像進化』計画",
+  "gachaText": "イイから黙って\n俺サマの歌を聞きやがれ、三下共ォ！",
+  "description": "一方通行"
+ },
+ "701330003": {
+  "second_name": "ハンドカフス",
+  "gachaText": "野望を始めよォぜ",
+  "description": "一方通行"
+ },
+ "701330004": {
+  "second_name": "人造の樹",
+  "gachaText": "とっとと本番始めるぞ。",
+  "description": "一方通行"
+ },
+ "702530001": {
+  "second_name": "聖人巫女",
+  "gachaText": "あなたの未来に、\n福来りますように",
+  "description": "神裂 火織"
+ },
+ "702830001": {
+  "second_name": "『神威混淆』",
+  "gachaText": "さあさ、逃げずにこちらへ\n私の手をお取りください",
+  "description": "オルソラ＝アクィナス"
+ },
+ "703730001": {
+  "second_name": "超電磁砲",
+  "gachaText": "常盤台の超電磁砲、佐天涙子登場！\nってね",
+  "description": "佐天 涙子"
+ },
+ "704230001": {
+  "second_name": "復活の未元物質",
+  "gachaText": "俺の『未元物質』は、\nこの世界でどこまで通用するんだ？",
+  "description": "垣根 帝督"
+ },
+ "704330001": {
+  "second_name": "明け色の陽射し",
+  "gachaText": "魔術結社のトップをヘッドハントとは\n度胸はあるみたいだな？",
+  "description": "レイヴィニア"
+ },
+ "704330002": {
+  "second_name": "明け色のアイドル",
+  "gachaText": "この私が、\nアイドルの歴史を塗り替えてやろう！",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "704330003": {
+  "second_name": "『魔神』に届く力",
+  "gachaText": "そっちのオティヌス。\nお前も一緒にかかってきても構わんぞ。",
+  "description": "レイヴィニア＝バードウェイ"
+ },
+ "704530001": {
+  "second_name": "魔神",
+  "gachaText": "魔神たるこの私にたどり着いたこと、\n褒めてやってもいい",
+  "description": "オティヌス"
+ },
+ "704530002": {
+  "second_name": "神懸かりアイドル",
+  "gachaText": "オン・ステージだ\n精々目に焼き付けるんだな",
+  "description": "オティヌス"
+ },
+ "706630001": {
+  "second_name": "自身の手で",
+  "gachaText": "補助はいらねぇ\nこいつは自分の手でやらなくちゃな！",
+  "description": "浜面 仕上"
+ },
+ "709430001": {
+  "second_name": "神の右席",
+  "gachaText": "右方のフィアンマって言えば、\n分かってくれるかな？",
+  "description": "右方のフィアンマ"
+ },
+ "709930001": {
+  "second_name": "全能神",
+  "gachaText": "お前に見せてやるよ……\n全能神トールってヤツを",
+  "description": "トール"
+ },
+ "710230001": {
+  "second_name": "『原石』",
+  "gachaText": "ここはちょっと根性出す\nまぁ、そんな訳だから……本気で潰すぞ",
+  "description": "削板 軍覇"
+ },
+ "710330001": {
+  "second_name": "理想送り",
+  "gachaText": "ぼくは上里翔流\nどこにでもいる平凡な高校生さ",
+  "description": "上里 翔流"
+ },
+ "710730001": {
+  "second_name": "魔神",
+  "gachaText": "私？　強いて答えるなら、神様かしらね",
+  "description": "ネフテュス"
+ },
+ "710830001": {
+  "second_name": "魔神",
+  "gachaText": "だいじょうーぶ☆　この神様にお任せあれー",
+  "description": "娘々"
+ },
+ "710830002": {
+  "second_name": "魔神のバカンス",
+  "gachaText": "面白そうなのはっけーん☆\n逃がさないよー",
+  "description": "娘々"
+ },
+ "713230001": {
+  "second_name": "黒猫祭祀秘録",
+  "gachaText": "我が真なる名は\n問答型思考補助式人工知能",
+  "description": "ミナ＝メイザース"
+ },
+ "717930001": {
+  "second_name": "対魔術式駆動鎧",
+  "gachaText": "あらゆる魔術を撃滅するために。",
+  "description": "木原 脳幹"
+ },
+ "720330001": {
+  "second_name": "数ある可能性の一つ",
+  "gachaText": "では――魔術と科学\n私が区切った世界の全てをぶっ壊すか",
+  "description": "アレイスター＝クロウリー（少女）"
+ },
+ "720330002": {
+  "second_name": "アイドルの可能性",
+  "gachaText": "それでは、新時代のアイドルを\n見せてやろうではないか。",
+  "description": "アレイスター＝クロウリー（少女）"
+ },
+ "723430001": {
+  "second_name": "深淵の支配者",
+  "gachaText": "大悪魔が行くぞ、アレイスター。\n貴様から端を発した因縁がな。",
+  "description": "コロンゾン"
+ },
+ "724130001": {
+  "second_name": "死を司る魔術師",
+  "gachaText": "私はあらゆる死の象徴を得物に変える。\n死の全てを掌握するっ！",
+  "description": "サーティーンデス"
+ },
+ "724230001": {
+  "second_name": "死を退けるもの",
+  "gachaText": "……この街にいても良いのカナ？",
+  "description": "シティマカーブル"
+ },
+ "724430001": {
+  "second_name": "『予測不能の状況』",
+  "gachaText": "わたしのアクシデントで\n台無しにするわよ",
+  "description": "ダイアン＝フォーチュン"
+ },
+ "724430002": {
+  "second_name": "黒猫の魔女",
+  "gachaText": "『黒猫の魔女姉妹』と\n名乗れる日は近いのかしら？",
+  "description": "ダイアン＝フォーチュン"
+ },
+ "724530001": {
+  "second_name": "底なしの闇",
+  "gachaText": "宿敵の能力を奪って無双三昧なんて\nいかにもロマンですよねえ、先生ッ！",
+  "description": "木原 唯一"
+ },
+ "724630001": {
+  "second_name": "ベルシ",
+  "gachaText": "だからこれは、\nせめてもの復讐さ。",
+  "description": "木原 加群"
+ },
+ "725330001": {
+  "second_name": "邪悪の樹",
+  "gachaText": "我は一〇の球体のいずれにも\n居場所を持たぬ悪魔なり",
+  "description": "クリファパズル５４５"
+ },
+ "728830001": {
+  "second_name": "＃０２８",
+  "gachaText": "経過は良好",
+  "description": "恋査"
+ },
+ "729730001": {
+  "second_name": "『黄金』の頂点",
+  "gachaText": "『黄金』の長たる俺に何を期待すると？",
+  "description": "マグレガー＝メイザース"
+ },
+ "780030000": {
+  "second_name": "科学×魔術の時",
+  "gachaText": "そのふざけた幻想を……\nぶち壊すんだよ！",
+  "description": "上条 当麻&インデックス"
+ },
+ "780130000": {
+  "second_name": "最強の絆",
+  "gachaText": "今日の私達は……\n一味違いますの！",
+  "description": "御坂美琴&白井黒子"
+ },
+ "780230000": {
+  "second_name": "最強と最弱",
+  "gachaText": "悪りィが、こっから先は……\n一方通行だ！",
+  "description": "一方通行&上条 当麻"
+ },
+ "903230001": {
+  "second_name": "十字教徒",
+  "gachaText": "防御を軽視！\n玉砕覚悟で我らが主の敵を殲滅せよ！",
+  "description": "ルチア"
+ },
+ "903330001": {
+  "second_name": "十字教徒",
+  "gachaText": "きたれ！一二使徒のひとつ！",
+  "description": "アンジェレネ"
+ },
+ "910130001": {
+  "second_name": "報復の暗殺者",
+  "gachaText": "銃弾から逃れるにしては、\n逃走ルートが直線過ぎませんかね？",
+  "description": "ステファニー＝ゴージャスパレス"
+ },
+ "912830001": {
+  "second_name": "MAR付属研究所所長",
+  "gachaText": "あら、知らなかった？\n私のミドルネーム、木原よ。",
+  "description": "テレスティーナ＝木原＝ライフライン"
+ },
+ "919530001": {
+  "second_name": "ゲリラライブ",
+  "gachaText": "ワンマン野外ライブ、\n朝までオールで頑張っちゃうぞぉぉぉぉ！",
+  "description": "扶桑 彩愛"
+ },
+ "952730001": {
+  "second_name": "聖守護天使",
+  "gachaText": "会いたがっていただろう、この私に\nだから私は現れた",
+  "description": "エイワス"
+ }
+}

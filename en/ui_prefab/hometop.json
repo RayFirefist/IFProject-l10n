@@ -1,0 +1,17 @@
+{
+    "Base/CharaSerif/SerifLabel/NameText": "Character Name",
+    "Base/LeftButtons/MotionViewer/Text": "Motion Viewer",
+    "Base/LeftButtons/RunGame/Text": "Run Game",
+    "Base/LeftObjects1/Campaign/01CloseType/IconList3orless/BeginnerBoostGrid/BeginnerBoost/Count/Num": "1 Day Left",
+    "Base/LeftObjects1/Campaign/01CloseType/IconList3orless/PLvSupportGrid/PLvSupport/Count/Num": "Up to PLv.999",
+    "Base/LeftObjects1/Campaign/01CloseType/IconList3orless/RunGameGrid/RunGame/Count/Num": "1 Day Left",
+    "Base/LeftObjects1/Campaign/01CloseType/IconList4more/Viewport/CampaignGridLine/BeginnerBoostGrid/BeginnerBoost/Count/Num": "1 Day Left",
+    "Base/LeftObjects1/Campaign/01CloseType/IconList4more/Viewport/CampaignGridLine/PLvSupportGrid/PLvSupport/Count/Num": "Up to PLv.999",
+    "Base/LeftObjects1/Campaign/01CloseType/IconList4more/Viewport/CampaignGridLine/RunGameGrid/RunGame/Count/Num": "1 Day Left",
+    "Base/LeftObjects1/Campaign/02OpenType/CampaignGrid/BeginnerBoostGrid/BeginnerBoost/Count/Num": "1 Day Left",
+    "Base/LeftObjects1/Campaign/02OpenType/CampaignGrid/PLvSupportGrid/PLvSupport/Count/Num": "Up to PLv.999",
+    "Base/LeftObjects1/Campaign/02OpenType/CampaignGrid/RunGameGrid/RunGame/Count/Num": "1 Day Left",
+    "MyCharaBase/LeftObjects2/CharaInfo/CpGauge/Label": "CP Rank",
+    "MyCharaBase/LeftObjects2/CharaInfo/MyCharaName": "WWWWWWWWWWWWWWW",
+    "MyCharaBase/LeftObjects2/CharaInfo/RewardListBtn/RewardList/Text": "CP Rank Reward"
+}

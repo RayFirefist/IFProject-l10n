@@ -1,0 +1,10 @@
+{
+ "Base/Bottom/Caution/WarningText/Text": "所持上限を超える場合はプレゼントボックスに送られます",
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/InnerBase/ItemNum/HaveLabel": "所持数",
+ "Base/InnerBase/Money/HaveLabel": "所持数",
+ "Base/Message": "○○○コイン×800を消費して、\r\n以下のアイテムと交換しますか？",
+ "Base/Title/SubTitleText": "- EXCHANGE CONFIRMATION -",
+ "Base/Title/TitleText": "交換確認"
+}

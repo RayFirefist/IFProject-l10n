@@ -1,0 +1,8 @@
+{
+ "Base/Button/Button1/Button1": "キャンセル",
+ "Base/Button/Button2/Button2": "OK",
+ "Base/Message": "このプレイヤーから招待を受けます。\nよろしいですか？",
+ "Base/Text": "一度招待を受けると、別のプレイヤーから招待を受けられなくなります",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "招待者プレイヤー確認"
+}

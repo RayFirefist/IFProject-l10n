@@ -1,0 +1,13 @@
+{
+ "AddDamageRateBalloon_ForCLASS/BG/AddDamageRateText": "与ダメ合計＋<color=#13BF86>80%</color>",
+ "CharacterAssistTmb/EmptyIcon/Text2": "EMPTY",
+ "CharacterAssistTmb/Frame/FrameLabel/CardType/Text": "ASSIST",
+ "CharacterBattleTmb/EmptyIcon/Text2": "EMPTY",
+ "CharacterBattleTmb/Frame/FrameLabel/CardType/Text": "BATTLE",
+ "CharacterBattleTmb/Labels/SkillCT/Text": "SKILL CT +1",
+ "CharacterTotal/Base/HpLabel": "HP",
+ "CharacterTotal/Base/Power": "総戦力",
+ "Collabo/Text": "連携中",
+ "Dead/Text": "戦闘\n不能",
+ "Selected/Text": "選択中"
+}

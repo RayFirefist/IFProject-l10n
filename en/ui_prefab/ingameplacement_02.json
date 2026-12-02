@@ -1,0 +1,7 @@
+{
+ "FrontCanvasObject/SafeArea/CharaIcons/EnemyBase/TeamLabel/Text": "ENEMY TEAM",
+ "FrontCanvasObject/SafeArea/CharaIcons/PlayerBase/TeamLabel/Text": "PLAYER TEAM",
+ "FrontCanvasObject/SafeArea/FrontPlacement/ButtonBottomLeft/ChangeButtonFrame/ChangeButton/ChangeDisable/ChangeRemain": "あと５ターン",
+ "FrontCanvasObject/SafeArea/FrontPlacement/ButtonBottomLeft/ChangeButtonFrame/ChangeButton/Text": "キャラ交代",
+ "FrontCanvasObject/SafeArea/FrontPlacement/ButtonBottomRightBase/ButtonBottomRight/Text": "攻撃開始"
+}

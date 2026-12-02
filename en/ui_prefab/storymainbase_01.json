@@ -1,0 +1,15 @@
+{
+ "StoryMainBase/StoryMain/Series/Button1/Label/Label": "禁書目録\n",
+ "StoryMainBase/StoryMain/Series/Button1/Label/LabelSub": "Index",
+ "StoryMainBase/StoryMain/Series/Button2/Label/Label": "超電磁砲",
+ "StoryMainBase/StoryMain/Series/Button2/Label/LabelSub": "Railgun",
+ "StoryMainBase/StoryMain/Series/Button3/Label/Label": "一方通行",
+ "StoryMainBase/StoryMain/Series/Button3/Label/LabelSub": "Accelerator",
+ "StoryMainBase/StoryMain/Title/Text": "第1章 学園都市編学園あああ１３字",
+ "StoryMainBase/StoryMainChapter/Title/SummaryButton/Label": "あらすじ",
+ "StoryMainBase/StoryMainChapter/Title/Text": "第1章 学園都市編学園あああ１３字",
+ "StoryMainBase/TabRoot/TabHard/TextOff": "HARD",
+ "StoryMainBase/TabRoot/TabHard/TextOn": "HARD",
+ "StoryMainBase/TabRoot/TabNormal/TextOff": "NORMAL",
+ "StoryMainBase/TabRoot/TabNormal/TextOn": "NORMAL"
+}

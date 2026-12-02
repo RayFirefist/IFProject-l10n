@@ -1,0 +1,14 @@
+{
+ "Base/BossInfo/Difficulty": "NORMAL",
+ "Base/BossInfo/Rank/Label": "Rank:",
+ "Base/BossList/List/Extreme/Select/Text": "EXTREME",
+ "Base/BossList/List/Hard/Select/Text": "HARD",
+ "Base/BossList/List/Normal/Select/Text": "NORMAL",
+ "Base/BossList/List/VeryHard/Select/Text": "VERYHARD",
+ "Base/CancelButton/Text": "キャンセル",
+ "Base/DropItem/Text": "ドロップアイテム ",
+ "Base/RankingBtn/Text": "貢献度報酬一覧\r\n",
+ "Base/TicketBase/Appear/AppearNum": "1体出現",
+ "Base/Title/DecorationText": "- RAID INFORMATION -",
+ "Base/Title/TitleText": "ボス出現一覧"
+}

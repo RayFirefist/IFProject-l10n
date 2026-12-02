@@ -1,0 +1,14 @@
+{
+ "DifficultsBase/Title/Title/DifficultsText": "ダンジョンの名前ダンジョンの名前\n<color=\"#5370ec\">Normal</color>",
+ "DifficultsBase/Title/Title/DungeonNameText": "ダンジョンの名前ダンジョンの名前",
+ "FooterInfo/Stamina/Label/ChallengeCount": "<color=\"#ff0060\">0</color>/2",
+ "FooterInfo/Stamina/Label/Text": "残り挑戦回数",
+ "RegulationInfo /RuleText": "ルールの詳細が入ります。\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n\n",
+ "RegulationInfo /Title/Text": "特殊ルール：ここにルールが入ります",
+ "TicketButtons/BoostTicket/Points/Label/Text": "所持数",
+ "TicketButtons/BoostTicket/RewardTicket/Label": "報酬2倍チケットを使用する",
+ "TicketButtons/CampaignBadge/BadgeBG/Text01": "MC<color=#FF0060>2倍</color>キャンペーン実施中",
+ "TicketButtons/CampaignBadge/BadgeBG/Text02": "チケット使用で獲得MC合計<color=#FF0060>3倍</color>！",
+ "TicketButtons/ClearTicket/Points/Label/Text": "所持数",
+ "TicketButtons/ClearTicket/SkipTicket/Label": "仮想試練クリアチケットを使用する"
+}

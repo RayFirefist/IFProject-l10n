@@ -1,0 +1,14 @@
+{
+    "ItemList/Information": "No stories available to view",
+    "StoryCharaChapter/Title/Text": "Side Chapter Title",
+    "StoryEventStoryChapter/Title/SummaryButton/Label": "Synopsis",
+    "StoryEventStoryChapter/Title/Text": "Side Chapter Title",
+    "StorySide/Series/Button1/Label/Label": "Character\nStory",
+    "StorySide/Series/Button2/Label/Label": "Organization\nStory",
+    "StorySide/Series/Button3/Label/Label": "Event\nStory",
+    "StorySide/Tabs/Tab2/Text": "All",
+    "StorySide/Tabs/Tab3/Text": "A–Sa",
+    "StorySide/Tabs/Tab4/Text": "Ta–Ha",
+    "StorySide/Tabs/Tab5/Text": "Ma–Wa",
+    "StorySideChapter/Title/Text": "Character Story Title"
+}

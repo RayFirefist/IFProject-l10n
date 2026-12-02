@@ -1,0 +1,7 @@
+{
+ "Root/CutinPopup/Base/BottomText": "RAID_BOSS_APPROACHING",
+ "Root/CutinPopup/Base/MiddleText": "(警告)",
+ "Root/CutinPopup/Base/TopText": "Error.Break_code_No?#$%\\!",
+ "Root/FrontUI/Buttons/TopBtn/Text": "奪還戦TOP画面に戻る",
+ "Root/FrontUI/Title/StageNum": "拠点#番号"
+}

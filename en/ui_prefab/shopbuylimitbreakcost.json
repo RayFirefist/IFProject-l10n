@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Text": "閉じる",
+ "Base/Buttons/Button2/Text": "OK",
+ "Base/InnerBase/Money/HaveLabel": "交換数",
+ "Base/InnerBase/Money/Money/HaveLabel": "必要数",
+ "Base/Message": "覚醒結晶の累計交換数に応じて、1個あたりの結晶の欠片の\n\r必要数が異なります。詳細は以下をご覧ください。",
+ "Base/Title/SubTitleText": "- LIMIT BREAK ITEM PRICE -",
+ "Base/Title/TitleText": "覚醒結晶の交換単価\n"
+}

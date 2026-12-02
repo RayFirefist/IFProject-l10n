@@ -1,0 +1,9 @@
+{
+    "Base/CloseButton/CloseButton": "Close",
+    "Base/InnerBase/AgreementBtn/Button": "Terms of Service",
+    "Base/InnerBase/LawBtn/Button": "Legal Notices (Payment Services Act)",
+    "Base/InnerBase/LicenseBtn/Button": "Licenses",
+    "Base/InnerBase/PolicyBtn/Button": "Privacy Policy",
+    "Base/Title/SubTitleText": "- 規約 -",
+    "Base/Title/TitleText": "Terms"
+}

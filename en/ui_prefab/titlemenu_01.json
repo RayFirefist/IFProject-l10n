@@ -1,0 +1,19 @@
+{
+ "Base/CloseButton/CloseButton": "閉じる",
+ "Base/InnerBase/01/DLBtn/Button2": "一括ダウンロード",
+ "Base/InnerBase/01/InfoBtn/Button2": "お問い合わせ",
+ "Base/InnerBase/01/NoticeBtn/Button2": "お知らせ",
+ "Base/InnerBase/01/RepairBtn/Button2": "データ修復",
+ "Base/InnerBase/02/DataTakeoverAddBtn/Button2": "データ連携",
+ "Base/InnerBase/02/DataTakeoverLiftBtn/Button2": "データ連携解除",
+ "Base/InnerBase/03/PlayerDataDeleteBtn/Button2": "アカウント削除とデータ復旧放棄／匿名化",
+ "Base/InnerBase/03/PlayerDataDeleteBtn/Text01/Text": "二度と復旧不可能になります",
+ "Base/Tabs/Tab1/Text": "一般",
+ "Base/Tabs/Tab1/TextOn": "一般",
+ "Base/Tabs/Tab2/Text": "データ連携",
+ "Base/Tabs/Tab2/TextOn": "データ連携",
+ "Base/Tabs/Tab3/Text": "削除",
+ "Base/Tabs/Tab3/TextOn": "削除",
+ "Base/Title/SubTitleText": "- MENU -",
+ "Base/Title/TitleText": "メニュー"
+}

@@ -1,0 +1,9 @@
+{
+    "Base/BottomWarning/Text": "We recommend downloading over a Wi-Fi connection.",
+    "Base/Buttons/Button1/Button1": "Download",
+    "Base/Buttons/Button3/Button3": "Cancel",
+    "Base/DataSize": "( XXXX MB )",
+    "Base/Title/SubTitleText": "- 更新データダウンロード -",
+    "Base/Title/TitleText": "Update Data Download",
+    "Base/TopMessage": "Downloading update data."
+}

@@ -1,0 +1,11 @@
+{
+ "Contents/Battle01/Base/Atk/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle01/Base/Def/TotalPowerBase/TotalPowerTitle": "総戦力",
+ "Contents/Battle01/Base/Title": "1戦目",
+ "Contents/NextButton/Label": "NEXT",
+ "Contents/OpponentDetail/PlayerLv/Text": "プレイヤーLv.",
+ "Contents/OpponentDetail/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Contents/PlayerDetail/PlayerLv/Text": "プレイヤーLv.",
+ "Contents/PlayerDetail/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Contents/ReplayButtonGroup/ReplayBtn01/Title": "リプレイ"
+}

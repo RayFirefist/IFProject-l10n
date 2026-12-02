@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button2/Button2": "キャンセル",
+ "Base/InnerBase/TimeCountLabel/Text": "残り時間",
+ "Base/InnerBase/TimeCountLabel/TimeCount": "あと　00:00:00",
+ "Base/Message": "限定ショップを今すぐ閉じますか？",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "限定ショップ"
+}

@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/CloseButton/CloseButton": "閉じる",
+ "Base/Message": "<color=#13BF86>9999</color>回の防衛に成功！\n決戦コイン×99999を獲得しました。\n",
+ "Base/Normal/InnerBase/DefenceTeam": "現在の防衛チーム",
+ "Base/Normal/InnerBase/PlayerTotalPower/Text": "チーム総戦力",
+ "Base/Title/SubTitleText": "- DEFENCE RESULT -",
+ "Base/Title/TitleText": "防衛結果",
+ "Base/Trinity/InnerBase/DefenceTeam": "現在の防衛チーム",
+ "Base/Trinity/InnerBase/Label/Text": "チーム総戦力"
+}

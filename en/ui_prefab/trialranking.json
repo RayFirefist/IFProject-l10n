@@ -1,0 +1,22 @@
+{
+ "Base/BossName/BossName": "強敵クエスト：削板軍覇略称１０文字",
+ "Base/Button/Button2": "閉じる",
+ "Base/DateTime/Label": "集計日時:",
+ "Base/InnerBase/Text": "ランキングはまだ集計されていません",
+ "Base/PlayerData  /01CHALLENGE/Text": "難易度CHALLENGE",
+ "Base/PlayerData  /02HELL/Text": "難易度HELL",
+ "Base/PlayerData  /ClearLabel/Clear/Text": "クリア済み",
+ "Base/PlayerData  /ClearLabel/Uncleared/Text": "未クリア",
+ "Base/PlayerData  /MaximumDamage/Text": "最高ダメージ",
+ "Base/PlayerData  /MinimumTurn/Text": "最短ターン",
+ "Base/PlayerData  /PlayerName/Name": "プレイヤー名",
+ "Base/PlayerData  /Text": "自己ベスト",
+ "Base/Stage/ChangeBtn/Label": "ステージ1",
+ "Base/Stage/Text": "ステージ選択",
+ "Base/Tab/Tab1/Text": "最高ダメージ",
+ "Base/Tab/Tab2/Text": "最短ターン",
+ "Base/Tab/Tab3/Text": "バトルキャラ\n使用率",
+ "Base/Tab/Tab4/Text": "アシストキャラ\n使用率",
+ "Base/Title/SubTitleText": "- RANKING -",
+ "Base/Title/TitleText": "難易度：【CHALLENGE】クエスト ランキング"
+}

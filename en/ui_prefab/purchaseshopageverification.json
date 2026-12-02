@@ -1,0 +1,16 @@
+{
+ "Base/BottomWarning/Text": "年齢は月単位で数えており、年齢到達月の翌月を満年齢としています。\n未成年の方は購入に法定代理人（両親等）の同意が必要です。",
+ "Base/Buttons/Button1/Text": "登録する",
+ "Base/Buttons/Button3/Text": "キャンセル",
+ "Base/InnerBase/Labels/Label1/Cost": "１ヵ月　  5,000円まで",
+ "Base/InnerBase/Labels/Label1/Text": "16歳未満の未成年",
+ "Base/InnerBase/Labels/Label2/Cost": "１ヵ月　30,000円まで",
+ "Base/InnerBase/Labels/Label2/Text": "16歳以上の未成年",
+ "Base/InnerBase/Labels/Label3/Cost": "制限無し",
+ "Base/InnerBase/Labels/Label3/Text": "成年",
+ "Base/Title/SubTitleText": "- AGE CONFIRMATION -",
+ "Base/Title/TitleText": "生年月の登録",
+ "Base/TopText": "仮想通貨を購入する為には、生年月を登録する必要があります。\r年齢によって1ヶ月に購入できる金額が決まっています。\n\r正しい生年月を登録して下さい。",
+ "Base/UserAge/InputField/Placeholder": "(記入例) 199801",
+ "Base/UserAge/SampleText": "(記入例) 199801"
+}

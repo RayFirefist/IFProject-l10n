@@ -1,0 +1,15 @@
+{
+ "Base/Buttons/Button3/Text": "閉じる",
+ "Base/InnerBase/Labels/Label1/Cost": "１ヵ月　  5,000円まで",
+ "Base/InnerBase/Labels/Label1/Text": "16歳未満の未成年",
+ "Base/InnerBase/Labels/Label2/Cost": "１ヵ月　30,000円まで",
+ "Base/InnerBase/Labels/Label2/Text": "16歳以上の未成年",
+ "Base/InnerBase/Labels/Label3/Cost": "制限無し",
+ "Base/InnerBase/Labels/Label3/Text": "成年",
+ "Base/InnerBase/Text": "年齢は月単位で数えており、年齢到達月の翌月を満年齢としています。\n未成年の方は購入に法定代理人（両親等）の同意が必要です。",
+ "Base/Title/SubTitleText": "- AGE RESTRICTION -",
+ "Base/Title/TitleText": "年齢による課金制限",
+ "Base/TopTextAge": "年齢：16歳未満",
+ "Base/TopTextBirth": "生年月登録情報：2017年 12月",
+ "Base/TopTextPaid": "\r当月の課金額：5,000円"
+}

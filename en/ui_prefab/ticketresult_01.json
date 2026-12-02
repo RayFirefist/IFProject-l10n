@@ -1,0 +1,13 @@
+{
+ "Base/CloseButton/Label": "閉じる",
+ "Base/DetailBtn/Label": "内訳詳細",
+ "Base/EXPGet/Text": "プレイヤーEXP",
+ "Base/GoQuestButton/Label": "学術書クエストへ",
+ "Base/GoTopButton/Label": "成長クエストTOPへ",
+ "Base/MCGet/Text": "獲得数",
+ "Base/PickUpItem/NumberOfItems": "<size=21>999999</size><size=16>/</size>999",
+ "Base/Title/DecorationText": "- RESULT -",
+ "Base/Title/TitleText": "クエストクリア結果",
+ "Base/UsedBossTicket/Text": "使用数",
+ "Base/UsedTicket/Text": "使用数"
+}

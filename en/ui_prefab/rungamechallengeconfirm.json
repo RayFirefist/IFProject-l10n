@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/CancelButton/Text": "キャンセル",
+ "Base/Buttons/DecideButton/Text": "開始",
+ "Base/InnerBase/Message": "チャレンジPtを消費してミニゲームを開始しますか？\r",
+ "Base/InnerBase/PointCost/Label/LabelBGLeft/Text": "チャレンジPt",
+ "Base/Title/SubTitleText": "- CHALLENGE START -",
+ "Base/Title/TitleText": "挑戦確認"
+}

@@ -1,0 +1,14 @@
+{
+ "Base/BottomWarning": "一度に売却できる最大個数は99,999個までです",
+ "Base/Buttons/Button1/Button1": "売却する",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/InnerBase/Buttons/MaxBtn/Text": "MAX",
+ "Base/InnerBase/Buttons/MinusBtn/Text": "ー",
+ "Base/InnerBase/Buttons/ResetBtn/Text": "リセット",
+ "Base/InnerBase/HaveItem/Label/Text": "所持数",
+ "Base/InnerBase/HaveMc/Label/Text": "所持数",
+ "Base/InnerBase/SellMc/Label/Text": "売却価格",
+ "Base/MessageText": "以下のアイテムを売却しますか？",
+ "Base/Title/SubTitleText": "- CONFIRMATION -",
+ "Base/Title/TitleText": "売却確認"
+}

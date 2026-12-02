@@ -1,0 +1,9 @@
+{
+ "Base/BottomWarning/CautionText01/HealCountText": "所持上限のため余剰コインは切り捨てられました。",
+ "Base/BottomWarning/CautionText02/HealCountText": "小数点以下のコインは切り捨てられます。",
+ "Base/Buttons/CancelButton/CancelButtonText": "閉じる",
+ "Base/InnerBase/CostBase/PointCost/Label/Text": "組織コイン",
+ "Base/InnerBase/Fitter/Message1": "組織ポイントを使用して、組織コインを獲得しました。",
+ "Base/Title/SubTitleText": "- COIN ACQUISITION -",
+ "Base/Title/TitleText": "組織コイン獲得"
+}

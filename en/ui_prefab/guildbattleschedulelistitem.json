@@ -1,0 +1,9 @@
+{
+ "Base/BattleFormatText": "バトル方式の名称１２文字",
+ "Base/BossNameText": "【二つ名二つ名二つ名】\nボス名ボス名略称１２文字",
+ "Base/NoticeBase/ Notice": "2020/12/31 12:00 ~ 12/31 12:00まで　\n",
+ "Base/Overlay/Label/Text": "未開放",
+ "Base/Overlay/Label/Text/Decoration": "-  L O C K E D  -",
+ "Base/Overlay/UnlockConditionText": "開放条件キャラクターのCPランクを999にする\n開放条件キャラクターのCPランクを999にする",
+ "Base/Title/Days": "1日目"
+}

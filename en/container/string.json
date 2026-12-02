@@ -1,0 +1,4256 @@
+{
+ "guild_kick": {
+  "1": "Confirm Removal",
+  "3": "Remove {0} from the organization?",
+  "4": "Remove",
+  "2": "- 除名確認 -"
+ },
+ "Page_Deck_header": {
+  "0": "Team Formation"
+ },
+ "player_delete_sign_caution": {
+  "1": "2 more confirmations remain",
+  "2": "1 more confirmation remains",
+  "3": "This is the final confirmation"
+ },
+ "Page_Home_HomeTop_text": {
+  "0": "Are you sure you want to quit the app?",
+  "1": "Quit App",
+  "2": "My Chara."
+ },
+ "gacha_detail_btn": {
+  "1": "Gacha Details / Rates",
+  "2": "Gacha Details"
+ },
+ "cp_rankup": {
+  "1": "{1} of {0}"
+ },
+ "guild_profile_button": {
+  "1": "Can't Apply",
+  "2": "Request Scout",
+  "3": "Cancel Request",
+  "4": "Request Scout",
+  "5": "Cancel Request"
+ },
+ "arena_result": {
+  "1": "You received the Best Rank update reward.",
+  "2": "You received the reward for earning Play Rating points.",
+  "10": "Error",
+  "11": "Due to an error, the ranking has not changed.",
+  "12": "Time Up",
+  "13": "Time ran out, so\nthe ranking has not changed.",
+  "14": "Ranking Update Void",
+  "15": "You were demoted during the battle, so\nthe ranking has not changed.",
+  "16": "Ranking Update Void",
+  "17": "Your opponent's ranking changed significantly during the battle, so\nthe ranking has not changed."
+ },
+ "Page_Raid_header": {
+  "0": "Raid Event"
+ },
+ "Page_FreeMatching_PassInputError_text": {
+  "0": "Incorrect password.",
+  "1": "Close"
+ },
+ "memories_extra": {
+  "1": "Locked",
+  "10": "Organization Summit Battle",
+  "11": "Esper Summit Battle",
+  "12": "A Certain Banquet Popularity Poll"
+ },
+ "guild_battle_startrank_content": {
+  "0": "Organization Front",
+  "1": "Organization Summit Battle (Qualifiers)",
+  "2": "Organization Summit Battle (Finals)"
+ },
+ "recapture_battle_stage": {
+  "1": "Base #{0}　{1}",
+  "20": "Recapture Base #{0}",
+  "21": "Recapture all bases",
+  "22": "This base has been recaptured",
+  "23": "Organization member {0} is\ncurrently challenging, so you can't start.\nPlease wait a moment.",
+  "24": "No teams available to challenge.\nAvailable teams reset every day at 5:00.",
+  "25": "Unlocks after\n{0}",
+  "29": "The event period has ended",
+  "30": "Base #{0} Bosses",
+  "31": "Base #{0} Enemies",
+  "32": "Base #{0} Drop Rewards",
+  "40": "Recapture Reward",
+  "41": "Re-defeat Reward"
+ },
+ "Page_MotionViewer_header": {
+  "0": "Battle Direction Viewer"
+ },
+ "arena_league_prediction_reward_type": {
+  "1": "Participation Reward",
+  "2": "Single Reward",
+  "3": "Double Reward",
+  "4": "Perfect Reward"
+ },
+ "quiz_info_to_quiz_event": {
+  "0": "Take the Quiz"
+ },
+ "Page_Title_Agreement_text": {
+  "0": "Terms of Service",
+  "1": "To play this game you must\nagree to the Terms of Service.",
+  "2": "Agree",
+  "3": "Disagree"
+ },
+ "day_of_week": {
+  "0": "Sun",
+  "1": "Mon",
+  "2": "Tue",
+  "3": "Wed",
+  "4": "Thu",
+  "5": "Fri",
+  "6": "Sat"
+ },
+ "guild_tournament_ranking_empty": {
+  "1": "The ranking has not been tallied yet",
+  "2": "Eliminated in the Organization Summit Battle (Finals) and not matched",
+  "3": "The Organization Summit Battle (Finals) has ended and you were not matched"
+ },
+ "skill_type_name": {
+  "1": "Special Move",
+  "2": "Skill",
+  "3": "Latent Ability",
+  "4": "Skill {0}",
+  "5": "Super Special Move"
+ },
+ "purchase_shop_missionpass_confirm_warning": {
+  "1": "Less than {0} minutes remain until the date changes.\nIf the date changes after you buy the Mission Pass,\nyou can't receive that day's mission rewards.\n\nPlease allow plenty of time when purchasing.",
+  "2": "Mission Pass Purchase Notice"
+ },
+ "event_point_exchange_last": {
+  "0": "From {0}th exchange～"
+ },
+ "shop_republishes_update_time": {
+  "1": "Purchase counts for the Event Shop\n\"Reruns\" lineup will be reset.\nReset date: <color=#FF0060>{0}/{1}/{2}</color>",
+  "2": "Close"
+ },
+ "ingame_change": {
+  "1": "Select one character each from Main and Sub to swap out.",
+  "2": "There are no characters available to swap.",
+  "3": "{0} turns left"
+ },
+ "guild_battle_ranking_reward": {
+  "1": "Rewards by rank as of {0} each day.\nEarned rewards are sent to the Present Box.",
+  "2": "Rewards by rank as of {0} each day.\nEarned rewards are sent to the Present Box.",
+  "3": "Rewards are sent to the Present Box once ranks are decided.\nPlayers who earned no score during the event are not eligible.",
+  "11": "Rewards by rank as of {0} each day.\nEarned rewards are sent to the Present Box.",
+  "12": "Rewards by rank as of {0} each day.\nEarned rewards are sent to the Present Box.",
+  "13": "The ranking is tallied when the tournament finals end,\nand rewards by rank are sent to the Present Box after the tournament awards."
+ },
+ "character_awaken_skill_howto_get_disable": {
+  "1": "How to obtain this unlocks at Player Lv.{0} or higher"
+ },
+ "characteraward_eventinfo": {
+  "1": "Your precious vote decides the outcome!\nVote for your favorite character from the Magic Side!",
+  "2": "Your precious vote decides the outcome!\nVote for your favorite character from the Science Side!",
+  "3": "Your precious vote decides the outcome!\nVote for your favorite character!"
+ },
+ "bilibilichallenge_result": {
+  "10": "Bilibili Gacha has ended.",
+  "11": "Open period {0}",
+  "12": "Not enough {0}."
+ },
+ "gacha_medal_caution": {
+  "1": "※For the Gekota Medals available from each gacha, see \"Gekota Medal Exchange\"."
+ },
+ "guild_scout_info": {
+  "1": "Confirm Scout",
+  "3": "Cancel this scout?",
+  "4": "Cancel Scout",
+  "2": "- スカウト確認 -"
+ },
+ "event_raid_notice": {
+  "1": "\"{0}\" {1} appeared!!",
+  "2": "You are holding the maximum number of raids.\nClearing a battle won't give you a new raid.",
+  "3": "Raid appeared!!"
+ },
+ "usertitle_replace_to": {
+  "1": "No.",
+  "2": ""
+ },
+ "freequest_help": {
+  "1": "About Co-op Challenge Count",
+  "2": "Co-op quests are started by spending a \"<color=\"#FF0060\">Challenge Count</color>\".\nEvery time you spend Stamina, the Challenge Count gauge fills a notch.\nWhen the gauge fills 1 notch or more, your Challenge Count increases.\n\nThe Challenge Count gauge resets <color=\"#FF0060\">every day at 5:00</color>.\nAfter the reset, the gauge starts at <color=\"#FF0060\">3 notches</color>."
+ },
+ "story_detail_caution": {
+  "1": "Achieve all 3 Play Ratings to be able to use tickets.",
+  "2": "You don't have enough tickets.",
+  "3": "Please wait until the remaining count resets.",
+  "4": "You can use up to {0} tickets at a time."
+ },
+ "deck_build": {
+  "1": "Total Power {0} or more required",
+  "2": "You can't form pairs once the challenge has started",
+  "3": "Battle 1: Win by defeating all enemies within 12T",
+  "4": "Battle 2: Win by defeating all enemies within 12T",
+  "5": "Final Battle: Win by defeating all enemies within 12T",
+  "6": "{0}-turn limit / Weakness: {1}",
+  "10": "Refreshing makes all characters marked\n<color=#FF0060>\"Challenged\"</color> available again.\nYou can refresh <color=#FF0060>up to 20 times a day</color>.\nRefresh count recovers every day at 5:00.\n\nRefresh now?",
+  "100": "Physical",
+  "101": "Esper"
+ },
+ "gacha_again_change_warning": {
+  "1": "You have a gacha with an unconfirmed result.\nPlease confirm the result or redraw.",
+  "2": "※You can redraw until the remaining redraws reach 0.\n※After a redraw you can't go back to the previous result.\n※Gacha results are obtained once you confirm the result.\n※Set contents, bonuses and Gekota Medals are obtained when the result is confirmed.\n※After the event period ends you can't redraw, and the final result is confirmed."
+ },
+ "guild_vendingmachine_trade_error": {
+  "1": "You've already claimed today's.",
+  "2": "Not enough {0}",
+  "3": "Claiming this Stamina would\nexceed the cap, so it can't be claimed."
+ },
+ "arena_league_tournament_goto_other_type": {
+  "1": "You finished predicting the Tier 1 tournament.\nContinue to predict the Tier 2 tournament?",
+  "2": "You finished predicting the Tier 2 tournament.\nContinue to predict the Tier 1 tournament?"
+ },
+ "ingame_tutorial": {
+  "1": "Skip the battle?"
+ },
+ "Page_ItemInventory_header": {
+  "0": "Item List"
+ },
+ "event_raid_list_update": {
+  "1": "Update the \"Raid List\".\nIs that OK?",
+  "2": "Update the \"Rescue Raid List\".\nIs that OK?",
+  "3": "\"Refresh List\" can't be used in quick succession.\nPlease wait a while and try again."
+ },
+ "guild_tournament_ranking_info1": {
+  "1": "Top <color=#13BF86>{0}</color> organizations advance to the next battle",
+  "2": "Finals"
+ },
+ "Page_FreeQuest_FreeQuestMatchingTimeOut_text": {
+  "0": "Can't Start Quest",
+  "1": "The selected quest's event period has ended,\nso the quest couldn't be started.",
+  "2": "Close"
+ },
+ "guild_battle_prediction_select_title": {
+  "1": "{0}: Voting Game"
+ },
+ "story_series_name": {
+  "1": "Index",
+  "2": "Railgun"
+ },
+ "faction_rank_side": {
+  "1": "{0} Side"
+ },
+ "trial_ranking_type": {
+  "1": "Highest Damage",
+  "2": "Fewest Turns"
+ },
+ "guild_tournament_ranking_range": {
+  "1": "1～",
+  "2": "257～",
+  "3": "513～",
+  "4": "769～"
+ },
+ "quiz_info_title": {
+  "0": "Campaign"
+ },
+ "arena_league_prediction_select_title": {
+  "1": "{0} {1}: Voting Game"
+ },
+ "Page_Dungeon_DungeonRetireConfirm_text": {
+  "0": "Retire",
+  "1": "Cancel",
+  "2": "Return?\n\n※If you return, you start over from the beginning.\n※Spent challenge counts are not refunded.\n※Rewards already earned are not lost.\n",
+  "3": "Return"
+ },
+ "card_sort": {
+  "1": "By Lv.",
+  "2": "By Acquired",
+  "3": "By Rarity",
+  "4": "By Total Stats",
+  "5": "By Attribute"
+ },
+ "freequest_result": {
+  "1": "<color=red>Defeated!</color>",
+  "2": "<color=blue>Failed!</color>",
+  "3": "#{0}"
+ },
+ "arena_league_prediction_remain": {
+  "1": "Remaining"
+ },
+ "skill_description": {
+  "1": "None",
+  "2": "{0} Rank {1}",
+  "3": "Skill: {0}",
+  "4": "Special: {0}",
+  "5": "Assist: {0}",
+  "6": "{0} activations left",
+  "7": "{0} Turns",
+  "8": "{0}<color=\"#FF0060\">({1} activations left)</color>",
+  "9": "Permanent Effect",
+  "10": "Skill {1}: {0}"
+ },
+ "Page_Follow_FollowReleaseFollowMsg_text": {
+  "0": "Unfollowed"
+ },
+ "favorite_card_caution": {
+  "1": "You can favorite up to 999 Battle Characters",
+  "2": "You can favorite up to 999 Assist Characters",
+  "3": "You are setting favorite characters.\nFinish setting favorites?",
+  "4": "You can't set favorites during the tutorial"
+ },
+ "guild_leave": {
+  "1": "Leave Organization",
+  "3": "After leaving you can no longer view\nyour former organization.\nLeave the organization?",
+  "4": "Leave",
+  "2": "- 組織脱退 -"
+ },
+ "Page_Profile_message": {
+  "0": "You can view some battle history, including profiles from before the Memorial version migration."
+ },
+ "missionpass_continue_notice": {
+  "1": "The period for {0}\nis about to end.\n{1}\n<size=\"18\">You can extend the period by purchasing a Mission Pass extension.</size>",
+  "2": "Period: until {0}"
+ },
+ "guild_search_level": {
+  "0": "None",
+  "1": "１～",
+  "2": "２ ～",
+  "3": "３ ～",
+  "4": "４ ～",
+  "5": "５"
+ },
+ "Page_Download_DownloadComplete_text": {
+  "0": "Download complete."
+ },
+ "guild_sort_dir": {
+  "1": "Last Played: ▲ Ascending",
+  "2": "Last Played: ▼ Descending"
+ },
+ "ingame_skill_effect": {
+  "1": "Action Gauge Up",
+  "2": "Action Gauge Down",
+  "3": "Skill CT Down",
+  "4": "Special Move CT Down"
+ },
+ "status_awaken_result_no": {
+  "1": "#{0}"
+ },
+ "appointment_time": {
+  "1": "In {0} min",
+  "2": "In {0} hr",
+  "3": "In {0} hr {1} min",
+  "4": "It's time to meet up",
+  "5": "{0} hr {1} min",
+  "6": "M/d ({0}) HH:mm",
+  "7": "{0} hr {1:D2} min left",
+  "8": "M/d ({0}) HH:mm"
+ },
+ "Page_Download_DownloadRepair_text": {
+  "0": "Deleting saved data may make the game run lighter.\nYour in-game progress will not be deleted.\nAfter the repair, the data will be downloaded again.\nDepending on your connection, the download\nmay take some time.\n\nRepair data?",
+  "2": "Cancel",
+  "3": "Data Repair",
+  "4": "- データ修復 -"
+ },
+ "recapture_battle_mode_settingconfirm": {
+  "0": "Academy City Recapture Battle {0} Mode Settings Confirmation"
+ },
+ "guild_campaign": {
+  "1": "Organization Support Campaign"
+ },
+ "story_caming_soon": {
+  "2": "{0}\nThat's all the story for now.\nLook forward to future updates!",
+  "3": "The story will continue in future updates."
+ },
+ "gacha_box_reset": {
+  "1": "Reset the contents of the BOX Gacha?\n\n※Resetting the BOX returns it to its initial state.\n※You can check the BOX contents in [Details].",
+  "2": "Reset",
+  "3": "Cancel"
+ },
+ "event_raid_raidscore": {
+  "1": "The Raid Score is calculated by adding up each day's \"Today's High Score\".",
+  "10": "Day {0}"
+ },
+ "arenaleague_wincount": {
+  "1": "{0}W {1}L"
+ },
+ "guild_chat_send_interval": {
+  "1": "Messages were sent too quickly, so sending failed."
+ },
+ "shop_recapture_update_time": {
+  "1": "Purchase counts for the Event Shop\n\"Recapture\" lineup will be reset.\nReset date: <color=#FF0060>{0}/{1}/{2}</color>",
+  "2": "Close"
+ },
+ "go_home_freequest": {
+  "0": "No co-op found.\nReturning to the Home screen."
+ },
+ "story_title": {
+  "1": "Chapter {0} {1}",
+  "2": "{0} Chapter {1}",
+  "5": "Chapter",
+  "10": "This chapter has no synopsis"
+ },
+ "arena_league_tournament_score_type": {
+  "0": "Wins",
+  "1": "Battle Points",
+  "2": "Class Value",
+  "3": "Win/Loss",
+  "4": "Daily Battle Points"
+ },
+ "Page_Follow_FollowCopyIdMsg_text": {
+  "0": "ID copied"
+ },
+ "status_awaken_lottery_disable": {
+  "1": "You don't have a ticket\nto upgrade with.",
+  "2": "This Awakening Ability is at max.\nIt can't be upgraded further."
+ },
+ "arena_league_prediction_confirm_title": {
+  "1": "{0} Voting Game: Confirmation"
+ },
+ "status_up_not_enough": {
+  "1": "Not enough [{0}]."
+ },
+ "guild_time": {
+  "1": "{0} min ago",
+  "2": "{0} hr ago",
+  "3": "{0} days ago"
+ },
+ "guild_tournament_ranking_day": {
+  "1": "Finals",
+  "2": "Semifinals",
+  "3": "Round {0}"
+ },
+ "trial_ranking_bossname": {
+  "1": "Strong Enemy Quest: {0}"
+ },
+ "Page_Character_CharacterLimitBreakConfirm_text": {
+  "0": "Unlock Latent Ability: {0}"
+ },
+ "gacha_point_reset": {
+  "1": "{0}\nhas been updated. Your Gekota Medals were reset.",
+  "2": "Your Gekota Medals were converted:\n{0} medals -> {1} x{2}"
+ },
+ "bilibiligacha_reward_type": {
+  "2000": "1st Anniversary Coin",
+  "2001": "1.5 Year Anniversary Coin",
+  "2002": "2nd Anniversary Coin",
+  "2003": "Railgun 15th Anniversary Coin",
+  "2004": "3rd Anniversary Coin",
+  "2005": "Movie 10th Anniversary Coin",
+  "2006": "4th Anniversary Coin",
+  "2007": "5th Anniversary Coin"
+ },
+ "event_information": {
+  "1": "All the bosses in the event appear!",
+  "2": "Multiple bosses appear! Choose a boss and fight!",
+  "3": "{0} bosses appear at the same time! Defeat them all!"
+ },
+ "howto_guildbattle": {
+  "1": "Rotation Battle",
+  "2": "Select Battle",
+  "3": "Multi-Boss Battle"
+ },
+ "Page_RunGame_header2": {
+  "0": "Best Score"
+ },
+ "world_stepup_count_mission": {
+  "1": "Defeat <color=#13BF86>{1}</color> \"{0}\"!",
+  "2": "Defeat <color=#13BF86>{1}</color> \"{0}\"!",
+  "3": "Collect <color=#13BF86>{1}</color> \"{0}\"!"
+ },
+ "character_bonus": {
+  "1": "‐",
+  "2": "{0}％",
+  "3": "No Effect",
+  "10": "Score Gain Up",
+  "11": "Damage Up"
+ },
+ "guild_remain_reward": {
+  "1": "Organization Points were converted to Organization Coins."
+ },
+ "quiz_all_answer": {
+  "0": "of {0}"
+ },
+ "guildbattle_resetcount": {
+  "1": "Challenge teams have been reset.",
+  "2": "Challenge Team Reset Notice",
+  "4": "Challenge Teams",
+  "5": "Challenge teams reset every day at 5:00",
+  "3": "- 挑戦可能チームのリセット確認 -"
+ },
+ "Page_Guild_header": {
+  "0": "Organization"
+ },
+ "Page_System_CommonAppReview_text": {
+  "0": "Leave a Review",
+  "1": "Cancel",
+  "2": "Send Feedback",
+  "3": "Thank you for playing\n\"A Certain Magical Index: Imaginary Fest\".\n\nWe'd appreciate it if you could rate the app."
+ },
+ "item_num": {
+  "1": "{0}×{1}",
+  "2": "{0:#,0}",
+  "4": "×{0}"
+ },
+ "arena_league_ranking_history_used_team": {
+  "1": "Team {0}"
+ },
+ "item_sale": {
+  "0": "{0} the following items?",
+  "2": "{0}×{1}>{2}",
+  "3": "You are about to dismantle {0} Awakening Crystal(s).\nDismantle them for real?",
+  "4": "{3} {0} x{1} and\nobtained MC x{2}.",
+  "5": "{3} {0} x{1} and\nobtained Crystal Shards x{2}.",
+  "6": "Owned MC",
+  "7": "Owned Crystal Shards",
+  "8": "Sell Price",
+  "9": "Quantity Obtained",
+  "10": "{2} {0} x{1} and",
+  "11": "obtained MC {0}",
+  "12": "obtained {0} Crystal Shard(s)",
+  "13": "Sell",
+  "14": "Dismantle",
+  "15": "Confirm {0}",
+  "16": "{0} Complete",
+  "17": "Dismantle all of the following Awakening Crystals?",
+  "18": "Awakening Crystals dismantled"
+ },
+ "arena_league_prediction_remain_btn": {
+  "1": "※Time left to predict:"
+ },
+ "arenaleague_reward": {
+  "0": "Battle Reward",
+  "2": "Best Class Reward",
+  "10": "Day {0} (#{1})",
+  "11": "{0} Reward [{1} Wins]",
+  "12": "{0} Reached Reward",
+  "1": "- バトル報酬 -",
+  "3": "- ベストクラス報酬 -"
+ },
+ "ingame_combination_awakening_reserve": {
+  "1": "The reserve Double Character is now Damage Enhanced",
+  "2": "The reserve Double Character is now Special Move Enhanced",
+  "3": "The reserve Double Character is now Damage and Special Move Enhanced",
+  "11": "The reserve Double Character is also Damage Enhanced",
+  "12": "The reserve Double Character is also Special Move Enhanced",
+  "13": "The reserve Double Character is also Damage and Special Move Enhanced"
+ },
+ "guild_tournament_warning": {
+  "1": "Ranking details can't be shown\nuntil the final results are announced."
+ },
+ "characteraward_finalresult": {
+  "1": "1st Place Results",
+  "2": "2nd–5th Place Results"
+ },
+ "guildbattle_boss_detail_title": {
+  "1": "Day {0}　Boss Details"
+ },
+ "bilibilichallenge_reward_type": {
+  "2100": "Collab Commemorative Bilibili Challenge Ticket",
+  "2102": "Collab Commemorative Bilibili Challenge Ticket",
+  "2104": "3.5th Anniversary Bilibili Challenge Ticket",
+  "2106": "Collab Commemorative Bilibili Challenge Ticket",
+  "2108": "Collab Commemorative Bilibili Challenge Ticket"
+ },
+ "guild_leader_change": {
+  "1": "Forced Leader Change",
+  "3": "Your organization's leader has not played for {0} or more days, so the Sub-Leader can now use [Forced Leader Change] from \"Organization Settings\". (Members can't use this feature.)\nIf the leader logs in again, this feature will no longer be available.",
+  "4": "Your organization's leader has not played for {0} or more days, so members can now use [Forced Leader Change] from \"Organization Settings\".\nIf the leader or Sub-Leader logs in again, this feature will no longer be available.",
+  "5": "Organization Settings",
+  "6": "Close",
+  "11": "Forced Leader Change",
+  "13": "Become the organization's leader?",
+  "14": "Force Change",
+  "15": "Cancel",
+  "21": "You are now the organization's leader.",
+  "2": "- リーダーの強制交代 -",
+  "12": "- リーダーの強制交代 -"
+ },
+ "arenaleague_classreward": {
+  "0": "You can earn a reward the first time you reach a class.",
+  "1": "You can earn a reward for each battle according to the number of wins in the battle result."
+ },
+ "account_delete_name": {
+  "1": "【 {0} 】"
+ },
+ "world_stepup_count_info_eventname": {
+  "1": "【{0}】"
+ },
+ "purchase_confirm": {
+  "1": "Registered birth date: {0}/{1}",
+  "2": "Age: {0}",
+  "3": "This month's purchases: {0} yen",
+  "4": "Born {0}/{1}",
+  "5": "You are {0}.",
+  "6": "a minor under 16",
+  "7": "a minor aged 16 or over",
+  "8": "an adult",
+  "9": "The monthly purchase limit is {0}.",
+  "10": "1 month  up to {0}",
+  "11": "{0,5} yen",
+  "12": "No limit",
+  "13": "There is no monthly purchase limit."
+ },
+ "Page_BilibiliGacha_header": {
+  "0": "Bilibili Gacha"
+ },
+ "detail_caution": {
+  "1": "Stats with Grade {0} / Rank {1} / all Skills & Latent Abilities {1} / Affiliated Side {1}\nand everything upgradable at CP Rank {2} enhanced.",
+  "2": "This character's My Chara info and profile are treated as \"{0}\".",
+  "3": "This character shares CP with {0}.",
+  "11": "Stats with Grade {0} / Rank {1} / all Skills & Latent Abilities {1} / Affiliated Side {1} / {1}\nand everything upgradable at CP Rank {2} enhanced.",
+  "100": "「{0}」"
+ },
+ "campaign_schedule": {
+  "1": "No expiry"
+ },
+ "battle_continue_title": {
+  "1": "Continue"
+ },
+ "event_limitbreak_state": {
+  "1": "Not Obtained",
+  "2": "Obtainable",
+  "3": "Obtained"
+ },
+ "world_stepup_count_info": {
+  "1": "<color=#FF0060>・Counts the \"{1}\" obtainable\nin the current event {0}.</color>\n\n・The \"Total\" count tallies the \"{1}\"\nof all users in the game.\n\n・The \"Personal\" count tallies the \"{1}\"\nyou obtained yourself.\n\n・You can obtain rewards according to the value reached by the \"Total\" count.",
+  "2": "<color=#FF0060>・Counts the \"{1}\" obtainable\nin the current event {0}.</color>\n\n・The \"Total\" count tallies the \"{1}\"\nof all users in the game.\n\n・The \"Personal\" count tallies the \"{1}\"\nyou obtained yourself.\n\n・You can obtain rewards according to the value reached by the \"Total\" count.",
+  "3": "<color=#FF0060>・Counts the \"{1}\" obtainable\nin the current event {0}.</color>\n\n・The \"Total\" count tallies the \"{1}\"\nof all users in the game.\n\n・The \"Personal\" count tallies the \"{1}\"\nyou obtained yourself.\n\n・You can obtain rewards according to the value reached by the \"Total\" count."
+ },
+ "guild_battle_damage_log": {
+  "1": "Day {0}",
+  "2": "<color=\"#0078ff\">{0}</color> started a challenge!\n{1} (Rank.{2})",
+  "3": "<color=\"#ff8400\">{1:#,0}</color> damage\nto {0}!",
+  "11": "{0} started an\nOrganization Battle challenge!",
+  "12": "{0} damaged\nthe boss!",
+  "13": "{0} defeated\nthe boss!",
+  "21": "{0} started a challenge against\n<color=\"#{1}\">{2}</color>!",
+  "22": "{0} damaged\n<color=\"#{1}\">{2}</color>!",
+  "23": "{0} defeated\n<color=\"#{1}\">{2}</color>!",
+  "31": "{0} started a challenge against\n<color=\"#{1}\">{2}</color>!",
+  "32": "{0} dealt damage with\n<color=\"#{1}\">{2}</color>!",
+  "33": "{0} defeated\n<color=\"#{1}\">{2}</color>!",
+  "41": "<color=\"#0078ff\">{0}</color> started a challenge!\n{1} (Rank.{2})",
+  "42": "<color=\"#ff8400\">{1:#,0}</color> damage\nwith {0}!"
+ },
+ "Page_System_SystemBrowser_text": {
+  "0": "Close"
+ },
+ "dungeon_info": {
+  "4": "Start Challenge",
+  "5": "You don't have enough challenges left,\nso you can't challenge.\n\nYou can make one extra challenge per day.\n※Extra challenges require Gekota Stones.\n\nMake an extra challenge?",
+  "6": "※Once you start a challenge, you can't take on other Virtual Trials until you \"Return\".\n※You can't form pairs during a challenge.",
+  "7": "※If the event period ends during a challenge, the challenge ends.",
+  "10": "Gekota Stones (Owned: {0})",
+  "15": "Reward x{0} Ticket active!",
+  "20": "Floor {0}",
+  "21": "Event period: {0}/{1:d2}/{2:d2} {3}:{4:d2} ～ {5}/{6:d2}/{7:d2} {8}:{9:d2}",
+  "22": "<color=\"#FF0060\">Starts {5}/{6:d2}/{7:d2} {8}:{9:d2}!</color>"
+ },
+ "present_limit": {
+  "1": "{0} days left",
+  "2": "{0} hours left",
+  "3": "{0} min left"
+ },
+ "event_raid_schedule_error": {
+  "1": "The event period has ended"
+ },
+ "common": {
+  "1": "ＯＫ",
+  "2": "Yes",
+  "3": "No",
+  "4": "Cancel",
+  "5": "Close"
+ },
+ "guild_battle_type": {
+  "1": "Rotation Battle",
+  "2": "Select Battle"
+ },
+ "cardicon_status": {
+  "1": "P.Atk {0}",
+  "2": "Sp.Atk {0}",
+  "3": "P.Def {0}",
+  "4": "Sp.Def {0}",
+  "5": "CP {0}",
+  "6": "Crystal {0}",
+  "7": "Dmg +{0}%",
+  "9": "Dex {0}"
+ },
+ "Page_Download_DownloadCompleteWithVoice_text": {
+  "0": "Download complete.\nStory voice data setting has been set to\n\"Don't delete\"."
+ },
+ "guild_battle_elementbonus": {
+  "1": "Attribute Formation Bonus<size=18><color=\"#00b77a\">{0}</color></size>",
+  "2": "No Attribute Formation Bonus",
+  "11": "No Effect",
+  "12": "Add <color=#ff0060>{1}</color> more {0}-type\ncharacters to reach Bonus Level {2}.",
+  "13": "Max level reached. It can't level up further.",
+  "20": "Bonus Level <size=19>{0}</size>",
+  "21": "{0}～{1} chars"
+ },
+ "recapture_battle_warning": {
+  "1": "The \"Recapture Coin\" has not been reset,\nso you can't join the Academy City Recapture Battle event.\nYou can reset the \"Recapture Coin\" in the Shop.",
+  "2": "Shop",
+  "3": "Close",
+  "4": "Recapture Coin Reset Required",
+  "5": "- 奪還コインのリセットが必要です -"
+ },
+ "guild_battle_ranking_history": {
+  "1": "Day {0}",
+  "3": "Group Ranking",
+  "4": "Matching Ranking",
+  "5": "Finals",
+  "6": "Semifinals",
+  "7": "Round {0}"
+ },
+ "trial_quest_clear": {
+  "1": "{0} Clear",
+  "2": "Strong Enemy Quest: {0}",
+  "3": "You cleared {0}!"
+ },
+ "campaign_info": {
+  "1": "Campaigns such as Player EXP x1.5 or Drop Rate x2\nare calculated as:\n・x1.5: +50% UP\n・x2  : +100% UP\n・x3  : +200% UP\n\nIf the \"Beginner Boost x2 Campaign\"\noverlaps with other campaigns,\nthe Beginner Boost x2 is also calculated as +100% UP,\nso 100% UP + 100% UP = 200% UP,\nwhich works out to x3.\n\nThe same calculation applies when\nother campaigns overlap.",
+  "2": "Campaigns that increase Player EXP are calculated as:\n・x1.5: +50% UP\n・x2  : +100% UP\n・x3  : +200% UP\n\nIf the \"PLv Up Support Campaign\"\noverlaps with other campaigns,\nthe PLv Up Support Campaign is also calculated as +100% UP,\nso 100% UP + 100% UP = 200% UP,\nwhich works out to x3.\n\nThe same calculation applies when\nother campaigns overlap.",
+  "3": "Current Campaigns",
+  "4": "PLv Up Support Campaign"
+ },
+ "grade_exchange_item_num": {
+  "1": "Exchange x{0}"
+ },
+ "arena_league_entry_close": {
+  "1": "Entries are closed.\nThe event's final battle period is in progress.\nThe event ends when the current battle period ends."
+ },
+ "grow_up_name": {
+  "0": "Rank Up!",
+  "6": "Skill Up!",
+  "7": "Latent Ability Up!"
+ },
+ "go_home_datechange": {
+  "1": "The date has changed."
+ },
+ "appointment_confirm": {
+  "1": "Meet up at {0}?"
+ },
+ "profile_edit_string_limit": {
+  "1": "※{0} to {1} characters"
+ },
+ "rank_up_caution": {
+  "1": "This has reached the rank cap and can't be upgraded."
+ },
+ "Page_ArenaLeague_header": {
+  "0": "Esper Rank Battle"
+ },
+ "trial_top_schedule": {
+  "1": "Until challenge opens",
+  "2": "Until challenge ends",
+  "11": "Challenge period:",
+  "12": "★Special Period★ Challenge period:",
+  "21": "Every Saturday (05:00) ～ Monday (04:59)",
+  "22": "{0}～{1}",
+  "23": "M/d (HH:mm)"
+ },
+ "character_cp_share_caution": {
+  "1": "Shared with {0}"
+ },
+ "Page_Follow_FollowOverFollowMsg_text": {
+  "0": "You've reached the follow limit,\nso you couldn't follow."
+ },
+ "mission_notice": {
+  "1": "Mission Complete!",
+  "2": "and {0} more"
+ },
+ "trial_available_information": {
+  "1": "You can now challenge the [Ultimate Domain]!\nDefeat the strong enemies that appear in the Domain!"
+ },
+ "item_lookup_caution": {
+  "1": "This quest isn't unlocked",
+  "2": "Co-op isn't unlocked",
+  "3": "This quest isn't being held"
+ },
+ "offline_remigrate": {
+  "1": "Re-fetch the user info of the currently saved account?\n\n※Re-fetching fixes any faulty progress data.\n※Re-fetching restores the following to their state at service end:\n・Profile icon, name, self-introduction, alias setting\n・Best score data of Run! Hungry Index\n・Character data set in My Chara",
+  "2": "User info re-fetch complete.",
+  "3": "Failed to re-fetch user info.\nPlease check your connection and\ntry re-fetching again."
+ },
+ "spot_read_check": {
+  "1": "Update Check",
+  "3": "All spots will be marked as viewed.\n\nViewing rewards can be claimed all at once after they're marked as viewed.\n\nMark all as viewed?",
+  "2": "- 更新確認 -"
+ },
+ "shop_recapture_reset": {
+  "1": "\"Recapture Coins\" you hold as of yyyy/MM/dd HH:mm\nwill be reset and converted automatically.",
+  "2": "Because the Recapture Shop's exchange lineup changed,\nyour \"{0}\" will be reset.\nOn reset, all \"{0}\" are converted to \"{1}\".",
+  "11": "Really reset \"{0}\"?\nAll \"{0}\" will be converted to \"{1}\".",
+  "12": "You've hit the holding cap for \"{0}\". The {1:#,0} over the cap will be discarded.",
+  "21": "\"{0}\" was reset and converted to \"{1}\".",
+  "22": "The excess \"{0}\" was discarded."
+ },
+ "toarubook_sort": {
+  "1": "By Character",
+  "2": "Aiueo Order"
+ },
+ "ability_enhance": {
+  "1": "Rank {0} -> {1}\nUpgrade using the abilities you selected as materials?\nThe materials will be consumed!"
+ },
+ "Page_Download_DownloadError_text": {
+  "0": "Failed to download the data.\nRetry?",
+  "1": "Retry",
+  "2": "To Title"
+ },
+ "shop_limited_shop": {
+  "1": "May appear when you clear\nquests that cost Stamina.\nAppearances today {0}/{1}",
+  "10": "Close the Limited Shop now?",
+  "11": "You exchanged every item.\nClosing the Limited Shop and returning to the regular shop.",
+  "20": "x{0}",
+  "21": "You can charge {0} more times today",
+  "22": "Refreshes: {0}/{1}"
+ },
+ "trial_mission_result": {
+  "1": "Received",
+  "2": "You received the mission completion reward."
+ },
+ "param_buff": {
+  "2": "DOWN↓"
+ },
+ "Page_System_SystemNewStory_text": {
+  "0": "Added to the Original Story:\n\n\"A Certain Magical Index Vol. 5\""
+ },
+ "status_up": {
+  "1": "{0} Up +{1}"
+ },
+ "guild_isvisible": {
+  "0": "Hidden",
+  "1": "Shown"
+ },
+ "story_type_event_name": {
+  "1": "Event Story",
+  "2": "Raid Event",
+  "3": "Organization Event"
+ },
+ "Page_Download_DownloadAllAlready_text": {
+  "0": "Already downloaded."
+ },
+ "rematch_select_reason": {
+  "1": "The rematch choice wasn't made in time.",
+  "2": "The host disbanded the room.",
+  "3": "Your opponent left the room.",
+  "4": "Connection with {0} was lost. Returning to the Free Match top screen."
+ },
+ "gacha_history": {
+  "2": "Gacha Result"
+ },
+ "characteraward": {
+  "10": "{0}\nCategory",
+  "20": "{0} left",
+  "21": "Voting period ended",
+  "30": "Please wait until the voting period\n{0}",
+  "31": "From {0} the interim results can be viewed",
+  "32": "From {0} the final results can be viewed"
+ },
+ "Page_Story_StorySideStoryUnlock_text": {
+  "0": "Raise the CP Rank of one of the relevant characters\nto unlock the Organization Stories"
+ },
+ "guild_battle_startrank_setting_title": {
+  "1": "{0} Start Rank Setting"
+ },
+ "present_information": {
+  "1": "Claim by:"
+ },
+ "Page_Deck_DeckCardInventory_text": {
+  "0": "Select Battle Character",
+  "1": "Select Assist Character"
+ },
+ "status_up_item_num": {
+  "1": "Required: <color=\"green\">{0}</color>\n<size=16>Owned: {1}</size>",
+  "2": "Currently owned: <color=\"#D40101\">{0}</color>"
+ },
+ "world_stepup_count_reward_num": {
+  "1": "×{0}"
+ },
+ "purchase_shop_lineup_paypoint_name": {
+  "1": "Paid {0}",
+  "2": "Free {0}"
+ },
+ "Page_BilibiliGachaChallenge_header": {
+  "0": "Bilibili Gacha"
+ },
+ "ability_sell": {
+  "1": "Sell the selected abilities?\nYou'll get {0} MC.\n※Sold abilities are lost.",
+  "2": "Abilities sold.\nObtained {0} MC."
+ },
+ "latent_ability_caution": {
+  "1": "This Latent Ability unlocks\nwhen the character reaches {0}.",
+  "2": "★"
+ },
+ "Page_GuildTournament_header": {
+  "0": "Organization Summit Battle"
+ },
+ "purchase_shop_missionpass_warning": {
+  "1": "You can repurchase from 72 hours before the effect period ends",
+  "2": "This product's sale period has ended and can't be purchased",
+  "3": "You have no purchases left for this product"
+ },
+ "memories_mainstory": {
+  "1": "Tutorial",
+  "2": "Prologue",
+  "10": "Ch. {0:d2} #{1:d2} (NORMAL) Clear",
+  "11": "Main Story {2} Ch. {0:d2} #{1:d2} (NORMAL) Clear"
+ },
+ "recapture_battle_log": {
+  "1": "{0} raised the\nrecapture rate of Base #{1}　{2}!",
+  "2": "{0} joined the\nrecapture battle for Base #{1}　{2}!",
+  "3": "{0} finished recapturing\nBase #{1}　{2}!",
+  "4": "{0} re-defeated\n<color=#d9b15a>{1}</color>!",
+  "11": "{0}\nraised the recapture rate by <color=\"#ff8400\">+{1:f1}%</color>!",
+  "12": "{0}\nchallenged a recapture battle!",
+  "13": "{0}\nraised the recapture rate by <color=\"#ff8400\">+{1:f1}%</color>!",
+  "14": "{0}\ndefeated {1}!",
+  "15": "Day {0}",
+  "20": "Recapture Log (All)",
+  "21": "Recapture Log (Base #{0})"
+ },
+ "arena_league_prediction_select": {
+  "1": "Predicted rank: #{0}",
+  "2": "Select"
+ },
+ "Page_RunGame_header": {
+  "0": "Mini Game"
+ },
+ "friend_invite_reward_title": {
+  "0": "Invite Reward Obtained",
+  "1": "Invite Login Achievement Reward"
+ },
+ "bilibiligacha_prize": {
+  "2": "∞",
+  "10": "<size=16>×</size>{0}"
+ },
+ "guild_battle_ranking_history_empty": {
+  "1": "{0} No battle history"
+ },
+ "status_awaken_name": {
+  "1": "Physical/Esper Attack +{0:0.0}%",
+  "2": "Physical Defense +{0:0.0}%",
+  "3": "Esper Defense +{0:0.0}%"
+ },
+ "status_awaken_rate": {
+  "1": "＋{0:0.0}～{1:0.0}％"
+ },
+ "ingame_name": {
+  "1": "【{0}】{1}",
+  "2": "【{0}】"
+ },
+ "shop_quantity_item": {
+  "1": "Awakening Crystal"
+ },
+ "staminaheal_cancel_reason": {
+  "1": "The date changed, so the\nGekota Stone cost was reset.\nCanceling Stamina recovery.",
+  "2": "The Stamina recovery amount changed.\nCanceling Stamina recovery."
+ },
+ "guild_battle_prediction_remain": {
+  "1": "Left:"
+ },
+ "start_select": {
+  "1": "Select how to start the Memorial Ver."
+ },
+ "guild_tournament_ranking_title": {
+  "1": "{0} Ranking"
+ },
+ "event_raid_time_up": {
+  "1": "The time limit has passed, so this will count as defeated with 0 damage"
+ },
+ "character_inventory": {
+  "1": "You can't remove the character in slot 1."
+ },
+ "guild_jointerms": {
+  "0": "None",
+  "1": "No Approval",
+  "2": "Approval Required",
+  "3": "Not Accepting Requests"
+ },
+ "copyright": {
+  "0": "©2019 TOARU-PROJECT © SQUARE ENIX",
+  "1": "©2019 TOARU-PROJECT © 2019-2022 SQUARE ENIX CO., LTD. All Rights Reserved.\n©高橋弥七郎／いとうのいぢ／アスキー･メディアワークス／『灼眼のシャナF』製作委員会",
+  "2": "©2019 TOARU-PROJECT © 2019-2021 SQUARE ENIX CO., LTD. All Rights Reserved.\n© 2017 SQUARE ENIX CO., LTD. All Rights Reserved.\n© 2010, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.",
+  "3": "©2019 TOARU-PROJECT © 2019-2021 SQUARE ENIX CO., LTD. All Rights Reserved.\n©大森藤ノ・SBクリエイティブ/ダンまち4製作委員会",
+  "4": "©2019 TOARU-PROJECT © 2019-2021 SQUARE ENIX CO., LTD. All Rights Reserved.\nⒸ川上泰樹・伏瀬・講談社／転スラ製作委員会",
+  "5": "©2019 TOARU-PROJECT © 2019-2022 SQUARE ENIX CO., LTD. All Rights Reserved.\n©進行諸島・SBクリエイティブ／「失格紋の最強賢者」製作委員会",
+  "6": "©2019 TOARU-PROJECT © 2019-2022 SQUARE ENIX CO., LTD. All Rights Reserved.\n© MAHOUKA-ANIME-PROJECT",
+  "7": "©2019 TOARU-PROJECT © 2019-2022 SQUARE ENIX CO., LTD. All Rights Reserved.\n©2014 成田良悟／ＫＡＤＯＫＡＷＡ アスキー・メディアワークス刊／池袋ダラーズ",
+  "8": "©2019 TOARU-PROJECT © 2019-2022 SQUARE ENIX CO., LTD. All Rights Reserved.\n©荒川弘／鋼の錬金術師製作委員会",
+  "9": "©2019 TOARU-PROJECT © 2019-2023 SQUARE ENIX CO., LTD. All Rights Reserved.\n© 2017 SQUARE ENIX CO., LTD. All Rights Reserved.\n© 2010, 2021 SQUARE ENIX CO., LTD. All Rights Reserved.",
+  "10": "©2019 TOARU-PROJECT © 2019-2023 SQUARE ENIX CO., LTD. All Rights Reserved.\n© SQUARE ENIX CO., LTD. All Rights Reserved.",
+  "11": "©2019 TOARU-PROJECT © 2019-2023 SQUARE ENIX CO., LTD. All Rights Reserved.\n©丸山くがね・KADOKAWA刊／オーバーロード4製作委員会",
+  "12": "©2019 TOARU-PROJECT © SQUARE ENIX © BCE／Project Engage",
+  "13": "©2019 TOARU-PROJECT\n© SQUARE ENIX\n©2024 暁なつめ・三嶋くろね／KADOKAWA／このすば3製作委員会",
+  "14": "©2019 TOARU-PROJECT\n© SQUARE ENIX\n©2023 佐島 勤/KADOKAWA/魔法科高校3製作委員会"
+ },
+ "friend_invite_id_error": {
+  "1": "That Player ID doesn't exist"
+ },
+ "gacha_bonus": {
+  "1": "You received the {0} bonus",
+  "2": "You received the {0} set item"
+ },
+ "guildbattle_emptycount": {
+  "1": "No challenge teams left.\n\n<color=\"#FF0060\">Challenge teams reset every day at 5:00.</color>",
+  "2": "Challenge Ended",
+  "11": "No challenge teams available.\n\n<color=\"#FF0060\">Challenge counts reset every day at 5:00.</color>",
+  "12": "Today's Challenge",
+  "3": "- 挑戦終了 -",
+  "13": "- 本日の挑戦 -"
+ },
+ "world_stepup_count_timelimit": {
+  "1": ": {0} days left",
+  "2": ": {0} hours left",
+  "3": ": {0} min left"
+ },
+ "guild_battle_top": {
+  "1": "Until Day {0} ends",
+  "3": "Rank {1}【{0}】",
+  "5": "Member of: {0}",
+  "6": "The event has ended",
+  "7": "HP left: {0:#,0}",
+  "8": "Final Group {0}",
+  "9": "<size=26>{0}</size>/{1}",
+  "10": "Until Day {0} starts"
+ },
+ "guild_join_result": {
+  "11": "Join Request",
+  "13": "Your request to join {0} was sent.",
+  "21": "Joined",
+  "23": "You joined {0}.",
+  "31": "Pending Request Check",
+  "33": "Your join request was canceled",
+  "12": "- 加入申請 -",
+  "22": "- 加入完了 -",
+  "32": "- 申請中の確認 -"
+ },
+ "guild_battle_schedule": {
+  "1": "{0} Schedule",
+  "2": "Event period {0}",
+  "3": "Until {0}",
+  "4": "<color=#FF0060>Each daily tally period runs from {0} that day to {1} the next day.\nThis may change without notice.</color>"
+ },
+ "event_deadline_caution": {
+  "1": "The event period has ended.",
+  "2": "The event period has ended.",
+  "3": "The event reward claim period has ended.",
+  "4": "Event Period Ended"
+ },
+ "characteraward_tweet": {
+  "1": "The \"A Certain Magical Index: Imaginary Fest\"\ncharacter popularity poll is now on!!\nhttps://www.jp.square-enix.com/index-if/\n\nLet's all work together to get our favorite to #1!\n{0} currently has {1} votes!",
+  "2": "Toaru IF, voting event"
+ },
+ "Page_Gacha_header": {
+  "0": "Gacha"
+ },
+ "staminaheal_confirm": {
+  "1": "Stamina Recovery",
+  "3": "You don't have enough Stamina.\nRecover it?",
+  "2": "- スタミナ回復 -"
+ },
+ "guild_search_interval": {
+  "1": "Can't be run in quick succession.\nPlease wait a while and try again."
+ },
+ "stamina_special": {
+  "1": "White Day Chocolate (Stamina)",
+  "2": "Christmas Present (Stamina)",
+  "3": "New Year's Gift (Stamina)",
+  "4": "Valentine's Day Chocolate (Stamina)"
+ },
+ "arenaleague_deck_button": {
+  "1": "Set Attack Team",
+  "2": "Set Defense Team",
+  "11": "View Attack Team",
+  "12": "View Defense Team",
+  "21": "To Attack Team Setup",
+  "22": "To Defense Team Setup",
+  "31": "To Attack Team View",
+  "32": "To Defense Team View"
+ },
+ "event_information_arena_class": {
+  "1": "Preparation period (team setup only).\nCheck the \"Map Bonus\" in the schedule, set up your team,\nand get ready for the PvP battles!",
+  "2": "Entries open\nSee how high a class you can reach\nin the Esper Rank Battle (Class Battle) and test your skill.",
+  "3": "Battles take place at the set times, so give your team a final check!",
+  "11": "Preparation period (team setup only).\nCheck the \"Map Bonus\" in the schedule, set up your team,\nand get ready for the season finale!",
+  "12": "Entries open\nSee how high a rank you can reach\nin the season finale and test your skill.",
+  "13": "Battles take place at the set times, so give your team a final check!",
+  "21": "Preparation period (team setup only).\nCheck the schedule, set up your team,\nand get ready for the Esper Summit Battle!",
+  "22": "Preparation period (team setup only).\nCheck the schedule, set up your team,\nand get ready for the Esper Summit Battle!",
+  "23": "Battles take place at the set times, so give your team a final check!\nDon't forget to vote in the Ranker Game before battle time!"
+ },
+ "guild_battle_cancel": {
+  "1": "Another member finished defeating the boss first, so\nthe turns, damage taken from the boss, damage dealt,\nand score earned in this battle are void.",
+  "2": "The battle was canceled.\nThe turns, damage taken from the boss, damage dealt,\nand score earned in this battle are void.",
+  "3": "The event period has ended.",
+  "4": "The event period has ended.",
+  "5": "Today's challenge period has ended.",
+  "6": "Another member finished defeating the boss first, so\nthe turns, damage taken from the boss, damage dealt,\nand score earned in this battle are void.",
+  "1005": "Today's challenge period has ended, so\nthe turns, damage taken from the boss, damage dealt,\nand score earned in this battle are void."
+ },
+ "guild_campaign_detail": {
+  "1": "About the Organization Support Campaign",
+  "2": "<size=18>○ Join Campaign details\n・Players who were already in an organization before the campaign began\n　Players who create a new organization also qualify.\n・Rewards can be claimed on the Home screen.\n</size>",
+  "3": "<size=18>○ Member Growth Campaign details\n・It can be met even if the conditions were already satisfied before it began.\n・Organizations newly created during the campaign also qualify.\n・Joining an organization that meets the conditions after the\n　campaign ends does not earn a reward.\n・Changes in member count after the campaign ends\n　do not change the reward you can claim.\n・Member count rewards are distributed after the campaign ends.\n・Rewards can be claimed on the Home screen.\n※Only the reward matching your member count can be claimed.\n・Rewards can't be claimed after the post-campaign\n　claim period has passed.\n</size>"
+ },
+ "skit_summary_title": {
+  "1": "Ch. {0} Chapter-{1:D2}",
+  "3": "Ch. {0} {1}"
+ },
+ "guild_campaign_member_num": {
+  "1": "<color=#ff9103>{0}+ members</color>",
+  "2": "<color=#ff9103>{0} members</color>",
+  "3": "(Current members: {0}/{1})"
+ },
+ "skit_log_title": {
+  "1": "Ch. 0 Prologue",
+  "2": "Spot Conversation",
+  "3": "Text Log"
+ },
+ "battle_skill": {
+  "1": "{0} used a skill!"
+ },
+ "Page_Follow_FollowNotFoundUserMsg_text": {
+  "0": "Player not found"
+ },
+ "guild_battle_startrank_setting_message": {
+  "1": "Select the start rank for {0}."
+ },
+ "myroom_close": {
+  "1": "You are setting the My Chara shown on Home.\nFinish selecting My Chara?"
+ },
+ "skill_up_ftext": {
+  "1": "Skill Power Up!",
+  "2": "Special Move Power Up!",
+  "3": "Latent Ability Power Up!"
+ },
+ "recapture_battle_ratenotice": {
+  "1": "The overall recapture rate reached the next rank!"
+ },
+ "trial_comingsoon": {
+  "1": "Locked Strong Enemy Quest",
+  "3": "This Strong Enemy Quest is locked.\nIt will be added in a future update,\nso please wait a little longer.",
+  "4": "Close"
+ },
+ "limit_break_param": {
+  "1": "HP",
+  "2": "Phys. Attack",
+  "3": "Phys. Defense",
+  "4": "Sp. Attack",
+  "5": "Sp. Defense",
+  "6": "Dexterity",
+  "7": "Total Power"
+ },
+ "campaign_event_cut_card_grow_cost_type": {
+  "0": "Skill Upgrade MC Cost Reduction"
+ },
+ "guild_battle_combo": {
+  "1": "Rank {0}",
+  "2": "、",
+  "3": "With <color=\"#FF0060\">{0}</color> more participants, the next day's bonus will be upgraded.",
+  "4": "Max rank. It can't go higher.",
+  "5": "Score"
+ },
+ "gacha_again_back_warning": {
+  "1": "You can't go \"Back\" from this screen"
+ },
+ "guild_battle_ranking_reward_tab": {
+  "1": "Group",
+  "2": "Org. Individual",
+  "3": "Overall",
+  "11": "Matching",
+  "12": "Org. Individual",
+  "13": "Tournament"
+ },
+ "offline_titlemenu_information": {
+  "1": "From 0:00 on Dec 5, 2024, the following items become available:\n　・Offline items: \"Check Unused Gekota Stones (Paid)\" / \"Refund Procedure\"\nFrom 0:00 on Mar 16, 2025, the following items become unavailable:\n　・Offline items: \"Check Unused Gekota Stones (Paid)\" / \"About Refunds\" / \"Refund Procedure\"\n　・Offline items: \"Contact Us\" / \"Notices\"",
+  "2": "From 0:00 on Mar 16, 2025, the following items become unavailable:\n　・General items: \"Data Repair\" / \"Re-fetch User Info\""
+ },
+ "shop_goto": {
+  "2": "To Virtual Trial",
+  "3": "To Esper Decisive Battle",
+  "4": "Exchange",
+  "5": "To Co-op",
+  "7": "To Esper Grand War",
+  "8": "To Organization",
+  "9": "To Event Top"
+ },
+ "arena_trinity": {
+  "1": "Team 1",
+  "2": "Team 2",
+  "3": "Team 3",
+  "11": "Defense Team 1",
+  "12": "Defense Team 2",
+  "13": "Defense Team 3",
+  "21": "Attack Team 1",
+  "22": "Attack Team 2",
+  "23": "Attack Team 3"
+ },
+ "arena_league_prediction_no_ceremony": {
+  "1": "Scores are being tallied.\nPlease wait for the final results."
+ },
+ "gacha_bonus_detail_title": {
+  "1": "Bonus Details",
+  "2": "Set Details"
+ },
+ "detail_attack_type": {
+  "1": "Physical Attack",
+  "2": "Esper Attack"
+ },
+ "event_raid_rescue": {
+  "1": "Call other players\nfor help?",
+  "2": "Help requested",
+  "3": "You've already challenged this. Wait for it to be defeated."
+ },
+ "Page_CharacterAward_header": {
+  "0": "Voting Event"
+ },
+ "event_point_exchange_details": {
+  "0": "・Obtain all the reset-target items.\n・From the {0}th exchange, exchange all items.",
+  "1": "Total {0}"
+ },
+ "element_name": {
+  "1": "Red",
+  "2": "Blue",
+  "3": "Green",
+  "4": "Yellow",
+  "5": "Purple"
+ },
+ "Page_GuildBattlePrediction_header": {
+  "0": "Voting Game"
+ },
+ "Page_System_SkitMovieSkipYesNo_text": {
+  "0": "ＯＫ",
+  "1": "Cancel"
+ },
+ "story_original_information": {
+  "1": "About Original Story Challenge Points",
+  "3": "<size=18>Original Story quests are started by spending \"<color=#FF0060>Challenge Points</color>\".\n\nNORMAL quests cost 1 point.\nHARD quests cost 2 points.\n\nYou gain 1 Challenge Point for every 200 Stamina spent.\n\nChallenge Points reset <color=#FF0060>every Monday at 5:00</color>.\nAfter the reset you start with \"<color=#FF0060>2</color>\" points.</size>",
+  "2": "- オリジナルストーリーの挑戦ポイントについて -"
+ },
+ "bilibiligacha_result": {
+  "10": "Bilibili Gacha has ended.",
+  "11": "Open period {0}",
+  "12": "Not enough {0}."
+ },
+ "gacha_point_name": {
+  "1": "Gekota Medal"
+ },
+ "gacha_price": {
+  "1": "Free",
+  "2": "<size=\"38\">1</size> day <size=\"38\">{0}</size> time(s) only",
+  "3": "<size=\"38\">{0}</size> time(s)",
+  "4": "<size=\"38\">{0}</size> time(s) <size=\"16\">#{1}/{2}</size>",
+  "5": "－"
+ },
+ "shop_limit_break": {
+  "1": "{0} Awakening Crystal",
+  "2": "Current price per Awakening Shard: {0}"
+ },
+ "spot_update_check": {
+  "1": "Update Check",
+  "3": "There are Spot Stories\nyou haven't viewed.\nUpdate the Spot Stories?\n<color=\"#FF0060\">※Unviewed stories will be updated too.</color>",
+  "2": "- 更新確認 -"
+ },
+ "story_original_unlock": {
+  "1": "Original Story unlocked",
+  "11": "New Chapter Announcement",
+  "12": "- 新章追加告知 -"
+ },
+ "recapture_battle_cancel": {
+  "1": "Organization member [{0}] is\ncurrently challenging, so you can't start.\nPlease wait a moment.",
+  "2": "The event period has ended.",
+  "3": "The battle was canceled.",
+  "4": "This base is already recaptured, so you can't start a challenge."
+ },
+ "Page_InGameSystem_InGamePlacementWait_text": {
+  "0": "Opponent is choosing placement..."
+ },
+ "guild_tournament_prediction_reward_type": {
+  "1": "Participation Reward",
+  "2": "Single Reward",
+  "3": "Double Reward",
+  "4": "Perfect Reward"
+ },
+ "skill_up_num": {
+  "1": "（＋{0}）"
+ },
+ "ingame_rematch": {
+  "1": "Spend <color=\"#5370ec\">{1}</color> {0} to take on\nthe quest again with the same team.",
+  "2": "You don't have enough tickets."
+ },
+ "appointment_title": {
+  "1": "Meet-up Confirmation"
+ },
+ "arenaleague_tournament_advance_rank": {
+  "1": "Rank {0}–{1} at the end of the final season",
+  "2": "Rank {0}–{1} at the end of the final season"
+ },
+ "gacha_balloon_new": {
+  "1": "1 <color=\"#FF0060\">guaranteed</color> ★2 or higher",
+  "2": "1 <color=\"#FF0060\">guaranteed</color> ★3",
+  "3": "1 target character <color=\"#FF0060\">guaranteed</color>",
+  "4": "Rate Up!",
+  "5": "Bargain Sale",
+  "6": "Discounted",
+  "7": "1 <color=\"#FF0060\">guaranteed</color> ★3 Battle",
+  "8": "1 <color=\"#FF0060\">guaranteed</color> ★3 Assist",
+  "9": "2 <color=\"#FF0060\">guaranteed</color> ★3",
+  "10": "2 <color=\"#FF0060\">guaranteed</color> ★3 Battle",
+  "11": "2 <color=\"#FF0060\">guaranteed</color> ★3 Assist",
+  "12": "1 each <color=\"#FF0060\">guaranteed</color>:\n★3 Battle & Assist",
+  "13": "1 target limited-time character <color=\"#FF0060\">guaranteed</color>",
+  "14": "1 target collab character <color=\"#FF0060\">guaranteed</color>",
+  "15": "4 <color=\"#FF0060\">guaranteed</color> ★3",
+  "16": "9 <color=\"#FF0060\">guaranteed</color> ★3",
+  "17": "2 target limited-time characters <color=\"#FF0060\">guaranteed</color>",
+  "18": "3 target Fest-limited characters <color=\"#FF0060\">guaranteed</color>",
+  "19": "7 <color=\"#FF0060\">guaranteed</color> ★3",
+  "20": "3 <color=\"#FF0060\">guaranteed</color> ★3",
+  "21": "1 target Fest-limited character <color=\"#FF0060\">guaranteed</color>",
+  "22": "9 <color=\"#FF0060\">guaranteed</color> ★3",
+  "23": "5 target Fest-limited characters <color=\"#FF0060\">guaranteed</color>",
+  "24": "1 new ★3 character <color=\"#FF0060\">guaranteed</color>",
+  "25": "2 target characters <color=\"#FF0060\">guaranteed</color>",
+  "26": "Target Limited-Time",
+  "27": "Target Limited-Time",
+  "28": "1 target Fest-limited Battle character <color=\"#FF0060\">guaranteed</color>",
+  "29": "1 target Fest-limited Assist character <color=\"#FF0060\">guaranteed</color>",
+  "30": "Today only! <color=\"#FF0060\">{0}</color> left",
+  "31": "5 <color=\"#FF0060\">guaranteed</color> ★3"
+ },
+ "guild_issearch": {
+  "0": "Not Searchable",
+  "1": "Searchable"
+ },
+ "character_bonus_warning": {
+  "1": "Character bonuses in the Esper Rank Battle only apply to the target character alone.",
+  "2": "Character bonuses in the Esper Summit Battle only apply to the target character alone."
+ },
+ "guildbattle_notopen": {
+  "1": "Not currently being held"
+ },
+ "Page_SystemTop_SystemTopMaintenanceContent_text": {
+  "0": "This feature is currently suspended.\nSee the notices for details."
+ },
+ "ingame_combination_awakening_pop": {
+  "1": "Damage Enhanced",
+  "2": "Special Move Enhanced"
+ },
+ "Page_ArenaLeagueTournament_header": {
+  "0": "Esper Summit Battle"
+ },
+ "Page_SystemTop_PurchaseTimeoutMessage_text": {
+  "2": "The purchase failed.\nThe connection may have timed out, purchases may be\nrestricted, or you may not be signed in to the store.\nPlease check your purchase restrictions and sign-in status.\n\nIf none of that applies, check your connection\nand re-enter the shop screen.\nIf the shop screen still won't show,\nrestart the app or your device."
+ },
+ "Page_Download_DownloadCapacityError_text": {
+  "0": "Not enough free space to download.\nPlease close the app once and check your storage."
+ },
+ "random_growup_caution": {
+  "1": "There are no items that can be upgraded."
+ },
+ "Page_Deck_DeckSaveConfirm_text": {
+  "0": "The deck has been edited. Save it?",
+  "1": "Save",
+  "2": "Don't Save",
+  "3": "Cancel"
+ },
+ "Page_System_SystemFreeQuestPointNotice_text": {
+  "0": "Notice",
+  "1": "To Co-op",
+  "2": "Close"
+ },
+ "tutorial_script": {
+  "1": "Skip this tutorial?"
+ },
+ "recapture_battle_mode_setting": {
+  "0": "Academy City Recapture Battle {0} Mode Settings"
+ },
+ "mission_reward": {
+  "1": "You received the mission completion reward.",
+  "2": "You couldn't receive the item.",
+  "3": "※The item couldn't be received due to the holding cap.",
+  "4": "Receive the item?\n※{0} MC over the holding cap will be discarded.",
+  "10": "Mission Completion Reward"
+ },
+ "gacha_badge_bonus": {
+  "1": "With Bonus",
+  "2": "With Set Items"
+ },
+ "guild_battle_top_startrank": {
+  "1": "Start Rank: {0}"
+ },
+ "howto": {
+  "1": "Rank Upgrade",
+  "2": "Limit Break",
+  "3": "Latent Ability",
+  "4": "Character Stories",
+  "5": "Organization Stories",
+  "8": "Limited",
+  "9": "Event Story",
+  "10": "Virtual Trial",
+  "11": "Esper Decisive Battle",
+  "12": "Co-op",
+  "13": "Crystal Shards",
+  "15": "Grade Upgrade",
+  "16": "Skill Upgrade",
+  "19": "Main Story",
+  "20": "HARD Mode",
+  "29": "Esper Grand War",
+  "30": "Organization",
+  "31": "Organization Event",
+  "32": "Organization Front",
+  "36": "Rerun",
+  "39": "Recapture",
+  "40": "Class",
+  "44": "Awakening Ability Upgrade",
+  "47": "Awakening Ability",
+  "56": "Double Character"
+ },
+ "guild_login_bonus_reward": {
+  "1": "The reward was sent to the Present Box"
+ },
+ "reward_type_other": {
+  "1": "Character Story",
+  "2": "Secret Voice"
+ },
+ "memories_reproduce_title2": {
+  "1": "\"New Testament: A Certain Magical Index\" Vol. 1 Motif",
+  "2": "\"New Testament: A Certain Magical Index\" Vol. 2 Motif",
+  "3": "\"New Testament: A Certain Magical Index\" Vol. 3 Motif",
+  "4": "\"New Testament: A Certain Magical Index\" Vol. 4 Motif",
+  "5": "\"New Testament: A Certain Magical Index\" Vol. 5 Motif",
+  "6": "\"New Testament: A Certain Magical Index\" Vol. 6 Motif",
+  "7": "\"New Testament: A Certain Magical Index\" Vol. 7 Motif",
+  "8": "\"New Testament: A Certain Magical Index\" Vol. 8 Motif",
+  "9": "\"New Testament: A Certain Magical Index\" Vol. 9 Motif",
+  "10": "\"New Testament: A Certain Magical Index\" Vol. 10 Motif",
+  "11": "\"New Testament: A Certain Magical Index\" Vol. 11 Motif",
+  "12": "\"New Testament: A Certain Magical Index\" Vol. 12 Motif",
+  "13": "\"New Testament: A Certain Magical Index\" Vol. 13 Motif",
+  "14": "\"New Testament: A Certain Magical Index\" Vol. 14 Motif",
+  "15": "\"New Testament: A Certain Magical Index\" Vol. 15 Motif",
+  "16": "\"New Testament: A Certain Magical Index\" Vol. 16 Motif",
+  "17": "\"New Testament: A Certain Magical Index\" Vol. 17 Motif",
+  "18": "\"New Testament: A Certain Magical Index\" Vol. 18 Motif",
+  "19": "\"New Testament: A Certain Magical Index\" Vol. 19 Motif",
+  "20": "\"New Testament: A Certain Magical Index\" Vol. 20 Motif"
+ },
+ "go_home_noticestart": {
+  "900210101": "A special message has arrived.",
+  "900230101": "There's a special scene,\nso you'll return to the Home screen again."
+ },
+ "friend_invite_search": {
+  "2": "#ToaruIFInvite"
+ },
+ "Page_Follow_FollowTop_text": {
+  "0": "ID Search",
+  "1": "Following",
+  "2": "Followers",
+  "3": "Played Together",
+  "4": "Last Played:",
+  "5": "Player Lv.",
+  "6": "Team Total Power",
+  "7": "Unfollow",
+  "10": "Last Played: ▼ Descending",
+  "11": "Last Played: ▲ Ascending"
+ },
+ "story_type_name": {
+  "1": "Main Story",
+  "2": "Organization Stories",
+  "3": "Growth Quests",
+  "4": "Event Quests",
+  "5": "Character Stories",
+  "6": "Spot",
+  "7": "Virtual Trial",
+  "8": "Tutorial",
+  "9": "Limited Event",
+  "10": "Original Story"
+ },
+ "potential_number": {
+  "1": "Latent Ability {0}"
+ },
+ "statusup_param": {
+  "1": "Attack",
+  "2": "Attack",
+  "3": "Defense",
+  "4": "Defense",
+  "5": "Dexterity",
+  "6": "Overall",
+  "7": "Overall"
+ },
+ "friend_invite_empty_error": {
+  "1": "Enter the Player ID of the player who will accept the invite"
+ },
+ "guild_battle_prediction_title": {
+  "1": "{0} Tournament Bracket"
+ },
+ "Page_Deck_DeckSaveMessage_text": {
+  "0": "Deck edits saved.",
+  "1": "Close"
+ },
+ "ago_time": {
+  "1": "{0} min ago",
+  "2": "{0} hr ago",
+  "3": "{0} days ago"
+ },
+ "quiz_info_comment": {
+  "4000": "Take the quiz and GET rewards!",
+  "4001": "Take the quiz and GET rewards!",
+  "4002": "Take the quiz and GET rewards!",
+  "4003": "Take the quiz and GET rewards!",
+  "4004": "Take the quiz and GET rewards!"
+ },
+ "gacha_step": {
+  "1": "Until count reset",
+  "2": "Left　{0} : {1:D2} : {2:D2}",
+  "3": "Sets left",
+  "4": "{0} left",
+  "5": "Until next gacha reset",
+  "6": "Until end",
+  "7": "{0} days left"
+ },
+ "item_inventory_sort_item": {
+  "0": "Item Type",
+  "1": "Owned"
+ },
+ "skill_rankup_param": {
+  "1": "Physical Damage Up",
+  "2": "Esper Damage Up",
+  "3": "Healing Up",
+  "1001": "Physical Attack Up",
+  "1002": "Esper Attack Up",
+  "1003": "Physical Defense Up",
+  "1004": "Esper Defense Up",
+  "1005": "Dexterity Up",
+  "1006": "Physical Damage Cut Up",
+  "1007": "Esper Damage Cut Up",
+  "1008": "Max HP Up",
+  "1009": "Critical Power Up",
+  "1010": "Red-type Damage Cut Up",
+  "1011": "Blue-type Damage Cut Up",
+  "1012": "Green-type Damage Cut Up",
+  "1013": "Yellow-type Damage Cut Up",
+  "1014": "Purple-type Damage Cut Up",
+  "1015": "Physical Attack Up (vs Red-type)",
+  "1016": "Esper Attack Up (vs Red-type)",
+  "1017": "Physical Defense Up (vs Red-type)",
+  "1018": "Esper Defense Up (vs Red-type)",
+  "1019": "Physical Attack Up (vs Blue-type)",
+  "1020": "Esper Attack Up (vs Blue-type)",
+  "1021": "Physical Defense Up (vs Blue-type)",
+  "1022": "Esper Defense Up (vs Blue-type)",
+  "1023": "Physical Attack Up (vs Green-type)",
+  "1024": "Esper Attack Up (vs Green-type)",
+  "1025": "Physical Defense Up (vs Green-type)",
+  "1026": "Esper Defense Up (vs Green-type)",
+  "1027": "Physical Attack Up (vs Yellow-type)",
+  "1028": "Esper Attack Up (vs Yellow-type)",
+  "1029": "Physical Defense Up (vs Yellow-type)",
+  "1030": "Esper Defense Up (vs Yellow-type)",
+  "1031": "Physical Attack Up (vs Purple-type)",
+  "1032": "Esper Attack Up (vs Purple-type)",
+  "1033": "Physical Defense Up (vs Purple-type)",
+  "1034": "Esper Defense Up (vs Purple-type)",
+  "1035": "Skill Damage Boost Up",
+  "1036": "Special Move Damage Boost Up",
+  "1037": "Skill/Special Move Damage Cut Up",
+  "1038": "Critical Defense Up",
+  "1039": "Power vs Red-type Up",
+  "1040": "Power vs Blue-type Up",
+  "1041": "Power vs Green-type Up",
+  "1042": "Power vs Yellow-type Up",
+  "1043": "Power vs Purple-type Up",
+  "2001": "Physical Attack Down",
+  "2002": "Esper Attack Down",
+  "2003": "Physical Defense Down",
+  "2004": "Esper Defense Down",
+  "2005": "Dexterity Down",
+  "2006": "Physical Damage Cut Down",
+  "2007": "Esper Damage Cut Down",
+  "2008": "Critical Power Down",
+  "2009": "Red-type Resistance Down Up",
+  "2010": "Blue-type Resistance Down Up",
+  "2011": "Green-type Resistance Down Up",
+  "2012": "Yellow-type Resistance Down Up",
+  "2013": "Purple-type Resistance Down Up",
+  "2014": "Skill Damage Reduction Up",
+  "2015": "Special Move Damage Reduction Up",
+  "2016": "Skill/Special Move Resistance Down Up",
+  "2017": "Critical Defense Down",
+  "2018": "Power vs Red-type Down",
+  "2019": "Power vs Blue-type Down",
+  "2020": "Power vs Green-type Down",
+  "2021": "Power vs Yellow-type Down",
+  "2022": "Power vs Purple-type Down"
+ },
+ "deck_menu_swap": {
+  "1": "Teams swapped"
+ },
+ "event_information_guild_tournament": {
+  "1": "Defeat the boss together as an organization and aim for the finals!",
+  "2": "Choose a boss, fight, and aim to clear Round {0}!",
+  "3": "Choose a boss, fight, and aim to clear the semifinals!",
+  "4": "Choose a boss, fight, and aim for the championship!"
+ },
+ "usertitle_ranking": {
+  "1": "{0} #{1}"
+ },
+ "guild_login_campaign_detail": {
+  "1": "<size=18>○ Organization Attendance Bonus details\n・Earn rewards based on the total number of days you visited your\n　organization screen and the number of members who visited.\n\n・There are 2 \"Organization Attendance Bonuses\":\n　Personal Total Attendance Bonus\n　Member Attendance Count Bonus\n</size>\n<size=18>○ Personal Total Attendance Bonus details\n・Earn achievement rewards based on the total days you\n　visited the organization screen.\n・The total increases when you visit the organization screen\n　between 5:00 and 4:59 the next day during the campaign.\n・Moving to another organization during the campaign\n　does not reset the total days.\n・When the campaign ends the total resets to 0 days.\n・Achievement rewards are sent to the Present Box once claimed.\n</size>\n<size=18>○ Member Attendance Count Bonus details\n・Earn rewards based on the number of organization members who\n　visited the organization screen (attended) the previous day.\n</size><size=16>※The highest reward matching the previous day's attendance is chosen.\n</size><size=18>・The attendance count increases when someone visits the\n　organization screen between 5:00 and 4:59 the next day during the campaign.\n・If a member who attended during the campaign is\n　removed or leaves, the attendance count decreases.\n・Rewards can be claimed when you visit the organization screen.\n</size><size=16>※If you're not in an organization, you can claim on the organization search screen.\n</size><size=18>・You can't claim rewards from multiple organizations.\n・Members who did not attend the previous day\n　can't claim the reward.\n・If you leave or are removed after attending the previous day,\n　you can claim the Member Attendance Count Bonus reward as an attendance of '1'.\n・Rewards can be claimed for up to 7 days.\n・Rewards are sent to the Present Box once claimed.\n</size>"
+ },
+ "status_awaken_confirm": {
+  "1": "Upgrade [{0}]'s Awakening Ability?"
+ },
+ "Page_System_SystemItemsGet_text": {
+  "0": "Bulk Claim Result",
+  "1": "Close"
+ },
+ "myroom_present_cp": {
+  "1": "CP up by <color=\"#3bb14c\">{0}</color>"
+ },
+ "guild_join": {
+  "1": "Organization Info",
+  "11": "Join Request",
+  "13": "Send a <color=#FF0060>join request</color> to\n{0}?",
+  "14": "Apply",
+  "21": "Accept Join",
+  "23": "Accept the <color=#FF0060>scout</color> from\n{0}.",
+  "24": "Accept",
+  "31": "Pending Request Check",
+  "33": "You currently have a <color=#FF0060>pending join request</color> to\n{0}.",
+  "34": "Cancel Request",
+  "99": "You have no pending organizations.",
+  "100": "You already have a pending join request, so you can't apply again.\nCancel the request and try again.",
+  "101": "Close",
+  "102": "Cancel",
+  "103": "Send a <color=#FF0060>join request</color> to {0}?",
+  "2": "- 組織情報 -",
+  "12": "- 加入申請 -",
+  "22": "- 加入承諾 -",
+  "32": "- 申請中の確認 -"
+ },
+ "Page_System_SystemPaymentError_text": {
+  "0": "Not enough Gekota Stones"
+ },
+ "gacha_again_confirm": {
+  "1": "Discard the current result and redraw?\nIs that OK?",
+  "2": "Confirm the current result?\nIs that OK?",
+  "3": "Confirmed and obtained the current result",
+  "4": "※You can redraw until the remaining redraws reach 0.\n※After a redraw you can't go back to the previous result.\n※Gacha results are obtained once you confirm the result.\n※Set contents, bonuses and Gekota Medals are obtained when the result is confirmed.\n※After the event period ends you can't redraw, and the final result is confirmed.",
+  "5": "This gacha allows {0} redraw(s)"
+ },
+ "support_card_column": {
+  "1": "Unlocks at Rank {0}"
+ },
+ "guild_good_receive": {
+  "1": "Members of your organization gave you <color=#13BF86>{0}</color> likes,\nand you got MC x<color=#13BF86>{1}</color>."
+ },
+ "quiz_info_message": {
+  "0": "{0} is on!"
+ },
+ "purchase_shop_headline": {
+  "1": "With Bonus",
+  "2": "Limit {0} time(s)",
+  "3": "Limit {0} per day",
+  "4": "Limit {0} per week",
+  "5": "Limit {0} per month",
+  "6": "Limit {0} per half-month",
+  "7": "Limit {1} per {0} days",
+  "8": "<color=#FF0060>With Bonus</color>",
+  "9": "<color=#FF0060>Limit {0} time(s)</color>",
+  "10": "<color=#FF0060>Limit {0} per day</color>",
+  "11": "<color=#FF0060>Limit {0} per week</color>",
+  "12": "<color=#FF0060>Limit {0} per month</color>",
+  "13": "<color=#FF0060>Limit {0} per half-month</color>",
+  "14": "<color=#FF0060>Limit {1} per {0} days</color>"
+ },
+ "shop_update": {
+  "1": "Refresh now for {0:#,0}",
+  "2": "The refresh time has passed,\nso the lineup was updated",
+  "3": "The lineup was updated",
+  "4": "Spend {1:#,0} {0} to\nreset the shop contents?",
+  "5": "Today {0}/{1}",
+  "6": "The refresh time has passed, so the purchase failed.\nRefreshing the shop.",
+  "7": "The lineup was updated automatically"
+ },
+ "guild_good_send": {
+  "1": "You liked {0} and got Stamina.",
+  "2": "(＋{0})"
+ },
+ "rungame_caution": {
+  "1": "Outside the event period,\nso the mini game can't be played",
+  "2": "The mini game has ended",
+  "3": "The mini game has ended",
+  "4": "Not enough Challenge Pts",
+  "5": "Feature under maintenance,\nso this score was voided",
+  "6": "An abnormal value was detected in the score.\nThis score was voided"
+ },
+ "event_deadline": {
+  "1": "{0} ～ {1}",
+  "2": "Event period: {0} ～ {1}",
+  "3": "Event period: None",
+  "4": "<color=\"#ff0060\">Starts {0}!</color>",
+  "5": "Starts {0}!",
+  "6": "{0} ～ {1}",
+  "7": "{0} ～"
+ },
+ "story_chapter_unlock": {
+  "1": " was added!",
+  "2": " had new quests added!",
+  "10": "{0} Arc Ch. {1} {2}"
+ },
+ "private_error": {
+  "1": "You can't change settings while meeting up",
+  "2": "Currently meeting up with another character",
+  "3": "Currently meeting up with another character",
+  "4": "You can't have fewer than 1 My Chara.",
+  "5": "Already at the CP Rank cap",
+  "6": "Currently meeting up with\n{0}.",
+  "7": "Can be set after Limit Breaking to ★6"
+ },
+ "guild_vendingmachine_trade_confirm": {
+  "1": "Spend {1} {0} to\nget {2} Stamina?"
+ },
+ "offline_remigrate_title": {
+  "1": "Re-fetch User Info",
+  "2": "- ユーザー情報再取得 -"
+ },
+ "cardicon_rank": {
+  "1": "Rank {0}",
+  "2": "Grade {0}"
+ },
+ "grade_exchange_event_campaign_description": {
+  "1": "Materials needed for Grade Upgrade exchange reduced from {0} to {1}"
+ },
+ "Page_Global_GlobalMenu_text": {
+  "0": "Deck",
+  "1": "Story",
+  "2": "Account Link",
+  "3": "Battle",
+  "4": "Menu",
+  "5": "Daily Quests",
+  "6": "Event Pt Quests",
+  "7": "Gacha"
+ },
+ "guild_campaign_error": {
+  "1": "This campaign has ended"
+ },
+ "myroom_title": {
+  "1": "My Chara"
+ },
+ "guild_member_num": {
+  "1": "Current Members",
+  "2": "Max Members"
+ },
+ "trial_information_schedule": {
+  "1": "Challenge period: Saturday (05:00) ～ Monday (04:59)",
+  "2": "Challenge period: {0} ～ {1}",
+  "3": "M/d (HH:mm)"
+ },
+ "option": {
+  "0": "Graphics Settings (Incl. Minigames)",
+  "1": "Choose the rendering quality from three levels.",
+  "10": "Low",
+  "11": "Medium",
+  "12": "High",
+  "100": "Auto Mode Type",
+  "101": "Lets you set the type of Auto Mode.",
+  "110": "Skip character placement scene",
+  "111": "Don't skip character placement scene",
+  "200": "Carry Over Auto Mode",
+  "201": "Sets whether the Auto Mode you set during a battle carries over through the whole battle. When ON, battles start with your current Auto Mode setting carried over.",
+  "300": "Carry Over Speed Mode",
+  "301": "Sets whether the Speed Mode you set during a battle carries over through the whole battle. When ON, battles start with your current Speed Mode setting carried over.",
+  "400": "Simple Scene Mode",
+  "401": "Skips some scenes during battle. If you choose \"Play Special Move scene once a day\",\nother scenes are skipped and each character's Special Move scene only plays the first time each day.",
+  "410": "Off",
+  "411": "Play Special Move\nscene once a day",
+  "412": "On",
+  "500": "Limiter Release Scene",
+  "501": "Skips some Limiter Release scenes during battle.",
+  "510": "Don't Skip",
+  "511": "Skip",
+  "2000": "Voice Download Setting",
+  "2001": "Sets up voice data downloads. Downloading lets you hear voices in stories. Here you can set whether to skip the voice download prompt shown before each story.",
+  "2010": "Never Download",
+  "2011": "Always Download",
+  "2012": "Ask Every Time",
+  "2100": "Stamina Recovery Notification",
+  "2101": "Notifies you when Stamina is fully recovered.",
+  "2200": "Meet-up Notification",
+  "2201": "Notifies you when it's time to meet up.",
+  "2300": "Co-op Point Notification",
+  "2301": "Notifies you when Co-op Points recover.",
+  "2400": "Official Notice Notification",
+  "2401": "Notifies you of notices from the operators.",
+  "2500": "Rescue Request Notification",
+  "2501": "Notifies you of rescue requests.",
+  "2600": "Story Voice Data Setting",
+  "2601": "Sets up voice data downloads. Here you can set whether story voices are kept when the app launches. Keeping them saves data while you play.",
+  "2610": "Don't Delete",
+  "2611": "Delete",
+  "2700": "Story Scene Graphics Download Setting",
+  "2701": "Sets up story scene graphics downloads. Here you can set whether to skip the story scene graphics download prompt shown before each story.",
+  "2710": "Always Download",
+  "2711": "Ask Every Time",
+  "2800": "Story Scene Graphics Setting",
+  "2801": "Sets up story scene graphics downloads. Here you can set whether story scene graphics are kept when the app launches. Keeping them saves data while you play.",
+  "2810": "Don't Delete",
+  "2811": "Delete"
+ },
+ "skill_rankup_caution": {
+  "1": "You can't raise Skill / Special Move ranks\nabove the character's rank.",
+  "2": "Not enough MC to upgrade.",
+  "3": "The skill rank is at max."
+ },
+ "today": {
+  "1": "Today"
+ },
+ "ticket_confirm": {
+  "1": "Spend Quest Clear Tickets and Boss Tickets\nto clear the quest {0} time(s)."
+ },
+ "arena_league_class_group": {
+  "1": "Iron",
+  "2": "Bronze",
+  "3": "Silver",
+  "4": "Gold",
+  "5": "Platinum",
+  "6": "Diamond"
+ },
+ "freequest_matching": {
+  "1": "Searching for players...",
+  "2": "Preparing to start the quest...",
+  "20": "Fewer than 5 players matched.\nStart the quest with a small party?",
+  "21": "Start",
+  "22": "Cancel"
+ },
+ "reward_description_other": {
+  "1": "A character-specific story readable in Side Story.",
+  "2": "A secret voice you can listen to on the Home screen."
+ },
+ "event_point_exchange_result": {
+  "1": "Exchange lineup #<color=\"#ff0060\">{0}</color>",
+  "2": "Exchanged items using {0} points.",
+  "3": "※Check exchanged items in the Item List.",
+  "4": "Close"
+ },
+ "character_awaken_skill_disable": {
+  "1": "This Awakening Ability unlocks when\nthe character becomes <color=\"#ED8716\">★★★★★</color>"
+ },
+ "characteraward_voteranking": {
+  "1": "{0}: {1}: Individual Vote Ranking"
+ },
+ "Page_Download_DownloadCompleteWithVoiceImage_text": {
+  "0": "Download complete.\nStory voice data setting has been set to\n\"Don't delete\".\nStory scene graphics setting has been set to\n\"Don't delete\"."
+ },
+ "gacha_schedule": {
+  "1": "{0}～{1}"
+ },
+ "Page_Follow_FollowMyUserIdMsg_text": {
+  "0": "This is your own ID"
+ },
+ "gacha_detail_page_lot_title": {
+  "1": "\"{0}\" x{1} [Paid only]",
+  "2": "\"{0}\" x{1}",
+  "3": "\"{0}\" x{1} [Paid only] (Character #{2} to #{3})",
+  "4": "\"{0}\" x{1} (Character #{2} to #{3})",
+  "5": "\"{0}\" x{1} [Paid only] (Character #{2})",
+  "6": "\"{0}\" x{1} (Character #{2})",
+  "7": "\"{0}\" \"{1}\" [Paid only] (Character #{2} to #{3})",
+  "8": "\"{0}\" \"{1}\" (Character #{2} to #{3})",
+  "9": "\"{0}\" \"{1}\" [Paid only] (Character #{2})",
+  "10": "\"{0}\" \"{1}\" (Character #{2})"
+ },
+ "event_raid_result_title": {
+  "2": "Battle Result"
+ },
+ "system": {
+  "1": "A communication error occurred.\nPlease retry in a place with a good connection.\n[{0}]",
+  "2": "Timed out.\nRetry in a place with a good connection?",
+  "3": "Couldn't connect.\nRetry in a place with a good connection?",
+  "4": "Login failed.\nPlease retry in a place with a good connection.\n(CODE : {0})",
+  "5": "An error occurred.\nReturning to the title.",
+  "7": "Login is restricted.\nIf you don't know why, please contact\nCustomer Support.",
+  "8": "Under maintenance",
+  "9": "Your player data was deleted and anonymized.\nTo create new player data and play again,\nplease reinstall the app.",
+  "10": "There is no player data,\nso data deletion/anonymization can't be done",
+  "11": "Your player data has been deleted and anonymized,\nso bulk download can't be done",
+  "12": "There is no player data,\nso the account can't be deleted"
+ },
+ "grade_exchange_rate": {
+  "1": "Needed to exchange 1 of the material on the left; others",
+  "2": "Materials: {0}"
+ },
+ "Page_Follow_header": {
+  "0": "Follow"
+ },
+ "guild_deleted": {
+  "1": "This organization has already been disbanded",
+  "2": "This organization has already been disbanded"
+ },
+ "Page_System_SystemYesNo_text": {
+  "0": "ＯＫ",
+  "1": "Cancel"
+ },
+ "item_inventory_sort_ability": {
+  "0": "Kana Order",
+  "1": "Owned"
+ },
+ "Page_Story_header": {
+  "0": "Quests"
+ },
+ "deck_build_guild": {
+  "-1000": "This formation already completed a challenge, so this team can't be used.",
+  "11": "The turn limit was used up, so this team can't be used.",
+  "12": "All the set characters were defeated, so this team can't be used.",
+  "13": "The battle time limit was exceeded, so this team can't be used.",
+  "14": "You retired, so this team can't be used."
+ },
+ "guild_battle_bonus": {
+  "1": "Character Bonus",
+  "2": "Participation Bonus",
+  "4": "Survival Bonus",
+  "5": "Rank Bonus",
+  "6": "3-Attribute Defeat Bonus"
+ },
+ "guild_information": {
+  "1": "{0} to {1} characters",
+  "2": "({0}/{1} chars)",
+  "3": "(<color=\"#ff0060\">{0}</color>/{1} chars)",
+  "4": "Maximum characters exceeded"
+ },
+ "guild_introduce_delete": {
+  "1": "Cancel Scout",
+  "3": "The scout request was canceled.",
+  "2": "- スカウト取り消し -"
+ },
+ "surrogate_pair": {
+  "2": "■"
+ },
+ "Page_Menu_MenuTop_text": {
+  "0": "Return to the title.\n\nIs that OK?"
+ },
+ "event_information_to_worldevent": {
+  "1": "To Missions"
+ },
+ "arenaleague_history_error": {
+  "1": "There's no info on the previous battle, so you can't view the match details.",
+  "2": "There's no info on the previous battle, so you can't view the match details.",
+  "3": "There's no info on the previous battle, so you can't view the match details."
+ },
+ "app_version_error": {
+  "1": "A new version is available.\nPlease update to the latest version in the store."
+ },
+ "arena_trinity_notice": {
+  "1": "Battle Over!",
+  "2": "The Esper Grand War results have been announced"
+ },
+ "guild_recruit_empty": {
+  "1": "No players are currently being scouted.",
+  "2": "No players are currently awaiting approval.",
+  "3": "Can't display: there are no matching players or no scout slots left."
+ },
+ "trial_battle_cancel": {
+  "1": "Outside the challenge period, so you can't challenge the quest"
+ },
+ "Page_Profile_header": {
+  "0": "Profile"
+ },
+ "potential_rankup_caution": {
+  "1": "You can't raise Latent Ability ranks\nabove the character's rank.",
+  "2": "The Latent Ability rank is at max."
+ },
+ "gacha_balloon": {
+  "1": "1 {0} or higher <color=\"#FF0060\">guaranteed</color>",
+  "2": "1 {0} <color=\"#FF0060\">guaranteed</color>",
+  "3": "1 {0} <color=\"#FF0060\">guaranteed</color>",
+  "4": "Rate Up!",
+  "5": "Pull #{0}:\n{1}",
+  "7": "Target character <color=\"#FF0060\">guaranteed</color>",
+  "8": "Bargain Sale",
+  "9": "Discounted",
+  "10": "Resets <color=\"#FF0060\">daily at {0}:00</color>",
+  "12": "Target Character Rate Up"
+ },
+ "story_chapter_name": {
+  "1": "Ch. {0} ＃{1:D2} {2}",
+  "2": "＃{0:D2} {1}"
+ },
+ "shop_warning": {
+  "1": "Can be purchased at Player Lv.{0} or higher"
+ },
+ "Page_UserCreate_UserCreate_text": {
+  "0": "Tell us your name",
+  "1": "Confirm"
+ },
+ "trial_stage_open": {
+  "1": "New Stage Unlocked",
+  "3": "A new stage was unlocked!",
+  "2": "- 新ステージ解放 -"
+ },
+ "guild_change_leader": {
+  "1": "Confirm Leader Change",
+  "2": "Change",
+  "3": "Change the leader to {0}.\n※After the change, you can no longer change settings."
+ },
+ "guild_battle_startrank_setting_confirm_warning": {
+  "1": "You can't change the start rank after {0} begins."
+ },
+ "Page_Raid_RaidSelect_text": {
+  "0": "Challenge Raid",
+  "1": "Rescue Raid"
+ },
+ "appointment_subtitle": {
+  "1": "Set the meet-up time",
+  "2": "Meet up with this character again?"
+ },
+ "guild_login_bonus_member_num": {
+  "1": "Yesterday's attending members　<size=20>{0:d2}/{1:d2}</size>",
+  "2": "{0}-member achievement reward"
+ },
+ "shop_quantity": {
+  "1": "About Item Exchange",
+  "2": "The number of {0} needed per exchange\nvaries with your total exchange count.",
+  "3": "×{0}",
+  "4": "<color=#FF0060>You can't exchange more {0} than needed up to ★6</color>"
+ },
+ "arena_league_prediction_noselect": {
+  "1": "Please select a rank prediction"
+ },
+ "event_raid_battle_ranking_reward": {
+  "1": "Ranking Reward List",
+  "2": "After the event period, the final rank is decided at the next ranking update,\nand rewards by rank are sent to the Present Box.",
+  "10": "Defeat Reward",
+  "11": "Rescue Reward",
+  "12": "High Score Reward",
+  "13": "Raid Score Reward"
+ },
+ "status_up_caution": {
+  "1": "Not enough upgrade materials to {0}.",
+  "2": "Not enough MC to {0}.",
+  "3": "Will be unlocked in a future update."
+ },
+ "room_list_error": {
+  "1": "Enter at least 3 characters"
+ },
+ "guild_tournament_ranking_rank": {
+  "1": "Finals",
+  "2": "Semifinals",
+  "3": "Round {0}"
+ },
+ "guild_vendingmachine_suppression": {
+  "1": "Overall recapture rate {0:F1}% or more",
+  "3": "Overall recapture rate {0:F1}%",
+  "10": "Overall recapture rate {0:F1}% or more",
+  "11": "Overall recapture rate {0:F1}%",
+  "12": "This rank is not eligible",
+  "20": "Normal Mode: recapture rate {0:F1}% or more",
+  "21": "Normal Mode: recapture rate {0:F1}%",
+  "22": "This rank is not eligible in Normal Mode",
+  "30": "Hard Mode: recapture rate {0:F1}% or more",
+  "31": "Hard Mode: recapture rate {0:F1}%",
+  "32": "This rank is not eligible in Hard Mode"
+ },
+ "guild_lock_warn": {
+  "1": "A communication error occurred.\nPlease wait a while and try again."
+ },
+ "friend_invite_tweet": {
+  "3": "\"A Certain Magical Index\" is now a battle RPG!\nCome enjoy a dream feast where related series gather beyond boundaries!\n\nPlayer ID:",
+  "5": "\nGet up to 16000 free Gekota Stones!\n\n※Enter the Player ID in-game from\n\"Menu > Invite Friends\"!\n\nhttps://sqex.to/74jix\n\n#ToaruIF #ToaruIFInvite"
+ },
+ "status_awaken_type": {
+  "1": "Phys/Esper Atk",
+  "2": "Phys Def",
+  "3": "Esper Def"
+ },
+ "Page_Character_message": {
+  "0": "You can check some characters unlocked before the Memorial Ver. migration"
+ },
+ "reward_description": {
+  "1": "Currency needed to upgrade characters and buy items.",
+  "2": "Coins earned in Virtual Trials. Exchange them for items in the Virtual Trial Shop.",
+  "3": "Coins earned in Esper Decisive Battle. Exchange them for items in the Esper Decisive Battle Shop.",
+  "4": "Coins earned in Co-op. Exchange them for items in the Co-op Shop.",
+  "5": "Crystal Shards for Battle Characters.",
+  "6": "Crystal Shards for Assist Characters.",
+  "7": "Experience needed to raise Player Lv.",
+  "8": "A Battle Character. Add them to your team to join battles.",
+  "9": "An Assist Character. Add them to your team to join battles.",
+  "10": "An item.",
+  "11": "An item used to recover Stamina and challenge counts for each mode. (The owned count shows paid and free Gekota Stones combined.)",
+  "12": "CP.",
+  "13": "CP for a specific character.",
+  "14": "Character experience.",
+  "15": "A costume.",
+  "16": "A costume.",
+  "17": "Needed to start a quest.",
+  "18": "An alias you can set in your profile.",
+  "19": "An alias you can set in your profile.",
+  "20": "Points earned in scenario events. Exchange them for items at the Point Exchange.",
+  "21": "Tickets needed to challenge boss quests in scenario events.",
+  "22": "Awakening Crystals obtainable in events.",
+  "23": "Awakening Crystals obtainable in events.",
+  "24": "Randomly gives materials needed for Grade Upgrades.",
+  "25": "Points earned by defeating bosses in Raid Events.",
+  "26": "Points earned by rescuing someone in Raid Events.",
+  "27": "Tickets needed to rescue someone in Raid Events. They can't be used once the current event ends.",
+  "28": "A reward box.",
+  "29": "An alias you can set in your profile.",
+  "30": "Coins earned in Esper Grand War. Exchange them for items in the Esper Grand War Shop.",
+  "31": "Coins earned in organizations.",
+  "32": "Crystal Shards for Imaginary Fest-limited Battle Characters.",
+  "33": "Crystal Shards for Imaginary Fest-limited Assist Characters.",
+  "34": "Stamps usable in organization chat.",
+  "35": "Randomly gives materials needed for Grade Upgrades.",
+  "36": "Points earned from the daily organization ranking in Organization Front.",
+  "37": "Coins earned in Organization Front.",
+  "38": "Crystal Shards for Shop-limited Battle Characters.",
+  "39": "Crystal Shards for Shop-limited Assist Characters.",
+  "40": "Coins used in Bilibili Gacha.",
+  "42": "Coins earned in rerun events. Exchange them for items in the Rerun Shop.",
+  "43": "Tickets needed to summon Raid Event bosses. They can't be used once the current event ends.",
+  "44": "Tickets needed to summon Raid Event EXTREME bosses. They can't be used once the current event ends.",
+  "45": "Juice earned in the Kick Vending Machine login campaign. Exchange it for items at the campaign exchange.",
+  "47": "Coins earned in the Academy City Recapture Battle event. Exchange them for items in the Recapture Shop.",
+  "48": "A ticket to exchange for Stamina once a day at the organization's vending machine.",
+  "49": "Needed to start a quest.",
+  "55": "Coins earned in Esper Rank Battle. Exchange them for items in the Rank Shop.",
+  "56": "An alias you can set for your organization",
+  "57": "An alias you can set for your organization",
+  "58": "An item used to recover Stamina and challenge counts for each mode.",
+  "60": "Tickets used in Bilibili Gacha Challenge Mode.",
+  "61": "Points usable in a dedicated gacha.",
+  "997": "Tickets used in the Voting Event. Voting tickets are split by category and can't be used once that category's voting period ends.",
+  "998": "An item used to recover Stamina and challenge counts for each mode.",
+  "999": "An item used to recover Stamina and challenge counts for each mode."
+ },
+ "random_growup_name": {
+  "1": "Rank",
+  "2": "Grade"
+ },
+ "friend_invite_reward": {
+  "0": "The player you invited met the conditions for the invite reward!",
+  "1": "Login reward for the invited player"
+ },
+ "event_total_beat_unit": {
+  "1": "Defeats",
+  "2": "Cuts",
+  "3": "Points"
+ },
+ "guildbattle_reload_interval": {
+  "1": "Can't be run in quick succession.\nPlease wait a while and try again."
+ },
+ "guild_change_subleader": {
+  "1": "Unassigned",
+  "2": "Change",
+  "3": "Add",
+  "4": "Remove",
+  "5": "Change"
+ },
+ "guild_chat_delete": {
+  "1": "Delete Message",
+  "3": "Delete this message?",
+  "4": "Delete",
+  "2": "- メッセージの削除 -"
+ },
+ "campaign_event_type": {
+  "50": "Player EXP",
+  "51": "MC Reward Drop Amount",
+  "52": "Item Drop Amount",
+  "53": "MC Reward Drop Amount",
+  "54": "MC Reward Drop Amount",
+  "55": "Item Drop Amount",
+  "62": "0 Stamina Cost Until First Clear",
+  "63": "Item Reward Drop Rate",
+  "65": "Character EXP",
+  "70": "Stamina Cost Reduction",
+  "118": "Item Drop Amount (excl. Awakening Crystals)",
+  "136": "Get a \"Join Reward\" for joining an organization!",
+  "137": "Get a \"Member Count Reward\" for organizations with enough members!"
+ },
+ "offline_migrate": {
+  "1": "For the migration to the Memorial Ver., some data will be adjusted and deleted.\n\n・Deletion of songs with vocals and voice data\n・Deletion of collaboration-related data\n・Deletion of time-limited items\n・Finalization of pending re-draw gacha results\n・Other adjustment and deletion of data unnecessary in the Memorial Ver.\n\n※Please see the notices for details."
+ },
+ "guild_recruit_title": {
+  "1": "Scout",
+  "2": "Players Awaiting Approval",
+  "3": "Recommended"
+ },
+ "friend_invite_condition_error": {
+  "1": "You don't meet the conditions to accept an invite.\nSee Help for the conditions."
+ },
+ "guild_introduce": {
+  "1": "Scout",
+  "3": "Scout request sent.",
+  "2": "- スカウト -"
+ },
+ "movie": {
+  "1": "Skip the movie.\n\nIs that OK?"
+ },
+ "ingame_collabo": {
+  "1": "<color=\"#FFFFFF\">{0} more</color>"
+ },
+ "limit_break_caution": {
+  "1": "Not enough Awakening Crystals.",
+  "2": "Limit Break cap reached."
+ },
+ "guild_battle_startrank_detail_title": {
+  "1": "{0} Start Rank Details"
+ },
+ "Page_Spot_SpotUnlockConditions_text": {
+  "0": "Spot Unlock Conditions",
+  "1": "Close"
+ },
+ "trial_result_turn": {
+  "1": "{0} turns"
+ },
+ "card_type": {
+  "0": "Battle",
+  "1": "Assist"
+ },
+ "ingame_condition_erase": {
+  "1": "{0} removed",
+  "2": "All conditions removed"
+ },
+ "waiting_point": {
+  "1": "・"
+ },
+ "limited_rule": {
+  "1": "Total damage dealt +<color=#13BF86>{0}%</color>"
+ },
+ "Page_Raid_RaidBattleRanking_text": {
+  "2": "Tallied at:",
+  "3": "Battle Ranking",
+  "5": "Close",
+  "6": "Defeats",
+  "7": "Rescues",
+  "8": "High Score",
+  "9": "Ranking Rewards",
+  "4": "- バトルランキング -"
+ },
+ "use_limit_point_item": {
+  "1": "Use an item to recover the count?",
+  "3": "You can recover using the following items",
+  "4": "Not enough items owned",
+  "5": "Please wait until the remaining count resets."
+ },
+ "freequest_comeback": {
+  "1": "There's a co-op in progress.\nResume it?"
+ },
+ "guild_exp": {
+  "1": "This feature can't be used for 24 hours after joining an organization",
+  "2": "Organization Points are earned each time you spend Stamina.\nThe daily cap is <color=\"#ff0060\">{0} points</color>.\nThe cap status resets every day at <color=\"#ff0060\">5:00</color>.\nYou can hold up to <color=\"#ff0060\">{1} Organization Points</color>.\n\nWhen you leave an organization,\nall held points are converted to Organization Coins.",
+  "3": "You have 0 points, so this can't be used."
+ },
+ "arenaleague_tournament_top": {
+  "1": "Look forward to the next event!",
+  "2": "Congratulations on reaching the Tier 1 Tournament!\nLook forward to the main bout!",
+  "3": "Congratulations on reaching the Tier 2 Tournament!\nLook forward to the main bout!",
+  "100": "Round {0}",
+  "101": "Semifinals",
+  "102": "Finals",
+  "103": "Round {0} Date",
+  "104": "Semifinals Date",
+  "105": "Finals Date",
+  "110": "Top <color=#13bf86>2</color> advance to the next battle",
+  "111": "[Clear this to lock in <color=#13bf86>{0}</color>th or higher!]",
+  "112": "Tournament ranks <color=#13bf86>1–4</color> decided!",
+  "114": "Top <color=#13bf86>2</color> advance to the next battle",
+  "115": "[Clear this to lock in Tier 2 <color=#13bf86>{0}</color>th or higher!]",
+  "116": "Tier 2 tournament ranks <color=#13bf86>1–4</color> decided!",
+  "120": "Esper Summit Battle: Advancement Conditions",
+  "122": "■ To place in the top 2\nBattle the 3 opponents other than yourself; ranks are given by most wins, and 1st and 2nd place advance to the next battle as the top 2.\n\n■ If wins are tied\nIf you tie an opponent on wins, rank is decided by the most daily Battle Points earned in your battles against each opponent.\nIf daily Battle Points are also tied, the player with the higher Class Value ranks higher.",
+  "130": "Eliminated in the Tournament",
+  "131": "Final results are being tallied",
+  "132": "Event Ended",
+  "140": "Good work!\nRewards are distributed after the tournament ends.",
+  "141": "Look forward to the next event!",
+  "150": "You didn't advance to the tournament, so you can't set up a team",
+  "160": "Final results are being tallied.\nPlease wait for the announcement.",
+  "170": "Did Not Advance to Tournament",
+  "171": "Event Ended",
+  "180": "Use the \"Tournament / Voting Game\" button at the top left\nto try predicting the battle results!!",
+  "181": "You didn't advance to the tournament, so you can't take part.\nFinal results are being tallied.",
+  "182": "Look forward to the next event!",
+  "190": "Season Finale Rank",
+  "191": "Esper Summit Battle Rank",
+  "121": "- 異能頂上決戦・勝ち上がり条件 -"
+ },
+ "gacha_again_result": {
+  "1": "Gacha Result"
+ },
+ "accountdelete_lock_warn": {
+  "1": "A communication error occurred.\nPlease wait a while and try again."
+ },
+ "arena_league_prediction_result_title": {
+  "1": "{0} {1}: Voting Game"
+ },
+ "guild_login_bonus": {
+  "1": "Organization Login Bonus Result",
+  "3": "You obtained {0}.",
+  "2": "- 組織ログインボーナス受け取り結果 -"
+ },
+ "item_lookup_factiongrow_tab": {
+  "1": "Target Material 1",
+  "2": "Target Material 2"
+ },
+ "arena_league_tournament_block_switch": {
+  "0": "Name",
+  "1": "Wins",
+  "2": "Battle Points",
+  "3": "Class Value",
+  "4": "Win/Loss",
+  "5": "Daily Battle Points"
+ },
+ "trial_ranking_title": {
+  "1": "Difficulty: {0} Ranking"
+ },
+ "gacha_button_medal": {
+  "1": "×{0}"
+ },
+ "gacha_detail_page_step_title": {
+  "1": "Step {0} {1}",
+  "2": "Stamp #{0} {1}"
+ },
+ "event_raid_ranking_reward_info": {
+  "1": "Rewards earned according to the damage\nyou dealt when defeating a raid"
+ },
+ "app_review_message": {
+  "1": "Thank you for playing\n\"A Certain Magical Index: Imaginary Fest\".\nWe'd appreciate it if you could rate the app."
+ },
+ "arenaleague_schedule": {
+  "1": "Team Setup Time",
+  "2": "Battle Time",
+  "3": "Results Announcement Time",
+  "10": "Day {0}",
+  "11": "{0}/{1}"
+ },
+ "purchase_shop_detail": {
+  "1": "Details of \"{0}\""
+ },
+ "characteraward_voteconfirm": {
+  "1": "Confirm Vote",
+  "2": "Vote Complete",
+  "11": "Cancel",
+  "12": "To Exchange",
+  "13": "Close",
+  "20": "Vote for \"{0}\"?",
+  "21": "Your vote was cast"
+ },
+ "Page_Follow_FollowSearchResultPopup_text": {
+  "0": "ID Search Result",
+  "3": "Follow this player?",
+  "4": "You already follow this user",
+  "5": "Last Played:",
+  "6": "Player Lv.",
+  "7": "Team Total Power",
+  "8": "Cancel",
+  "9": "Close",
+  "1": "- ID検索結果 -"
+ },
+ "gacha_again_button": {
+  "1": "{0} left",
+  "2": "Close",
+  "3": "Cancel"
+ },
+ "freequest": {
+  "1": "Challenge Count"
+ },
+ "story_unlock_info": {
+  "1": "A new chapter has been unlocked.",
+  "2": "Main Story [{0}] has been unlocked."
+ },
+ "status_awaken_result": {
+  "1": "The upgrade increased the Awakening Ability's effect.",
+  "2": "The upgrade did not change the Awakening Ability.",
+  "3": "You can't hold multiple Awakening Abilities, so the pre-upgrade Awakening Ability will be discarded.",
+  "4": "You can't hold multiple Awakening Abilities, so the newly obtained Awakening Ability will be discarded.",
+  "5": "Awakening Ability Before Upgrade",
+  "6": "Awakening Ability Before Upgrade"
+ },
+ "event_raid_list_not_item": {
+  "1": "There are no raids to challenge.\nPress the Find Raid button to find one.",
+  "2": "You haven't received any rescue raids"
+ },
+ "offline_menu_information": {
+  "1": "\nFrom 0:00 on Mar 16, 2025, the following items become unavailable:\n　・Data Related: \"Data Repair\""
+ },
+ "guild_battle_preliminary_border": {
+  "1": "Top {0}:\nQualifies for finals"
+ },
+ "card_skill_remain": {
+  "1": "{0}\nturns left"
+ },
+ "guild_battle_multi_boss": {
+  "2": "Double Boss Battle",
+  "3": "Triple Boss Battle"
+ },
+ "friend_invite_complete": {
+  "1": "Invite Complete",
+  "3": "The invite from\n{0} is complete",
+  "4": "Close",
+  "2": "- 招待完了 -"
+ },
+ "Page_Follow_FollowDoFollowMsg_text": {
+  "0": "Followed"
+ },
+ "spot_belt_message": {
+  "1": "Spots have been updated"
+ },
+ "event_raid_appear": {
+  "1": "You found a raid"
+ },
+ "appointment_cancel": {
+  "1": "Confirm Meet-up Cancel",
+  "2": "Cancel the meet-up.\nIs that OK?",
+  "3": "Cancel Meet-up"
+ },
+ "characteraward_result_tab2": {
+  "1": "TOP6～",
+  "2": "TOP6～{0}"
+ },
+ "guild_tournament_prediction_noselect": {
+  "1": "Please select a rank prediction"
+ },
+ "guild_battle_ranking": {
+  "1": "#{0}",
+  "2": "Group {0}",
+  "3": "Today: Group {0}",
+  "4": "Matching",
+  "6": "Final: Group {0}",
+  "7": "The ranking has not been tallied yet",
+  "8": "You're not in the ranking",
+  "9": "No members joined the ranking",
+  "11": "Day {0} Organization Individual Ranking Results",
+  "12": "Day {0} Group Ranking Results",
+  "13": "Rank #{0} Reward",
+  "15": "The event period has passed, so earning \"Medals\" is void.",
+  "16": "Total Organization Ranking Results",
+  "17": "Day {0} Matching Ranking Results"
+ },
+ "ingame_result": {
+  "1": "Items received.",
+  "2": "Play Rating Reward",
+  "3": "Play Rating Complete Reward",
+  "4": "No Play Ratings"
+ },
+ "guild_good": {
+  "1": "Likes can only be used once a day."
+ },
+ "recapture_battle_mode_detail": {
+  "0": "Academy City Recapture Battle {0} Mode Details",
+  "11": "Normal Mode is for organizations aiming for 100% overall recapture rate,\nand is a relatively casual mode.",
+  "12": "Normal Mode Rules",
+  "13": "・<color=\"#FF0060\">3 teams</color> can challenge (no duplicate characters)\n・Recapture rate gained per Enemy Base clear (<color=\"#FF0060\">20%</color>)\n・Recapture rate gained for clearing a Boss Base (100%)\n・Extra challenges <color=\"#FF0060\">available</color>",
+  "14": "About Event Rewards",
+  "15": "・Vending Machine Rank can rise to a max of <color=\"#FF0060\">10</color>",
+  "16": "How to Get Recapture Coins",
+  "17": "Recapture Reward",
+  "21": "Hard Mode is a challenge mode where the number of organization members\nand team formation requirements are set higher.\nRecapture Coins can be earned in many places.",
+  "22": "Hard Mode Rules",
+  "23": "・<color=\"#FF0060\">6 teams</color> can challenge (no duplicate characters)\n・Recapture rate gained per Enemy Base clear (<color=\"#FF0060\">10%</color>)\n・Recapture rate gained for clearing a Boss Base (100%)\n・Extra challenges <color=\"#FF0060\">not available</color>",
+  "24": "About Event Rewards",
+  "25": "・Vending Machine Rank can rise to a max of <color=\"#FF0060\">15</color>",
+  "26": "How to Get Recapture Coins",
+  "27": "Recapture Reward / <color=\"#FF0060\">Re-defeat Reward</color>"
+ },
+ "Page_Invite_header": {
+  "0": "Invite Friends"
+ },
+ "story_ticket_information": {
+  "1": "Use <size=\"25\"><color=\"#5370EC\">{0}</color></size> Quest Clear Ticket(s) to clear once!",
+  "2": "Use <size=\"25\"><color=\"#5370EC\">{0}</color></size> Boss Ticket(s) to challenge once!"
+ },
+ "guild_scout": {
+  "1": "Scout",
+  "3": "Scout request sent.",
+  "4": "Scout List",
+  "2": "- スカウト -"
+ },
+ "arenaleague_top": {
+  "0": "Class {0}",
+  "10": "Until team setup closes",
+  "11": "Until battle ends",
+  "12": "Until results",
+  "13": "Next Battle",
+  "14": "Battle End",
+  "20": "Entry complete.\nPlease set up your team before battle time begins.\n\n<color=\"#FF0060\">The first time only, your Esper Grand War team is set as your team;\nafterwards the team you set keeps being used.</color>",
+  "21": "Entry complete.\nIt's currently battle time.\nYou can set up your team after the current battle time ends.\n\n<color=\"#FF0060\">The first time only, your Esper Grand War team is set as your team;\nafterwards the team you set keeps being used.</color>",
+  "22": "Entry complete.\nThe event's final battle time is in progress.\nThe event ends when the current battle time ends.\n\n<color=\"#FF0060\">The first time only, your Esper Grand War team is set as your team;\nafterwards the team you set keeps being used.</color>",
+  "30": "Waiting to be matched with an opponent.",
+  "31": "No opponent available, so you win by default"
+ },
+ "guild_tournament_ranking_state": {
+  "1": "Finals #{0}",
+  "2": "Cleared Round {0}",
+  "3": "Eliminated in Round 1",
+  "5": "Cleared Semifinals",
+  "6": "Eliminated in Semifinals"
+ },
+ "Page_Menu_header": {
+  "0": "Menu"
+ },
+ "Page_Follow_FollowSearchPopup_text": {
+  "0": "ID Search",
+  "2": "Your ID",
+  "3": "Copy ID",
+  "4": "Tap to enter a friend's ID",
+  "5": "Cancel",
+  "6": "Search",
+  "1": "- ID検索 -"
+ },
+ "guild_battle_prediction_reward_day": {
+  "1": "{0} Prediction Reward"
+ },
+ "guild_tournament_prediction_remain": {
+  "1": "※Time left to predict:"
+ },
+ "recapture_battle_totalpower": {
+  "1": "Reference Total Power"
+ },
+ "arena_league_tournament_block": {
+  "0": "Block 1",
+  "1": "Block 2",
+  "2": "Block 3",
+  "3": "Block 4",
+  "4": "Block 5",
+  "5": "Block 6",
+  "6": "Block 7",
+  "7": "Block 8",
+  "8": "Block 9",
+  "9": "Block 10",
+  "10": "Block 11",
+  "11": "Block 12",
+  "12": "Block 13",
+  "13": "Block 14",
+  "14": "Block 15",
+  "15": "Block 16",
+  "16": "Block 17",
+  "17": "Block 18",
+  "18": "Block 19",
+  "19": "Block 20",
+  "20": "Block 21",
+  "21": "Block 22",
+  "22": "Block 23",
+  "23": "Block 24",
+  "24": "Block 25",
+  "25": "Block 26",
+  "26": "Block 27",
+  "27": "Block 28",
+  "28": "Block 29",
+  "29": "Block 30",
+  "30": "Block 31",
+  "31": "Block 32",
+  "32": "Block 33",
+  "33": "Block 34",
+  "34": "Block 35",
+  "35": "Block 36",
+  "36": "Block 37",
+  "37": "Block 38",
+  "38": "Block 39",
+  "39": "Block 40",
+  "40": "Block 41",
+  "41": "Block 42",
+  "42": "Block 43",
+  "43": "Block 44",
+  "44": "Block 45",
+  "45": "Block 46",
+  "46": "Block 47",
+  "47": "Block 48",
+  "48": "Block 49",
+  "49": "Block 50",
+  "50": "Block 51",
+  "51": "Block 52",
+  "52": "Block 53",
+  "53": "Block 54",
+  "54": "Block 55",
+  "55": "Block 56",
+  "56": "Block 57",
+  "57": "Block 58",
+  "58": "Block 59",
+  "59": "Block 60",
+  "60": "Block 61",
+  "61": "Block 62",
+  "62": "Block 63",
+  "63": "Block 64",
+  "64": "Quarterfinal Block 1",
+  "65": "Quarterfinal Block 2",
+  "66": "Final Block"
+ },
+ "deck_menu_copyandpaste": {
+  "1": "Empty Team {0}",
+  "2": "Team {0}",
+  "10": "Team saved",
+  "11": "Team info updated",
+  "12": "A team with 0 members can't be saved",
+  "13": "The team info is the same",
+  "14": "A team with 0 members can't be used",
+  "20": "About Saving and Using Teams",
+  "21": "■ Save     \n・You can save the composition and name of the team\n　selected on the formation screen    \n・Up to 50 teams can be saved\n\n■ Use This Team\n・You can recall saved team info and use it",
+  "22": "■ Save     \n・You can save the composition and name of the team\n　selected on the formation screen    \n・Up to 3 teams can be saved\n\n■ Use This Team\n・You can recall saved team info and use it",
+  "30": "Overwrite Save",
+  "31": "This will overwrite the currently saved team info.\nIs that OK?"
+ },
+ "support_card_sort": {
+  "1": "By Lv.",
+  "2": "By Acquired",
+  "3": "By Rarity",
+  "4": "By Total Stats"
+ },
+ "item_lookup": {
+  "10": "Until next event",
+  "11": "Until event ends",
+  "12": "{0} days",
+  "13": "{0} hours",
+  "14": "{0} min"
+ },
+ "limit_break_item": {
+  "1": "[{1}] {0} Awakening Crystal"
+ },
+ "Page_RecaptureBattle_header": {
+  "0": "Academy City Recapture Battle"
+ },
+ "friend_invite_confirm_error": {
+  "1": "This Player ID has reached its invite limit and can't accept an invite",
+  "2": "This player doesn't meet the invite conditions"
+ },
+ "loginbonus": {
+  "1": "Event period: {0}/{1}～{2}/{3}",
+  "3": "<size=22>{0}</size>/{1} days",
+  "4": "×{0}",
+  "11": "Event period: {0}/{1} {2}:{3:d2} ～ {4}/{5} {6}:{7:d2}",
+  "22": "Keep logging in every day during the period to reach the end!",
+  "23": "Log in every day to get rewards! Careful: if you miss even one day, you won't get the rewards!",
+  "31": "Day{0}～Day{1}",
+  "32": "Day{0}～",
+  "40": "Day {0}",
+  "41": "The date changed, so the reward couldn't be received.<BR>Please log in again and select the reward again.",
+  "42": "Please select the reward to receive."
+ },
+ "battle_elementbonus": {
+  "1": "Attribute Formation Bonus<size=18><color=\"#00b77a\">{0}</color></size>",
+  "2": "No Attribute Formation Bonus",
+  "11": "No Effect",
+  "12": "Add <color=#ff0060>{1}</color> more {0}-type\ncharacters to reach Bonus Level {2}.",
+  "13": "Max level reached. It can't level up further.",
+  "20": "Bonus Level <size=19>{0}</size>",
+  "21": "{0}～{1} chars"
+ },
+ "purchase_shop_missionpass_item": {
+  "1": "Effect period: {0} day(s)",
+  "10": "Buy",
+  "11": "Can't Buy",
+  "12": "Buy Extension",
+  "13": "Purchased"
+ },
+ "item_inventory_sort_statusup": {
+  "0": "Growth Target",
+  "1": "Material Level",
+  "2": "Owned"
+ },
+ "go_home_story": {
+  "0": "Story not found.\nReturning to the Home screen.",
+  "1": "Quest not found.\nReturning to the Home screen."
+ },
+ "item_inventory_warning": {
+  "1": "Expires: yyyy/MM/dd HH:mm"
+ },
+ "money_shortcut": {
+  "3": "Not enough Gekota Stones.",
+  "10": "Buy Gekota Stones",
+  "11": "Item Shop",
+  "12": "Co-op",
+  "100": "Stamina Recovery",
+  "110": "Recover Stamina.",
+  "111": "※Free items are used first.",
+  "112": "Stamina recovered.",
+  "120": "Stamina Recovered",
+  "121": "Stamina",
+  "190": "Recovering would exceed the Stamina cap, so it can't be done",
+  "191": "Recoveries left today: {0}/{1}",
+  "200": "Cool Time Refresh",
+  "210": "You can spend Gekota Stones to recover cool time.",
+  "211": "※Free items are used first.",
+  "212": "Spent Gekota Stones to recover cool time.",
+  "290": "Until refresh",
+  "300": "Challenge Recovery",
+  "310": "You can spend Gekota Stones to add matches.",
+  "311": "※Free items are used first.",
+  "312": "Spent Gekota Stones to add matches.",
+  "320": "Matches",
+  "321": "Matches",
+  "390": "Until reset",
+  "400": "Challenge Recovery",
+  "410": "You can spend Gekota Stones to add challenges.",
+  "411": "※Free items are used first.",
+  "412": "Spent Gekota Stones to add challenges.",
+  "420": "Challenges",
+  "421": "Challenges",
+  "491": "Recoveries left today: {0}/{1}",
+  "500": "Meet-up Time Confirmation",
+  "510": "You can spend Gekota Stones to shorten the meet-up time.",
+  "511": "※Free items are used first.",
+  "590": "Until meet-up",
+  "610": "Pull the gacha {0} time(s) for free?",
+  "620": "Spend paid Gekota Stones to pull the gacha {0} time(s)?",
+  "622": "Spend paid Gekota Stones to pull the gacha {0} time(s)\nand get the set items?",
+  "630": "Spend Gekota Stones to pull the gacha {0} time(s)?",
+  "631": "※Free Gekota Stones are used first.",
+  "632": "Spend Gekota Stones to pull the gacha {0} time(s)\nand get the set items?",
+  "640": "Spend MC to pull the gacha {0} time(s)?",
+  "642": "Spend MC to pull the gacha {0} time(s)\nand get the set items?",
+  "650": "Spend {0} to\npull the gacha {1} time(s)?",
+  "652": "Spend {0} to pull the gacha {1} time(s)\nand get the set items?",
+  "653": "Spend {0} to\npull the {1}x gacha {2} time(s)?",
+  "654": "Spend {0} to pull the {1}x gacha {2} time(s)\nand get the set items?",
+  "660": "Spend dedicated gacha points to\npull the gacha {0} time(s)?",
+  "662": "Spend dedicated gacha points to pull the gacha {0} time(s)\nand get the set items?",
+  "700": "Refresh",
+  "710": "You can refresh.",
+  "711": "※You can currently refresh without spending Gekota Stones.",
+  "712": "Refreshed.",
+  "720": "Challengeable Characters",
+  "721": "Challengeable Characters",
+  "790": "Until reuse",
+  "791": "Refreshes left today: {0}/{1}",
+  "101": "- スタミナ回復 -",
+  "201": "- クールタイム解除 -",
+  "301": "- 対戦回数回復 -",
+  "401": "- 挑戦回数回復 -",
+  "501": "- 待ち合わせ時間の確認 -",
+  "701": "- リフレッシュ -"
+ },
+ "friend_invite_delete_error": {
+  "1": "This player has been deleted"
+ },
+ "Page_Title_AppUpdate_text": {
+  "0": "App Update",
+  "1": "Update"
+ },
+ "guild_campaign_result": {
+  "1": "Join Campaign Result",
+  "3": "The reward was sent to the Present Box",
+  "11": "Member Growth Campaign Result",
+  "13": "The reward was sent to the Present Box",
+  "2": "- 加入キャンペーン結果 -",
+  "12": "- メンバー増員キャンペーン結果 -"
+ },
+ "eventdungeon_warning": {
+  "1": "The deadline has passed, so the challenge is suspended."
+ },
+ "arena_league_tournament_round": {
+  "1": "Round {0}",
+  "2": "Semifinals",
+  "3": "({0} rounds total)"
+ },
+ "purchase_shop_lineup_update": {
+  "1": "The product list will be updated."
+ },
+ "status_gradeup_caution": {
+  "1": "Required Rank: {0}",
+  "2": "The Grade Up conditions aren't met,\nso you can't Grade Up.",
+  "3": "Upgrade all the other slots first"
+ },
+ "guild_chat_delete_message": {
+  "0": "This message was deleted",
+  "1": "This message was deleted by its author",
+  "2": "This message was deleted by an organization admin",
+  "3": "This message was deleted by the app operators"
+ },
+ "guild_battle_startrank_confirm_title": {
+  "1": "{0} Start Rank Confirmation"
+ },
+ "card_skill": {
+  "2": "Special Move"
+ },
+ "status_up_type_name": {
+  "1": "Upgrade",
+  "2": "Grade Up"
+ },
+ "dungeon_retire": {
+  "1": "Retire",
+  "2": "Retire?\n\n※Each character returns to its pre-challenge state\n※Items obtained can't be kept\n※This does not count as Game Over",
+  "3": "Retire",
+  "4": "Cancel",
+  "5": "<color=\"#FF0000\">The Reward x{0} Ticket effect will end</color>"
+ },
+ "memories_reproduce_title": {
+  "1": "New Testament Vol. {0} Motif"
+ },
+ "guild_ranking_history": {
+  "1": "{0} Ranking"
+ },
+ "skit_skip": {
+  "1": "Skip this story?"
+ },
+ "recapture_battle_bonus": {
+  "0": "・Increases damage dealt by all characters on the team\n・Increases SP at the start of battle\n・Increases the drop rate of battle drop rewards\nand more"
+ },
+ "regulation": {
+  "0": "Special Rule Details",
+  "1": "Rule: {0}\n<color=red>[Characters violating the regulation]\n{1}</color>",
+  "2": "A character required for this battle is not in the deck\n<color=red>[Required Characters]\n{0}</color>",
+  "3": "、",
+  "4": "HP is calculated at x{0} in battle"
+ },
+ "arenaleague_lock": {
+  "1": "Unlock Esper Grand War and clear the tutorial"
+ },
+ "characteraward_result_button": {
+  "1": "Interim / Final Results",
+  "2": "Final Results"
+ },
+ "spot_reward": {
+  "1": "Spot Reward"
+ },
+ "limit_break_item_name": {
+  "1": "{0} Awakening Crystal"
+ },
+ "remain": {
+  "1": "{0} days left",
+  "2": "{0} hours left",
+  "3": "{0} min left",
+  "10": "{0}d {1:d2}:{2:d2}:{3:d2}"
+ },
+ "gacha_balloon_new_line2": {
+  "15": "1 Fest-limited ★3 character <color=\"#FF0060\">guaranteed</color>",
+  "16": "1 Fest-limited ★3 character <color=\"#FF0060\">guaranteed</color>",
+  "19": "3 Fest-limited ★3 characters <color=\"#FF0060\">guaranteed</color>",
+  "22": "1 collab-limited ★3 <color=\"#FF0060\">guaranteed</color>",
+  "26": "1 Battle character <color=\"#FF0060\">guaranteed</color>",
+  "27": "1 Assist character <color=\"#FF0060\">guaranteed</color>",
+  "31": "5 Fest-limited ★3 characters <color=\"#FF0060\">guaranteed</color>"
+ },
+ "guild_battle_prediction_result_title": {
+  "1": "Voting Game Results: {0}"
+ },
+ "friend_invite_already_error": {
+  "1": "You already entered an inviter's Player ID"
+ },
+ "deck_build_warning": {
+  "1": "Please set a character in the leftmost slot.",
+  "2": "You can't set reserve members while\nfewer than 3 battle members are set",
+  "3": "You can't set reserve members while\nthe team isn't full",
+  "5": "Discard the current edits and\nfinish team setup",
+  "6": "Disband the team?\nIs that OK?",
+  "10": "Total power is too low to depart",
+  "11": "Includes a character already marked \"Challenged\"",
+  "12": "The challenge is over, so you can't start a battle",
+  "20": "Can't exit pair swap mode",
+  "30": "Can't change during battle time",
+  "31": "The team setup period has passed,\nso you'll return to the Esper Rank Battle top.",
+  "32": "Can't change outside the event period",
+  "33": "The team setup period has passed,\nso you'll return to the Esper Summit Battle top."
+ },
+ "gacha_stamp_reward_icon": {
+  "0": "Base Rate",
+  "1": "1 ★3 character guaranteed",
+  "2": "1 target character guaranteed",
+  "3": "1 new ★3 character guaranteed",
+  "4": "1 ★3 Battle character guaranteed"
+ },
+ "plv_support_campaign": {
+  "1": "Up to PLv.{0}",
+  "2": "Congratulations on reaching Player Lv.{0}!\n<color=#ff0060>The campaign valid up to Player Lv.{1} has ended.</color>",
+  "3": "A campaign supporting your growth is running until Player Lv.{0}!\nPlay a lot and get off to a great start!"
+ },
+ "event_raid_ranking": {
+  "1": "#{0} / {1} players",
+  "2": "(#{0}/{1})",
+  "4": "{0} (#{1})",
+  "5": "Battle {0}",
+  "10": "Defeats",
+  "11": "Rescues",
+  "12": "High Score",
+  "13": "Raid Score"
+ },
+ "Page_Title_TitleTop_text": {
+  "1": "Are you sure you want to quit the app?",
+  "2": "Quit App"
+ },
+ "gacha_point_exhange": {
+  "1": "Spend {0} x{1:#,0} to exchange for the following items?",
+  "2": "Spend {0} x{1:#,0} to exchange for the following characters?",
+  "3": "{0} left"
+ },
+ "Page_SystemTop_PurchaseOpenTimeoutMessage_text": {
+  "2": "The shop screen couldn't be displayed.\nThe connection may have timed out, purchases may be\nrestricted, or you may not be signed in to the store.\nPlease check your purchase restrictions and sign-in status.\n\nIf none of that applies, check your connection\nand re-enter the shop screen.\nIf the shop screen still won't show,\nrestart the app or your device."
+ },
+ "arena_league_prediction_reward_title": {
+  "1": "{0} Voting Game: Reward List"
+ },
+ "Page_Dungeon_header": {
+  "0": "Virtual Trial"
+ },
+ "Page_SystemTop_SystemTopYesNo_text": {
+  "0": "ＯＫ",
+  "1": "Cancel"
+ },
+ "guild_tournament_prediction_limit": {
+  "1": "Voting time has ended"
+ },
+ "loginbonuscampaign": {
+  "1": "Day {0}",
+  "2": "GET {0}!",
+  "10": "Day {0} in a row",
+  "11": "※From the {0}th consecutive login day, the reward stays the same.",
+  "20": "The login bonus campaign has ended.",
+  "21": "Available during the exchange open period.",
+  "22": "Login bonus claiming has ended.",
+  "23": "The login bonus period has ended.",
+  "24": "Login bonus claiming has ended.",
+  "25": "The login bonus period has ended."
+ },
+ "ingame_poptext": {
+  "4": "No Effect",
+  "6": "Fortitude"
+ },
+ "characteraward_votehistory": {
+  "1": "M/d"
+ },
+ "money_shortcut_schedule": {
+  "1": "Ends: until yyyy/MM/dd HH:mm"
+ },
+ "item_sale_warning": {
+  "1": "You can sell up to {0} at a time",
+  "2": "You can dismantle up to {0} at a time"
+ },
+ "present_items_get": {
+  "1": "Presents received.",
+  "2": "※Some presents couldn't be received because your inventory is full.",
+  "3": "Couldn't be received due to the holding limit.",
+  "4": "Some items couldn't be received due to the holding limit",
+  "5": "Couldn't be received because the claim period has passed.",
+  "6": "Some items couldn't be received because the claim period has passed",
+  "7": "Item Boxes can be used from the Item List"
+ },
+ "guild_battle_startrank_setting_confirm_title": {
+  "1": "{0} Start Rank Setting Confirmation"
+ },
+ "freequest_pointnotice": {
+  "1": "Your challenge count increased.\nYou can challenge Co-op.",
+  "2": "Your challenge count is at the cap.\nYou can't stock any more."
+ },
+ "ticketresult": {
+  "10": "To Textbook Quest",
+  "11": "To MC Quest",
+  "12": "To Latent Ability Quest",
+  "99": "To Growth Quest Top"
+ },
+ "characteraward_result": {
+  "1": "Interim Results",
+  "2": "Final Results",
+  "10": "#{0}",
+  "20": "Interim results are being tallied.<BR>Please wait for the announcement.",
+  "21": "Final results are being tallied.<BR>Please wait for the announcement."
+ },
+ "skill_rankup_detail": {
+  "1": "Rank Upgrade Items\n{0}"
+ },
+ "guild_battle_startrank_setting_schedule": {
+  "1": "{0} Event Period: {1}"
+ },
+ "guild_campaign_join": {
+  "1": "(Current status: Not joined)",
+  "2": "(Current status: Joined)"
+ },
+ "faction_rank_grow_disable": {
+  "1": "Not enough upgrade materials to upgrade.",
+  "2": "The {0} Side rank cap has been reached, so you can't upgrade."
+ },
+ "day": {
+  "1": "{0}d"
+ },
+ "shop_stamp": {
+  "1": "Stamp"
+ },
+ "shop_guild_battle": {
+  "1": "Organization Front and Organization Summit Battle are not currently being held",
+  "2": "You can take part in Organization Front and Organization Summit Battle by joining an organization"
+ },
+ "profile_info": {
+  "1": "No Organization",
+  "2": "Unranked",
+  "4": "#{0}",
+  "5": "Group {0}",
+  "6": "{0} chars",
+  "7": "Nice to meet you."
+ },
+ "item_lookup_condition": {
+  "1": "Challengeable once Co-op content is unlocked",
+  "10": "You can't move from this screen to another"
+ },
+ "grade_exchange_event_campaign": {
+  "1": "Materials needed for exchange reduced"
+ },
+ "Page_FreeMatching_FreeMatchingLeaveMessage_text": {
+  "0": "You left the room."
+ },
+ "event_raid_ranking_reward_title": {
+  "1": "MVP Reward",
+  "2": "Rank #{0} Reward",
+  "3": "Rank #{0}–#{1} Reward",
+  "4": "Rank #{0} and below Reward"
+ },
+ "Page_System_SystemBrowserWithPopup_text": {
+  "0": "Close"
+ },
+ "arena_league_tournament_group_type": {
+  "1": "Tier 1 Tournament",
+  "2": "Tier 2 Tournament"
+ },
+ "Page_Follow_FollowDeletedUserMsg_text": {
+  "0": "This player has been deleted"
+ },
+ "Page_GuildBattle_header": {
+  "0": "Organization Front"
+ },
+ "ingame_retire": {
+  "1": "If you retire, the drop items and money\nobtained in the quest will be lost.\n\nReally retire?",
+  "2": "Retire",
+  "3": "Cancel"
+ },
+ "panel_mission": {
+  "1": "All rewards for panel {0} have been received.",
+  "2": "Unlocks when panel {0} is completed",
+  "3": "Panel {0}"
+ },
+ "event_raid_raid_max": {
+  "1": "You've reached the cap, so you can't find any more raids"
+ },
+ "grade_exchange_num_button": {
+  "2": "－{0}"
+ },
+ "ingame_auto": {
+  "1": "Auto Mode can't be toggled in this battle.",
+  "2": "Esper Decisive Battle is Auto Mode only.",
+  "3": "Esper Grand War is Auto Mode only."
+ },
+ "Page_Menu_MenuAccountDeleteError_text": {
+  "0": "The player name is incorrect.\nReturning to the menu."
+ },
+ "omikuji_lucky_item": {
+  "0": "[Lucky Item] {0}",
+  "1": "Supermarket Sale Flyer",
+  "2": "Giant Safety Pin",
+  "3": "Gekota Pair Strap",
+  "4": "Disciplinary Committee Armband",
+  "5": "Strawberry Oden",
+  "6": "Charm from Mom",
+  "7": "Remote Control",
+  "8": "Canned Coffee",
+  "9": "Stolen Military Goggles"
+ },
+ "charaexchange": {
+  "0": "Notes",
+  "1": "Product Details"
+ },
+ "event_raid_spawn_error": {
+  "1": "Not enough tickets",
+  "2": "No difficulty selected",
+  "3": "You are holding the maximum number of raids"
+ },
+ "money_eventshop": {
+  "2500": "Juice",
+  "2501": "Juice",
+  "2504": "Juice",
+  "2505": "Juice",
+  "2508": "Juice",
+  "2516": "Juice",
+  "2528": "Juice",
+  "2529": "Juice",
+  "2541": "Juice",
+  "2546": "Juice"
+ },
+ "schedule_format": {
+  "1": "yyyy/MM/dd (ddd)",
+  "2": "yyyy/MM/dd (ddd) HH:mm",
+  "3": "yyyy/MM/dd HH:mm"
+ },
+ "guild_member_info": {
+  "1": "Last Played: {0}"
+ },
+ "guild_vendingmachine_trade_button": {
+  "1": "Exchange for {0}"
+ },
+ "open_comeback_story": {
+  "0": "You have a quest in progress.\nResume it without spending Stamina?",
+  "1": "You have a quest in battle.\nResume it without spending Stamina?"
+ },
+ "follow_list_message": {
+  "1": "No players to show in the list"
+ },
+ "gacha_ticket_use_num": {
+  "1": "Use x{0}"
+ },
+ "rank_up_item_detail": {
+  "1": "Raises EXP by {0}"
+ },
+ "arena_league_prediction_confirmed_title": {
+  "1": "{0} Confirmed Voting Game"
+ },
+ "recapture_battle_result": {
+  "1": "Base #{0} {1}",
+  "6": "Challenge teams {0}/{1}",
+  "8": "Boss HP",
+  "9": "Enemy HP"
+ },
+ "purchase_buy_message": {
+  "1": "Purchased {0}.",
+  "2": "The purchase failed.\nThe connection may have timed out, purchases may be\nrestricted, or you may not be signed in to the store.\nPlease check your purchase restrictions and sign-in status.\n\nIf none of that applies, check your connection\nand re-enter the shop screen.\nIf the shop screen still won't show,\nrestart the app or your device.",
+  "3": "Purchase canceled",
+  "4": "Purchases are restricted because of a high number of refunds.\nIf you don't know why, please contact\nthe Support Center.\nOpen the contact page?",
+  "5": "The payment hasn't completed yet.\nAfter it completes, restart the app\nto apply the purchase.\nSee your purchase history in the \"Play Store\" app\nfor payment details.\n(It may take some time for the purchase to be applied.)",
+  "6": "There is a payment that hasn't been completed.\nPlease check your purchase history in the\n\"Play Store\" app and proceed with the payment.\n(It may take some time for the payment status to apply.\nIf you see this message even though you've paid,\nplease wait a while and try again.)",
+  "7": "Purchased {0}.",
+  "8": "The purchase failed.\nPlease contact us via \"Contact Us\"\nin the \"Menu\".",
+  "9": "The purchase failed.\nPlease contact us via \"Contact Us\"\nin the \"Menu\".",
+  "10": "The purchase failed.\nThis product has already been refunded.",
+  "11": "The purchase failed.\nThis product has already been purchased.",
+  "12": "{0}\n\nSome of the added Daily Missions are already complete.\nPlease claim the completion rewards from the Mission screen.",
+  "13": "This product can't be purchased because it would exceed the Gekota Stone holding limit.\nFor the Gekota Stone limit, please see Help."
+ },
+ "guild_tournament_ranking_info2": {
+  "1": "[Clear this to lock in tournament rank <color=#13BF86>{0}</color>!]",
+  "2": "[The winning organization becomes champion]"
+ },
+ "friend_invite_mission_tab": {
+  "1": "Invitee Missions"
+ },
+ "item_inventory_type": {
+  "0": "Items",
+  "1": "Materials",
+  "2": "Ability Materials",
+  "3": "Crystals"
+ },
+ "Page_FreeQuest_header": {
+  "0": "Co-op"
+ },
+ "guild_tournament_ranking_history_message": {
+  "1": "You can check matchups up to yesterday",
+  "2": "You can check rankings up to yesterday"
+ },
+ "dungeon_reward": {
+  "1": "You got the stage clear reward.",
+  "2": "You got the Virtual Trial clear reward."
+ },
+ "guild_info": {
+  "2": "'Until reset 'hh':'mm':'ss",
+  "3": "Lv.{0}",
+  "4": "{0}/{1} members"
+ },
+ "story_detail_simple_character_growup": {
+  "1": "You can't challenge from Simple Character Upgrade.\nOnly challenges using Quest Clear Tickets are possible."
+ },
+ "player_delete_lock_warn": {
+  "1": "A communication error occurred.\nPlease wait a while and try again."
+ },
+ "event_information_schedule": {
+  "1": "{0} ～ {1}",
+  "3": "Battle time: {0} ～ {1}",
+  "4": "Break time: {0} ～ {1}",
+  "5": "Reward claim period: until {0}"
+ },
+ "recapture_battle_notice": {
+  "0": "Extra Challenge Confirmation",
+  "1": "You won the battle, so\nan extra challenge with the same\nteam formation is now available."
+ },
+ "guild_campaign_scout_reward_title": {
+  "1": "Reward 1",
+  "2": "Reward 2",
+  "3": "Reward 3"
+ },
+ "purchase_shop_item": {
+  "1": "Gekota Stones x{0} (Paid)",
+  "3": "Gekota Stones x{0}",
+  "4": "(Paid x{0} + [Bonus] Free x{1})",
+  "10": "￥{0}",
+  "11": "{0} left",
+  "12": "Repurchasable in <color=#FF0060>{0} day(s)</color>",
+  "13": "Repurchasable in <color=#FF0060>{0} hour(s)</color>",
+  "14": "Repurchasable in <color=#FF0060>{0} min</color>",
+  "15": "Buy by: <color=#\\F\\F0060>yyyy/MM/dd HH:mm</color>",
+  "20": "Buy by:",
+  "21": "Until reset:",
+  "30": "Ticket expires:"
+ },
+ "sort_dir": {
+  "1": "▼ Desc",
+  "2": "▲ Asc",
+  "3": "Desc",
+  "4": "Asc"
+ },
+ "room_create_error": {
+  "1": "Room names must be 3 to 15 characters"
+ },
+ "shop_update_time": {
+  "1": "Next lineup update: {0}:{1:D2}",
+  "2": "{0} min {1:d2} sec left",
+  "3": "{0}:{1:d2}:{2:d2} left"
+ },
+ "recapture_battle_defeat_again": {
+  "0": "You can challenge the [Boss Type] base again.",
+  "1": "You can challenge Base #{0} again.",
+  "2": "Every time you defeat a base boss, you can get\n{0} as a re-defeat reward as many times as you like!",
+  "3": "Challenge and collect <color=#13bf86>{0}</color>!",
+  "4": "Every time you defeat a base boss, you can get\nrewards as a re-defeat reward as many times as you like!",
+  "5": "Challenge and collect <color=#13bf86>{0}</color> and <color=#13bf86>{1}</color>!"
+ },
+ "status_awaken_result_max": {
+  "1": "The Awakening Ability effect reached its maximum,\nso continuous upgrading has ended."
+ },
+ "guild_rank_reward": {
+  "1": "Unlock Organization Chat",
+  "2": "、",
+  "3": "None",
+  "4": "Organization capacity +{0}",
+  "5": "Organization Coins +{0}%",
+  "6": "Sub-Leaders +{0}"
+ },
+ "gacha_disable": {
+  "1": "You've finished\ntoday's pulls",
+  "2": "Cap reached,\ncan't pull",
+  "3": "The end time has already passed,\nso you can't pull the gacha.\n\nEnd time: yyyy/MM/dd HH:mm:ss",
+  "4": "Gacha points were reset,\nso you can't pull the gacha.\nReturning to the Home screen."
+ },
+ "characteraward_infomationshare": {
+  "1": "If [{0}] places high in the popularity poll,\nthe following characters are also covered by the placement perks.\n",
+  "2": "・{0}",
+  "3": "\nFor placement perks, see \"Placement Perks\" in the Voting Event."
+ },
+ "guild_ranking_history_state": {
+  "1": "Finals #{0}",
+  "2": "Cleared Round {0}",
+  "3": "Eliminated in Round 1",
+  "5": "Cleared Semifinals",
+  "6": "Eliminated in Semifinals"
+ },
+ "event_point_exchange_reset": {
+  "1": "The box was reset.",
+  "2": "A reset can't be undone.\nResetting switches to\na new reward lineup.\n\nIs that OK?"
+ },
+ "Page_PurchaseShop_PurchaseShopBuyPopup_text": {
+  "0": "Close"
+ },
+ "Page_Home_header": {
+  "0": "Home"
+ },
+ "item_lookup_factiongrow_title": {
+  "1": "Obtain Affiliated Side Rank Materials",
+  "2": "- 所属サイドランクの強化素材入手 -"
+ },
+ "offline_error": {
+  "1": "Failed to load the transfer data",
+  "2": "Some data is corrupted or the downloaded data\nisn't in a normal state, so the Memorial Ver.\nwill start as a new player.",
+  "3": "Data link didn't complete properly.\nPlease select how to start again."
+ },
+ "Page_Shop_header": {
+  "0": "Shop"
+ },
+ "Page_Quiz_header": {
+  "0": "A Certain Quiz"
+ },
+ "grade_exchange_event_contents_name": {
+  "1": "Character Upgrade"
+ },
+ "Page_Spot_header": {
+  "0": "Spots"
+ },
+ "arena_league_prediction_reward_day": {
+  "1": "{0} Prediction Reward"
+ },
+ "recapture_battle_mode_confirm": {
+  "0": "Academy City Recapture Battle {0} Mode Confirmation"
+ },
+ "ingame_recapturebattle_retire": {
+  "1": "Retiring counts as a defeat,\nand the characters in your formation are incapacitated.\n\nReally retire?",
+  "2": "Retire",
+  "3": "Cancel"
+ },
+ "arena_league_prediction_limit_error": {
+  "1": "Voting has closed"
+ },
+ "character_inventory_status": {
+  "1": "Rank",
+  "2": "Grade",
+  "3": "Atk Type",
+  "4": "P.Atk",
+  "5": "Sp.Atk",
+  "6": "P.Def",
+  "7": "Sp.Def",
+  "8": "CP",
+  "9": "Crystals",
+  "10": "Dmg +",
+  "12": "Dex"
+ },
+ "detail_skill_cost": {
+  "1": "SP Cost",
+  "2": "Charge Turns"
+ },
+ "arena_league_tournament_wincount": {
+  "1": "{0}W {1}L",
+  "2": "-W -L",
+  "3": "Undecided"
+ },
+ "Page_FreeMatching_RoomMemberFull_text": {
+  "0": "This room is already full.",
+  "1": "Close"
+ },
+ "Page_Story_StorySideCaution_text": {
+  "0": "Close",
+  "1": "Side Story",
+  "2": "There are no unread stories right now.\nRaise your characters' CP\nto unlock new stories."
+ },
+ "Page_FreeMatching_FreeMatchingLeaveConfirm_text": {
+  "0": "You will leave the room. Is that OK?",
+  "1": "Yes!",
+  "2": "No!"
+ },
+ "trial_information_message": {
+  "1": "The [Ultimate Domain] opens every weekend!!\nDefeat the strong enemies that appear in the Domain!",
+  "2": "A new strong enemy appears in the [Ultimate Domain]!\nDefeat the strong enemies that appear in the Domain!"
+ },
+ "Page_RunGame_header3": {
+  "0": "Ranking"
+ },
+ "quiz_notice_schedule_deadline_caution": {
+  "0": "The period has ended."
+ },
+ "ingame_assist": {
+  "1": "Ready",
+  "2": "Standby",
+  "3": "Select the character to swap in."
+ },
+ "arenaleague_tournament_history": {
+  "1": "{0}W {1}L"
+ },
+ "guild_battle_league_top": {
+  "1": "Finals",
+  "2": "Semifinals",
+  "3": "Round {0}",
+  "4": "Eliminated in Round {0}",
+  "5": "Eliminated in Semifinals",
+  "6": "Finals Ended"
+ },
+ "guild_tournament_daily_result": {
+  "1": "Round {0}",
+  "2": "({0} rounds total)",
+  "3": "Semifinals"
+ },
+ "cardicon_eventbonus": {
+  "1": "＋{0}"
+ },
+ "money_shortcut_step": {
+  "1": "※Currently step {1} of round {0}.",
+  "2": "※Currently step {0}."
+ },
+ "Page_InGameSystem_InGamePlacementConfirm_text": {
+  "0": "Confirm this placement?",
+  "1": "Yes",
+  "2": "No"
+ },
+ "recapture_battle": {
+  "2": "{1:f1}% to Rank {0}",
+  "9": "Member of: {0}",
+  "10": "Until Day {0} ends",
+  "11": "Event Period Ended",
+  "30": "Check Vending Machine Rank (applied after the event ends)",
+  "32": "<size=24>Vending Machine Rank: {0}</size>\n\n<size=18>※The reward Vending Machine Rank rises with the overall recapture rate.\n※The Stamina you can get rises with the Vending Machine Rank.\n<color=\"#FF0060\">※The Vending Machine Rank is updated with the result every time a recapture event ends.</color></size>",
+  "40": "Base #{0}",
+  "31": "- イベント終了後に反映される自販機ランクの確認 -"
+ },
+ "usertitle_lookup": {
+  "1": "There is currently no way to obtain this",
+  "2": "There is currently no way to obtain this",
+  "3": "Clear {0} in the Main Story",
+  "4": "Clear {0} in a Side Story",
+  "5": "Clear {0} in a Growth Quest",
+  "6": "Clear {0} in an Event Quest",
+  "7": "Clear {0} in Co-op",
+  "8": "Clear {0} difficulty {1} in the Virtual Trial",
+  "9": "There is currently no way to obtain this",
+  "10": "There is currently no way to obtain this",
+  "11": "There is currently no way to obtain this",
+  "12": "There is currently no way to obtain this",
+  "13": "There is currently no way to obtain this",
+  "15": "There is currently no way to obtain this",
+  "99": "There is currently no way to obtain this"
+ },
+ "Page_Character_header": {
+  "0": "Characters"
+ },
+ "mission": {
+  "1": "Challenge",
+  "2": "Claim",
+  "10": "Daily",
+  "11": "Event Daily",
+  "12": "Event",
+  "13": "Cumulative",
+  "14": "Quick Start",
+  "20": "Claim period: {0} day(s) left",
+  "21": "Claim period: {0} hour(s) left",
+  "22": "Claim period: {0} min left",
+  "23": "{0} day(s) left",
+  "24": "Claim period: until {0}/{1:D2}/{2:D2} {3:D2}:{4:D2}",
+  "25": "Event period: until {0}/{1:D2}/{2:D2} {3:D2}:{4:D2}",
+  "26": "Event period: Ended",
+  "27": "Claim period: Ended",
+  "28": "Deadline: until {0}/{1:D2}/{2:D2} {3:D2}:{4:D2}",
+  "29": "Deadline: Ended",
+  "30": "The date has changed.\nUpdating missions.",
+  "31": "The event period has ended."
+ },
+ "gacha_bonus_item_get": {
+  "10": "You can check bonus items in the Item List",
+  "11": "Please claim bonus items from the Present Box",
+  "12": "Some bonus items must be claimed from the Present Box",
+  "20": "You can check set items in the Item List",
+  "21": "Please claim set items from the Present Box",
+  "22": "Some set items must be claimed from the Present Box"
+ },
+ "deck_build_raid": {
+  "1": "This raid has already been defeated",
+  "2": "This raid's event time has ended",
+  "3": "This raid event has ended",
+  "4": "This raid has exceeded its participant limit"
+ },
+ "item_statusup_ticket_param": {
+  "1": "Grade",
+  "2": "Rank",
+  "3": "HP",
+  "4": "Phys. Attack",
+  "5": "Phys. Defense",
+  "6": "Sp. Attack",
+  "7": "Sp. Defense",
+  "8": "Dexterity",
+  "9": "Total Power",
+  "101": "Grade",
+  "102": "Rank",
+  "1000": "(+{0})"
+ },
+ "event_raid_rescue_sort": {
+  "0": "Time Left",
+  "1": "Difficulty",
+  "2": "HP Left"
+ },
+ "guild_tournament_prediction_select": {
+  "1": "Predicted rank: #{0}",
+  "2": "Select"
+ },
+ "recapture_battle_info": {
+  "1": "Clear for +{0}% recapture rate!",
+  "2": "Defeat for 100% recapture rate!"
+ },
+ "favorite_card": {
+  "1": "Tap the characters you want to favorite"
+ },
+ "arena_battle_check": {
+  "0": "Challenge Recovery",
+  "2": "You don't have enough matches left,\nso you can't battle.\n\nExtra matches left: {0} / {1}\n\nYou can spend Gekota Stones to add matches.\n\nRecover matches?",
+  "10": "Cool Time Refresh",
+  "12": "You're in cool time, so you can't battle.\n\nExtra matches left: {0} / {1}\n\nYou can spend Gekota Stones to clear it.\n\nClear the cool time?",
+  "20": "No battle started for a while,\nso the opponent list was updated.\n\nPlease choose an opponent again.",
+  "30": "Your opponent is battling another player,\nso the battle couldn't take place",
+  "1": "- 対戦回数回復 -",
+  "11": "- クールタイム強制解除 -"
+ },
+ "guild_campaign_info": {
+  "1": "<size=20>{0}</size> more member(s) joining\nunlocks reward {1}!",
+  "2": "Campaign met♪"
+ },
+ "campaign_description": {
+  "1": "{0}{1}'s {2} x{3}",
+  "2": "Ch. {0}～{1}",
+  "3": "Ch. {0}",
+  "4": "、",
+  "6": "{0}{1}'s {2} +{3}%",
+  "7": "{0} +{1}%"
+ },
+ "refund_paypoint": {
+  "1": "Refund acceptance period: {0}~{1}",
+  "2": "※Note that \"Refund Procedure\" acceptance ends at 23:59 on Saturday, March 15, 2025.",
+  "3": "※The refund amount is calculated at 1.12 yen per unused Gekota Stone (Paid), rounded up."
+ },
+ "reward_type": {
+  "1": "Item",
+  "2": "Battle Card",
+  "3": "Science EXP",
+  "4": "Magic EXP",
+  "5": "Player EXP",
+  "7": "Gekota Stones",
+  "9": "Trial Coin",
+  "10": "Decisive Battle Coin",
+  "11": "Event Points",
+  "12": "Boss Ticket",
+  "13": "Co-op Coin",
+  "14": "Grade Upgrade Materials",
+  "15": "Stamina",
+  "16": "Red Crystal Shard",
+  "17": "Blue Crystal Shard",
+  "18": "Defeat Points",
+  "19": "Rescue Points",
+  "20": "Rescue Ticket",
+  "21": "Grand War Coin",
+  "22": "Organization Coin",
+  "23": "Black Crystal Shard",
+  "24": "White Crystal Shard",
+  "25": "Stamp",
+  "26": "Medal",
+  "27": "Organization Front Coin",
+  "28": "Purple Crystal Shard",
+  "29": "Green Crystal Shard",
+  "30": "Rerun Coin",
+  "31": "Find Ticket",
+  "32": "EXTREME Find Ticket",
+  "33": "Recapture Coin",
+  "34": "Stamina Exchange Ticket",
+  "55": "Rank Coin",
+  "56": "Paid Gekota Stones",
+  "57": "Free Gekota Stones",
+  "59": "Voting Ticket",
+  "61": "Dedicated Gacha Points"
+ },
+ "story_detail_no_ticket": {
+  "0": "This quest can be challenged unconditionally"
+ },
+ "memories_originalstory": {
+  "11": "Original Story Ch. {0:d2} #{1:d2} (NORMAL) Clear"
+ },
+ "guild_accusation": {
+  "1": "Report Result",
+  "3": "The reported content was sent.\n\nSupport number: {0}\n\n<size=20><color=\"#ff0060\">Note down the support number so\ninvestigations go smoothly when you contact us.</color></size>",
+  "2": "- 通報結果 -"
+ },
+ "room_list": {
+  "1": "Checking room"
+ },
+ "bilibilichallenge_prize": {
+  "1": "<size=16>×</size>{0}"
+ },
+ "Page_Download_DownloadSaveError_text": {
+  "0": "Failed to save the downloaded data.\nPlease check your free space.",
+  "1": "Retry",
+  "2": "To Title"
+ },
+ "Page_FreeMatching_RoomNotFound_text": {
+  "0": "Room not found.",
+  "1": "Close"
+ },
+ "loginbonusroulette": {
+  "1": "#{0}"
+ },
+ "guild_scout_num": {
+  "1": "Scouting",
+  "2": "Scout Slots Left"
+ },
+ "Page_Profile_ProfileCopyIdMsg_text": {
+  "0": "ID copied"
+ },
+ "trial_object_open": {
+  "1": "New Strong Enemy Quest Unlocked",
+  "3": "A new Strong Enemy Quest was unlocked!",
+  "2": "- 新しい強敵クエスト解放 -"
+ },
+ "profile_edit": {
+  "0": "Error",
+  "1": "Contains words that can't be used",
+  "2": "Enter at least {0} characters"
+ },
+ "card_name": {
+  "1": "【{1}】{0}",
+  "2": "【{0}】"
+ },
+ "arenaleague_nocontest": {
+  "1": "Win by default"
+ },
+ "guild_scout_delete": {
+  "1": "Cancel Scout",
+  "3": "The scout request was canceled.",
+  "2": "- スカウト取り消し -"
+ },
+ "story_original_notice": {
+  "1": "Challenge Points Earned!",
+  "2": "You earned Challenge Points x{0}.\nTake on the Original Story!"
+ },
+ "shop_buy": {
+  "1": "Spend {0} x{1:#,0} to\nexchange for the following item?",
+  "4": "Not enough {0}",
+  "10": "Exchange all for {0:#,0}",
+  "20": "Bulk Exchange Confirmation",
+  "22": "Spend {0} x<color=#5370EC>{1:#,0}</color> to exchange for the following items?",
+  "30": "Exchange Complete",
+  "32": "Items exchanged",
+  "100": "Anything over the holding limit is sent to the Present Box",
+  "200": "Due to the holding limit, {0} MC over the cap will be discarded.",
+  "201": "Due to the holding limit, {0} coin(s) over the cap will be discarded.",
+  "202": "Due to the holding limit, {0} item(s) over the cap will be discarded.",
+  "203": "Due to the holding limit, {0} piece(s) over the cap will be discarded.",
+  "300": "Due to the holding limit, {0} MC over the cap was discarded.",
+  "301": "Due to the holding limit, {0} coin(s) over the cap were discarded.",
+  "302": "Due to the holding limit, {0} item(s) over the cap were discarded.",
+  "303": "Due to the holding limit, {0} piece(s) over the cap were discarded.",
+  "21": "- まとめて交換確認 -",
+  "31": "- 交換完了 -"
+ },
+ "guild_battle_prediction_no_ceremony": {
+  "1": "Scores are being tallied.\nPlease wait for the final results."
+ },
+ "recapture_battle_start": {
+  "1": "・If 5:00 passes after you start a challenge, tomorrow's challenge count is used.\n\n・You can't join a battle if another member is challenging.\n\n・Retiring counts as a defeat and leaves everyone incapacitated.",
+  "2": "Challenge Count Confirmation",
+  "3": "If 5:00 has passed when the battle ends,\ntomorrow's challenge count is used. Please be careful."
+ },
+ "dungeon_reward_money_boost": {
+  "0": "MC <color=#FF0060>x{0}</color> campaign running",
+  "1": "Use a ticket for total MC <color=#FF0060>x{0}</color>!"
+ },
+ "arena_league_home_time": {
+  "1": "Until formation ends:\n{0} left",
+  "2": "Until battles end:\n{0} left",
+  "3": "Event\nEnded"
+ },
+ "toarubook": {
+  "1": "A Certain Encyclopedia"
+ },
+ "arena_ranking_reward_info": {
+  "1": "Rewards earned by your ranking at 15:00 each day.\n※Earned rewards are sent to the Present Box.",
+  "2": "Rewards earned by updating your Best Rank.",
+  "3": "Earned by winning a defense battle.\n※You can earn this up to 5 times a day.",
+  "4": "Rewards earned by your ranking at {0}:{1:d2} each day.\n※Earned rewards are sent to the Present Box.",
+  "10": "Rank #{0} Reward",
+  "11": "Rank #{0}–#{1} Reward",
+  "12": "Reward"
+ },
+ "loginbonuscampaign_reward": {
+  "1": "Log in consecutively to get Gekota Stones!",
+  "2": "Log in consecutively to get Stamina!"
+ },
+ "guild_tournament_block": {
+  "1": "Block A",
+  "2": "Block B",
+  "3": "Block C",
+  "4": "Block D",
+  "5": "Block E",
+  "6": "Block F",
+  "7": "Block G",
+  "8": "Block H",
+  "9": "Block I",
+  "10": "Block J",
+  "11": "Block K",
+  "12": "Block L",
+  "13": "Block M",
+  "14": "Block N",
+  "15": "Block O",
+  "16": "Block P",
+  "17": "Quarterfinal Block A",
+  "18": "Quarterfinal Block B",
+  "19": "Final Block"
+ },
+ "event_total_beat_point": {
+  "2800": "KonoSuba Collab Points [Part 1]",
+  "2801": "KonoSuba Collab Points [Part 2]"
+ },
+ "guild_battle_start": {
+  "1": "・If {0} passes after you start a challenge, the score earned is void.\n\n・If another organization member defeats the boss first during your challenge,\nthe battle is void regardless of its result.\n\n・Retiring counts as a defeat and leaves everyone incapacitated.",
+  "2": "Another member started a challenge within the last 30 minutes. If the boss is defeated first, this battle may be voided.\n\nContinue the challenge anyway?"
+ },
+ "circle_num": {
+  "1": "①",
+  "2": "②",
+  "3": "③",
+  "4": "④",
+  "5": "⑤",
+  "6": "⑥",
+  "7": "⑦",
+  "8": "⑧",
+  "9": "⑨",
+  "10": "⑩"
+ },
+ "Page_System_SystemSpotUnlockNotice_text": {
+  "0": "Spot Unlocked",
+  "1": "A new spot has been unlocked.",
+  "2": "Close"
+ },
+ "room_list_pass": {
+  "1": "Enter the password."
+ },
+ "Page_System_SystemItemGet_text": {
+  "1": "Close"
+ },
+ "ticketselect_text": {
+  "1": "Start the quest by spending\na Quest Clear Ticket and Stamina.",
+  "2": "Start the quest by spending\na Quest Clear Ticket and a remaining count.",
+  "4": "Start the quest by spending\na Quest Clear Ticket and Challenge Points."
+ },
+ "Page_Mission_header": {
+  "0": "Missions"
+ },
+ "arena_league_ranking_history_pulldown": {
+  "1": "#{0}～"
+ },
+ "item_statusup_ticket": {
+  "1": "Super Growth Ticket (G{0}/R{1})",
+  "2": "[Battle] Super Growth Ticket (G{0}/R{1})",
+  "3": "[Assist] Super Growth Ticket (G{0}/R{1})",
+  "4": "[Event-limited] Super Growth Ticket (G{0}/R{1})",
+  "1000": "There are no tickets usable on this character",
+  "1001": "Can't be used on this character",
+  "2000": "Spend {0} to upgrade?"
+ },
+ "shop_limit_text": {
+  "1": "Limit {0} time(s)"
+ },
+ "card_awaken_status_shop_lineup_lock_message": {
+  "1": "Can be purchased at Player Lv.{0} or higher"
+ },
+ "multiple_rankup_caution": {
+  "1": "Not enough upgrade materials to upgrade.",
+  "2": "The rank cap has been reached, so you can't upgrade."
+ },
+ "gacha_again_notice": {
+  "1": "You have an unconfirmed redraw gacha",
+  "2": "End time: {0}",
+  "3": "※You can redraw until the remaining redraws reach 0.\n※After a redraw you can't go back to the previous result.\n※Gacha results are obtained once you confirm the result.\n※Set contents, bonuses and Gekota Medals are obtained when the result is confirmed.\n※After the event period ends you can't redraw, and the final result is confirmed.",
+  "4": "The redraw gacha result was confirmed.\nThe result has been obtained.\nSee \"Menu > Gacha Pull History\" for details.",
+  "11": "To Gacha",
+  "12": "Obtained"
+ },
+ "faction_rank_param_max": {
+  "1": "Not enough upgrade materials to upgrade.",
+  "2": "The {0} Side rank cap has been reached, so you can't upgrade."
+ },
+ "guild_battle_boss": {
+  "3": "【{0}】"
+ },
+ "guild_login_bonus_result": {
+  "1": "Personal total attendance Day {0} reward",
+  "2": "{0}/{1} Organization {2}-member attendance reward"
+ },
+ "campaign_event_type_title": {
+  "136": "Join Campaign",
+  "137": "Member Growth Campaign"
+ },
+ "detail_limitbreak_num_title": {
+  "1": "Required",
+  "2": "Owned"
+ },
+ "arena": {
+  "4": "Decisive Battle Coin",
+  "5": "Grand War Coin",
+  "10": "{0}×{1}",
+  "11": "Time Reward Earned!",
+  "12": "Defended successfully <color=#13BF86>{1}</color> time(s)!\nObtained {0} x{2}.",
+  "13": "You've hit today's earn limit, so defense rewards have ended.\n※The earn count resets every day at 15:00.",
+  "20": "The target's ranking is low, so\nthe ranking won't change even if you win.\n\n(If your ranking drops during the battle,\nthe ranking will change.)\n\nBattle anyway?"
+ },
+ "guild_introduce_info": {
+  "1": "Confirm Scout",
+  "3": "Cancel this scout?",
+  "4": "Cancel Scout",
+  "2": "- スカウト確認 -"
+ },
+ "gacha_bonus_detail": {
+  "1": "{0} pull(s)",
+  "2": "{0} pull(s) paid only"
+ },
+ "ingame_system": {
+  "1": "The connection to the server was lost.\nReconnect?",
+  "2": "Couldn't reconnect.\nReturning to the title.",
+  "3": "A communication error occurred due to a poor connection.\nPlease retry in a place with a good connection.",
+  "4": "A communication error occurred.\nReturning to the title.",
+  "5": "The connection to the server was lost.\nReconnect?\n\nPressing \"Cancel\" returns to the title."
+ },
+ "ingame_replay_retire": {
+  "1": "End the replay?\n\nYou can watch the replay again from the battle history.",
+  "2": "End",
+  "3": "Cancel"
+ },
+ "arenaleague_tournament_ranking": {
+  "1": "Tier 1 Tournament Qualifying Zone",
+  "2": "Tier 2 Tournament Qualifying Zone",
+  "3": "Top {0} advance to the Tier 2 Tournament",
+  "5": "#{0}～",
+  "8": "Cleared Round {0}",
+  "9": "Eliminated in Round {0}",
+  "10": "Cleared Semifinals",
+  "11": "Eliminated in Semifinals",
+  "12": "Finals #{0}",
+  "13": "Finals",
+  "14": "Did Not Advance",
+  "15": "Round 1",
+  "16": "Advanced to the Tier 1 Tournament!",
+  "17": "Advanced to the Tier 2 Tournament!",
+  "18": "Top 8192 advance to the Tier 2 Tournament",
+  "50": "The ranking hasn't been tallied.\n※It will be tallied once Round 1 ends."
+ },
+ "guild_vendingmachine_rank": {
+  "1": "Vending Machine Rank: {0}"
+ },
+ "trial_information_title": {
+  "1": "Ultimate Domain Event Info",
+  "2": "- 絶極領域 開催情報 -"
+ },
+ "guild_scrounge": {
+  "1": "Until reset HH:mm:ss"
+ },
+ "story_original_reset_remain": {
+  "1": "{0:d2}：{1:d2}：{2:d2}",
+  "2": "--：--：--"
+ },
+ "arenaleague_history": {
+  "0": "Match Check & History [#{0}]",
+  "1": "Battle {0}",
+  "2": "Final Battle",
+  "10": "Attack Team",
+  "11": "Defense Team",
+  "20": "The replay playback period has expired.",
+  "21": "A new app version is available.\nPlease update the app to watch the replay."
+ },
+ "follow_play_time": {
+  "0": "{0} days ago",
+  "1": "{0} hr ago"
+ },
+ "faction_type": {
+  "1": "Magic",
+  "2": "Science",
+  "3": "Other"
+ },
+ "ingame_guildbattle_retire": {
+  "1": "Retiring counts as a defeat,\nand characters are incapacitated.\n\nReally retire?",
+  "2": "Retire",
+  "3": "Cancel"
+ },
+ "Page_ArenaTrinity_header": {
+  "0": "Esper Grand War"
+ },
+ "refund_notice": {
+  "1": "Thank you for always playing \"A Certain Magical Index: Imaginary Fest\".\nWe regret to inform you that \"A Certain Magical Index: Imaginary Fest\"\nended service as of {0}.\n\nWe sincerely thank all of our customers for their continued support.\n\nFor details regarding the service termination, please check the notices.\nCustomers who still have Gekota Stones (Paid) are requested to apply via the \"Refund Procedure\".\n\nRefund acceptance period: {1}~{2}",
+  "2": "※Note that \"Refund Procedure\" acceptance ends at 23:59 on Saturday, March 15, 2025.\n※The refund amount is calculated at 1.12 yen per unused Gekota Stone (Paid), rounded up.",
+  "10": "Please wait until the refund period begins"
+ },
+ "arena_league_prediction_limit": {
+  "1": "Voting time has ended"
+ },
+ "Page_ItemInventory_message": {
+  "0": "You can check some items you held before the Memorial Ver. migration"
+ },
+ "characteraward_votelist": {
+  "1": "The voting period for {0} has ended",
+  "2": "Final results will be announced on M/d",
+  "10": "Enter the number of votes"
+ },
+ "Page_System_SystemItemUse_text": {
+  "0": "Message",
+  "1": "Yes!",
+  "2": "No!"
+ },
+ "guild_tournament_prediction_limit_error": {
+  "1": "Voting has closed"
+ },
+ "arena_history": {
+  "1": "Battle 1",
+  "2": "Battle 2",
+  "3": "Final Battle",
+  "10": "{0} days ago",
+  "11": "{0} hr ago",
+  "20": "There's no battle history.",
+  "30": "Battle features were updated, so the replay can't be played"
+ },
+ "ticketselect_useitem_name": {
+  "1": "Stamina",
+  "2": "Remaining Count",
+  "3": "Boss Ticket",
+  "4": "Challenge Points"
+ },
+ "arenaleague_tournament_reward": {
+  "1": "Tier 1 Tournament Ranking Rewards",
+  "2": "Tier 2 Tournament Ranking Rewards",
+  "3": "Battle Points"
+ },
+ "commonshop_information": {
+  "1": "A new Mission Pass is on sale",
+  "2": "Sale ends: {0}"
+ },
+ "guild_login_bonus_calendar": {
+  "1": "{0} Week {1}.{2}",
+  "2": "{0} Week {1}　{2} Week {3}"
+ },
+ "world_stepup_count_info_split": {
+  "1": "、"
+ },
+ "battle_continue": {
+  "1": "Spend Gekota Stones to resume the game?"
+ },
+ "free_matching_wait": {
+  "1": "Waiting",
+  "2": "{0}　Selecting deck"
+ },
+ "Page_System_CharaRankReward_text": {
+  "0": "CP Rank Up Reward",
+  "1": "Close"
+ },
+ "gacha_stamp": {
+  "1": "Card {0}",
+  "2": "Total stamps earned: {0}",
+  "3": "When you fill the whole Stamp Card, the total stamps earned resets and goes back to the first reward.\nSee Gacha Details for more.",
+  "4": "Stamp Card",
+  "5": "The Stamp Card was updated"
+ },
+ "Page_Trial_header": {
+  "0": "Ultimate Domain"
+ },
+ "Page_PurchaseShop_PurchaseShopAgeVerificationCompleted_text": {
+  "0": "Registration complete.",
+  "1": "Close",
+  "2": "Birth Year/Month Registration"
+ },
+ "Page_WorldStepupCount_header": {
+  "0": "Event"
+ },
+ "cardicon_cprank": {
+  "1": "CP Rank {0}"
+ },
+ "guild_activetime": {
+  "0": "None",
+  "1": "Flexible",
+  "2": "Morning",
+  "3": "Daytime",
+  "4": "Evening",
+  "5": "Late Night"
+ },
+ "howto_title": {
+  "1": "Shop Guide"
+ },
+ "gacha_again_count": {
+  "1": "Redraws Available",
+  "2": "{0} left"
+ },
+ "arena_notice": {
+  "1": "Battle Over!",
+  "2": "The Esper Decisive Battle results have been announced"
+ },
+ "Page_Memories_message": {
+  "0": "You can check some stories unlocked before the Memorial Ver. migration"
+ },
+ "webview_error": {
+  "1": "A communication error occurred.\nPlease retry in a place with a good connection."
+ },
+ "arena_league_tournament_ranking_day": {
+  "1": "Finals",
+  "2": "Semifinals",
+  "3": "Round {0}"
+ },
+ "item_inventory_sort_limit_break": {
+  "0": "Character",
+  "1": "Rarity",
+  "2": "Type",
+  "3": "Owned"
+ },
+ "comeback_login": {
+  "1": "You logged in for the first time in <color=#ff9103>{0} days</color>!\nPlease claim it from the Present Box\n<color=#ff0060>within 24 hours</color>!"
+ },
+ "Page_Arena_header": {
+  "0": "Esper Decisive Battle"
+ },
+ "guild_scout_update_interval": {
+  "1": "Can't be run in quick succession.\nPlease wait a while and try again."
+ },
+ "bridgelink_delete": {
+  "10": "To unlink data, the account linked on this device\nmust first be anonymized"
+ },
+ "story_detail": {
+  "10": "Rec. Power",
+  "11": "Req. Power",
+  "20": "Not enough {0}",
+  "21": "Use <size=28>{0}</size><size=8> </size>"
+ },
+ "myroom_cprank": {
+  "1": "CP Rank {0}"
+ },
+ "guild_vendingmachine_trade_result": {
+  "1": "You used {0} to get Stamina.",
+  "2": "Exchange Complete",
+  "3": "- 交換完了 -"
+ },
+ "trial_information_button": {
+  "1": "To Ultimate Domain"
+ },
+ "Page_Download_DownloadRepairComplete_text": {
+  "0": "Data repair complete.\n\nReturning to the title."
+ },
+ "guild_campaign_schedule": {
+  "1": "{0}～{1}"
+ },
+ "Page_Download_DownloadCompleteWithImage_text": {
+  "0": "Download complete.\nStory scene graphics setting has been set to\n\"Don't delete\"."
+ },
+ "guild_policy": {
+  "0": "None",
+  "1": "Free and easy",
+  "2": "Beginners welcome",
+  "3": "Relaxed",
+  "4": "Hardcore",
+  "5": "Silent OK"
+ },
+ "story_unlock": {
+  "2": "Virtual Trial unlocked",
+  "3": "Co-op unlocked",
+  "4": "Esper Decisive Battle unlocked",
+  "5": "Events unlocked",
+  "6": "Growth Quests unlocked",
+  "7": "Hard Mode unlocked",
+  "10": "Esper Grand War unlocked",
+  "11": "Organization unlocked",
+  "12": "Ultimate Domain unlocked",
+  "13": "Original Story unlocked",
+  "14": "Affiliated Side upgrades unlocked"
+ },
+ "world_stepup_count_end": {
+  "1": "The World Event has ended.\n\nReturning to Home."
+ },
+ "turn_message": {
+  "1": "It's your turn.\nPlease choose a placement.",
+  "2": "Opponent's turn: choosing placement..."
+ },
+ "friend_invite_self_error": {
+  "1": "That is your own ID"
+ },
+ "skill_rankup_beginner_warning": {
+  "1": "The Beginner Boost period has ended.\nReturning to the Home screen."
+ },
+ "Page_Title_Maintenance_text": {
+  "0": "Maintenance",
+  "1": "Notices",
+  "2": "Close"
+ },
+ "itembox_reward": {
+  "1": "You used the Item Box and got items"
+ },
+ "guild_stamp_close": {
+  "1": "The stamp feature is planned for a future update."
+ },
+ "purchase_shop_item_deadline": {
+  "1": "Until reset: <color=#FF0060>{0} day(s)</color> left",
+  "2": "Until reset: <color=#FF0060>{0} hour(s)</color> left",
+  "3": "Until reset: <color=#FF0060>{0} min</color> left",
+  "4": "<color=#FF0060>The reset time has passed</color>",
+  "5": "Sale period: until {0}",
+  "6": "Ticket expires: {0}",
+  "10": "<color=#FF0060>{0} day(s)</color> left",
+  "11": "<color=#FF0060>{0} hour(s)</color> left",
+  "12": "<color=#FF0060>{0} min</color> left"
+ },
+ "arenaleague_classdetail": {
+  "0": "Class Value: {0} or more"
+ },
+ "player_delete_sign": {
+  "1": "I will not play the game with this player data again",
+  "2": "I agree that player data such as Gekota Stones will be deleted",
+  "3": "I also agree that deleted player data can't be restored",
+  "10": "Please enter the specified text correctly"
+ },
+ "go_home_gachaupdate": {
+  "1": "The gacha lineup was updated."
+ },
+ "gacha_howtoget_medal": {
+  "1": "Gekota Medals can be obtained from the following gachas.\n\n{0}"
+ },
+ "missionpass_add_notice": {
+  "1": "The Mission Pass effect period was compensated\nand extended.\nCompensation: up to {0} days\n\n\"{1}\"\n{2}\n<size=\"18\">※Depending on when you log in, you may not receive the maximum compensation days.</size>",
+  "2": "Period: until {0}"
+ },
+ "item_get": {
+  "1": "You got the reward",
+  "2": "The reward was sent to the Present Box",
+  "3": "Expires: yyyy/MM/dd  HH:mm",
+  "4": "Please check the item's expiry date"
+ },
+ "guild_tournament_block_switch": {
+  "1": "Organization Name",
+  "2": "Score"
+ },
+ "ingame_poptext_miss": {
+  "1": "No Effect",
+  "2": "Buff Failed",
+  "3": "Debuff Failed",
+  "4": "Buff Removal Failed",
+  "5": "Debuff Removal Failed",
+  "6": "HP Recovery Failed"
+ },
+ "freequest_retire": {
+  "1": "If you retire, you won't get the\nbattle reward or defeat reward.\n\nReally retire?",
+  "2": "Retire",
+  "3": "Cancel"
+ },
+ "skill_up_title": {
+  "1": "{0} Upgrade"
+ },
+ "guild_vendingmachine_notopen": {
+  "1": "Unlocks after the Academy City Recapture Battle event ends"
+ },
+ "content_name": {
+  "0": "Home",
+  "1": "My Room",
+  "2": "Main Story",
+  "3": "Side Story",
+  "4": "Growth Quests",
+  "5": "Event Quests",
+  "6": "Co-op",
+  "7": "Virtual Trial",
+  "8": "Esper Decisive Battle",
+  "9": "Shop",
+  "10": "Gacha",
+  "11": "Characters",
+  "12": "Spots",
+  "13": "Missions",
+  "14": "Present Box",
+  "34": "Original Story"
+ },
+ "status_name": {
+  "1": "Phys. Attack",
+  "2": "Sp. Attack",
+  "3": "Phys. Defense",
+  "4": "Sp. Defense",
+  "5": "Dexterity",
+  "6": "Agility",
+  "7": "Skill"
+ },
+ "arenaleague_dailyresult": {
+  "1": "Day {0}　Match Results (#{1})",
+  "2": "（＋{0}）",
+  "3": "（－{0}）"
+ },
+ "arena_league_prediction_title": {
+  "1": "{0} Tournament Bracket"
+ },
+ "guild_tournament_preliminary_end": {
+  "1": "{0} has ended.\nReturning to Home."
+ },
+ "story_original_point_error": {
+  "1": "Not enough Challenge Points"
+ },
+ "Page_Raid_RaidDamageRanking_text": {
+  "0": "Damage Ranking",
+  "2": "Close",
+  "3": "Player Lv.",
+  "4": "Team Total Power",
+  "5": "Score:",
+  "6": "Follow",
+  "7": "Unfollow",
+  "1": "- ダメージランキング -"
+ },
+ "gacha_detail_page_schedule": {
+  "1": "yyyy/MM/dd HH:mm"
+ },
+ "Page_LoginBonusCampaign_header": {
+  "0": "Consecutive Login CP"
+ },
+ "guild_joinlimit": {
+  "1": "{0} is currently being held.\nDuring the event period you can't create new\norganizations, leave, or remove members.\n\n<size=\"18\"><color=\"#ff0060\">Event period: {1}～{2}</color></size>",
+  "3": "{0} is currently being held.\nDuring the event period you can't leave\nor remove members.\n\n<size=\"18\"><color=\"#ff0060\">Event period: {1}～{2}</color></size>",
+  "4": "The Organization Attendance Bonus is currently being held.\nDuring the event period you can't remove members.\n\n<size=\"18\"><color=\"#ff0060\">Event period: {0}～{1}</color></size>"
+ },
+ "event_information_daily_gacha": {
+  "1": "Gacha Info",
+  "4": "You can pull the gacha as many times as you hit!\nThe gacha is only available that day, so pull it now!",
+  "5": "To Gacha",
+  "2": "- ガチャ情報 -"
+ },
+ "myroom_voice": {
+  "1": "{0}'s CP Rank is {1} or higher",
+  "10": "Gacha Appearance Voice",
+  "11": "Exclusive Reaction Voice {0}",
+  "12": "Anime Voice {0}",
+  "20": "Title Call Voice",
+  "21": "Meet-up Voice {0}",
+  "22": "Quest Start Voice {0}",
+  "23": "Result Voice {0}",
+  "24": "Rank Upgrade Voice",
+  "25": "Limit Break Voice",
+  "26": "Present Voice {0}",
+  "27": "CP Rank Up Voice",
+  "28": "Reaction Voice {0}"
+ },
+ "guild_battle_startrank_confirm_warning": {
+  "1": "You can't change the start rank after {0} begins."
+ },
+ "recapture_battle_team_notice": {
+  "1": "The next challenge team reset is <color=\"#FF0060\">yyyy/MM/dd({0}) HH:mm</color>.\nWe look forward to your participation in the event tomorrow too!",
+  "2": "The Academy City Recapture Battle results are scheduled to be announced at\n<color=\"#FF0060\">yyyy/MM/dd({0}) HH:mm</color>."
+ },
+ "Page_Shop_ShopLimitedShopPopup_text": {
+  "0": "Main Quest",
+  "1": "Cancel",
+  "2": "Limited Shop (Coming Soon)\n"
+ },
+ "item_lookup_title": {
+  "1": "Obtain Materials",
+  "2": "Obtain Awakening Crystals"
+ },
+ "auto": {
+  "10": "You can challenge continuously in Full Auto.\nSet the number of consecutive challenges.",
+  "20": "Consecutive challenges complete.",
+  "21": "The conditions are no longer met,\nso consecutive challenges stopped.",
+  "30": "Consecutively challenging in Full Auto.\nStop and return to normal controls?"
+ },
+ "IFPort_Option_Tab": {
+  "0": "PC",
+  "1": "Graphics"
+ },
+ "IFPort_Option_Choice": {
+  "0": "Auto",
+  "1": "Off",
+  "2": "On",
+  "3": "Low",
+  "4": "Medium",
+  "5": "High",
+  "6": "Unlimited",
+  "7": "Native",
+  "8": "Forced"
+ },
+ "IFPort_Option_Fps": {
+  "0": "Frame Rate Limit",
+  "1": "Sets the maximum frames drawn per second. \"Auto\" follows the game's setting."
+ },
+ "IFPort_Option_Resolution": {
+  "0": "Resolution",
+  "1": "Sets the resolution of the window or screen."
+ },
+ "IFPort_Option_ScreenMode": {
+  "0": "Screen Mode",
+  "1": "Switches between windowed and full screen display.",
+  "2": "Windowed",
+  "3": "Borderless",
+  "4": "Full Screen"
+ },
+ "IFPort_Option_Fxaa": {
+  "0": "Anti-Aliasing (FXAA)",
+  "1": "Sets FXAA for battle scenes. \"Auto\" follows the graphics settings."
+ },
+ "IFPort_Option_Shadow": {
+  "0": "Shadow Quality",
+  "1": "Sets the resolution and draw distance of shadows."
+ },
+ "IFPort_Option_Msaa": {
+  "0": "Anti-Aliasing (MSAA)",
+  "1": "Sets multisample anti-aliasing."
+ },
+ "IFPort_Option_VSync": {
+  "0": "Vertical Sync (VSync)",
+  "1": "Syncs rendering to the screen's refresh rate."
+ },
+ "IFPort_Option_Aniso": {
+  "0": "Anisotropic Filtering",
+  "1": "Sets how sharp textures look when viewed at an angle."
+ },
+ "guild_recruit_subtitle": {
+  "1": "- スカウト -",
+  "2": "- 承認待ちプレイヤー -",
+  "3": "- おすすめ -"
+ },
+ "quiz_info_sub_title": {
+  "0": "- キャンペーン -"
+ },
+ "friend_invite_reward_subtitle": {
+  "0": "- 招待報酬獲得 -",
+  "1": "- 招待ログイン達成報酬 -"
+ },
+ "gacha_subtitle": {
+  "1": "- ガチャ -"
+ }
+}

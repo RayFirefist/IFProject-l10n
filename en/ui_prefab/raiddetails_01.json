@@ -1,0 +1,14 @@
+{
+ "Base/ButtonBase/PlaySelect/CancelButton/Text": "キャンセル",
+ "Base/ButtonBase/PlaySelect/ChallengeBtn/Text": "挑戦準備",
+ "Base/ButtonBase/PlaySelect/ReliefBtn/Text": "救援を呼ぶ!",
+ "Base/ButtonBase/PlaySelect/ReturnBtn/Text": "救援レイド一覧に戻る\r\n",
+ "Base/DropItem/Text": "ドロップアイテム ",
+ "Base/Enemy/InfoBtn/BtnImage/Text": "i",
+ "Base/Enemy/RankingBtn/Text": "貢献度報酬一覧\r\n",
+ "Base/Enemy/TextMask/Difficulty": "NORMAL",
+ "Base/Enemy/TextMask/HpGauge/Text": "残りHP",
+ "Base/Enemy/TextMask/Rank/Label": "Rank",
+ "Base/Title/DecorationText": "- RAID INFORMATION -",
+ "Base/Title/QuestName": "レイド情報"
+}

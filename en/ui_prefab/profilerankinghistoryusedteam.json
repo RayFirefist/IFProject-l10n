@@ -1,0 +1,9 @@
+{
+ "Base/CloseButton/Button2": "閉じる",
+ "Base/Tabs/Tab1/Text": "最後に使用された攻撃チーム",
+ "Base/Tabs/Tab1/TextOn": "最後に使用された攻撃チーム",
+ "Base/Tabs/Tab2/Text": "最後に使用された防衛チーム",
+ "Base/Tabs/Tab2/TextOn": "最後に使用された防衛チーム",
+ "Base/Title/SubTitleText": "- TEAM DETAIL  -",
+ "Base/Title/TitleText": "チーム編成詳細"
+}

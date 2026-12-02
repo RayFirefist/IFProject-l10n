@@ -1,0 +1,6 @@
+{
+ "BreakPoint/BreakPointBase/BreakPointNum": "i",
+ "DamageResist/LabelResist": "RESIST",
+ "DamageWeak/LabelWeak": "WEAK",
+ "DamageWeak/LabelWeakRipple": "WEAK"
+}

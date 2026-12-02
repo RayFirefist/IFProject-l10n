@@ -1,0 +1,9 @@
+{
+ "Base/CloseBtn/Label": "閉じる",
+ "Base/DetailBtn/Label": "内訳詳細",
+ "Base/ListBase/EXPGet/Text": "プレイヤーEXP",
+ "Base/ListBase/MCGet/Text": "獲得数",
+ "Base/Title/DecorationText": "- GUILD BATTLE RESULT -",
+ "Base/Title/TitleText": "撃破報酬",
+ "Base/UsedTicket/Text": "使用数"
+}

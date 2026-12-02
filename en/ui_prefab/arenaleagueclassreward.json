@@ -1,0 +1,18 @@
+{
+ "Base/CloseButton/Text": "閉じる",
+ "Base/InfomationButton/Image/Text": "クラス情報",
+ "Base/Tab/Tab01/ActiveText": "ベストクラス報酬",
+ "Base/Tab/Tab01/NonActiveText": "ベストクラス報酬",
+ "Base/Tab/Tab02/ActiveText": "バトル報酬",
+ "Base/Tab/Tab02/NonActiveText": "バトル報酬",
+ "Base/Tag/TagClassUp/TagClass/TagText": "クラス",
+ "Base/Tag/TagClassUp/TagReward/TagInner/TagText": "報酬",
+ "Base/Tag/TagWin/TagClass/TagText": "クラス",
+ "Base/Tag/TagWin/TagWinRateSet/TagInner1/TagText": "0勝",
+ "Base/Tag/TagWin/TagWinRateSet/TagInner2/TagText": "1勝",
+ "Base/Tag/TagWin/TagWinRateSet/TagInner3/TagText": "2勝",
+ "Base/Tag/TagWin/TagWinRateSet/TagInner4/TagText": "3勝",
+ "Base/Title/DecorationText": "- CLASS REWALRD -",
+ "Base/Title/TitleText": "クラス報酬",
+ "Base/TopMessage": "クラスの初回到達によって報酬を取得することが出来ます！"
+}

@@ -1,0 +1,10 @@
+{
+ "Base/Bottom/Text/BottomText/Text": "アイテムを受け取りました。",
+ "Base/Bottom/Text/GekotaWarningText/Text": "ゲコ太石はプレゼントボックスに送られます。",
+ "Base/Bottom/Text/ItemShortageWarningText/Text": "アイテムが不足しています。",
+ "Base/Bottom/Text/PlayerLvMaxWarningText/Text": "獲得したプレイヤーEXPは試練コインに変換されました。",
+ "Base/Bottom/Text/PresentBoxMaxWarningText/Text": "プレゼントボックスに送られたアイテムがあります。",
+ "Base/InnerBase/ItemText": "アイテムの名前ｘ999",
+ "Base/Title/SubTitleText": "- MESSAGE -",
+ "Base/Title/TitleText": "アイテム受け取り結果"
+}

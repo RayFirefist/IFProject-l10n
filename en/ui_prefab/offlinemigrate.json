@@ -1,0 +1,8 @@
+{
+    "Base/Buttons/Button1/Button1": "Agree",
+    "Base/Buttons/Button2/Button2": "Disagree",
+    "Base/Buttons/Button3/Button3": "Notices",
+    "Base/InnerBase/Message": "In preparation for the transition to the offline version, some data will be adjusted and deleted.\n\n・ Deletion of character voice data\n・ Deletion of collaboration-related data\n・ Deletion of time-limited items\n・ Finalization of pending re-draw gacha results\n・ Other unnecessary data adjustments and deletions for the offline version\n\n※ Please see the notices for details.",
+    "Base/Title/SubTitleText": "- メモリアルVerへの移行について -",
+    "Base/Title/TitleText": "About the Transition to Memorial Ver."
+}

@@ -1,0 +1,15 @@
+{
+ "Base/CharaSerif/SerifLabel/NameText": "キャラクター名前",
+ "Base/LeftObjects1/CampaignGrid/BeginnerBoostGrid/BeginnerBoost/Count/Num": "あと10時間",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Buttons/CancelBtn/Text": "中止",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Buttons/MeetBtn/MeetNowText": "すぐに会う",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Buttons/MeetBtn/MeetText": "会いに行く",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Time/TimeComplete": "12月31日 (日) 23:59",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Time/TimeLeft": "残り 12時間 59分",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Title": "待ち合わせ時刻",
+ "Base/RightObjects1/SmallButtons/Guild/GuildCampaign/Text": "加入で\n報酬GET",
+ "Base/RightObjects1/SmallButtons/TournamentBtn/Time/Remain": "残り99:60",
+ "MyCharaBase/LeftObjects2/CharaInfo/CpGauge/Label": "CPランク",
+ "MyCharaBase/LeftObjects2/CharaInfo/MyCharaName": "WWWWWWWWWWWWWWW",
+ "MyCharaBase/LeftObjects2/CharaInfo/RewardListBtn/RewardList/Text": "CPランク報酬"
+}

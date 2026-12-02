@@ -1,0 +1,8 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/InnerBase/Text": "デイリーハイスコア",
+ "Window/Message": "レイドスコアは、デイリーハイスコアを加算して\n算出されるスコアです。",
+ "Window/RSScore/Text": "合計",
+ "Window/Title/DecorationText": "- RAIDSCORE -",
+ "Window/Title/TitleText": "レイドスコア詳細"
+}

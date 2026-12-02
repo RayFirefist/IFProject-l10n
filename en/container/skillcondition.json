@@ -1,0 +1,108 @@
+{
+ "2": {
+  "rimColor": "FF3C8B",
+  "rimScale": "1",
+  "rimOffset": "-0.1",
+  "effectId": "ef_btl_00000_002_000_00",
+  "effectNode": "Spine"
+ },
+ "3": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "4": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "10001": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "10002": {
+  "rimColor": "FFE26C",
+  "rimScale": "1",
+  "rimOffset": "0",
+  "effectId": "ef_btl_00000_004_000_00",
+  "effectNode": "Spine"
+ },
+ "10003": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0",
+  "effectId": "ef_btl_00000_004_001_00",
+  "effectNode": "Head"
+ },
+ "10004": {
+  "rimColor": "80B7FF",
+  "rimScale": "0.5",
+  "rimOffset": "0.2"
+ },
+ "10005": {
+  "rimColor": "C6CEFF",
+  "rimScale": "1",
+  "rimOffset": "-0.15",
+  "effectId": "ef_btl_00000_004_002_00",
+  "effectNode": "Head"
+ },
+ "10006": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "10007": {
+  "rimColor": "DB5AFF",
+  "rimScale": "1",
+  "rimOffset": "-0.15",
+  "effectId": "ef_btl_00000_004_003_00",
+  "effectNode": "Spine"
+ },
+ "10008": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "10010": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "20001": {
+  "rimColor": "FF3C8B",
+  "rimScale": "1",
+  "rimOffset": "-0.1",
+  "effectId": "ef_btl_00000_002_000_00",
+  "effectNode": "Spine"
+ },
+ "30001": {
+  "rimColor": "369EFF",
+  "rimScale": "1",
+  "rimOffset": "-0.1",
+  "effectId": "ef_btl_00000_003_001_00",
+  "effectNode": "Spine"
+ },
+ "40001": {
+  "rimColor": "E03534",
+  "rimScale": "1",
+  "rimOffset": "-0.15",
+  "effectId": "ef_btl_00000_004_004_00",
+  "effectNode": "Spine"
+ },
+ "40002": {
+  "rimColor": "FF531A",
+  "rimScale": "1",
+  "rimOffset": "0"
+ },
+ "40003": {
+  "rimColor": "FFFFFF",
+  "rimScale": "0",
+  "rimOffset": "0"
+ },
+ "50001": {
+  "rimColor": "5DFFBF",
+  "rimScale": "1",
+  "rimOffset": "-0.15"
+ }
+}

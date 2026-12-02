@@ -1,0 +1,13 @@
+{
+    "Base/Button/Button1/Button1": "OK",
+    "Base/InnerBase/BottomMessage": "※ 1 to 10 characters",
+    "Base/InnerBase/BottomText/NameCanBeChanged/Text": "Player name can be changed later",
+    "Base/InnerBase/BottomText/ProhibitedWord/Text": "This name contains prohibited words",
+    "Base/InnerBase/TopMessage": "Please enter a player name.",
+    "Base/InnerBase/UserName/InputField/Placeholder": "Player Name",
+    "Base/InnerBase/UserName/Name": "WWWWWWWWWW",
+    "Base/Title/SubTitleText": "- プレイヤー名入力 -",
+    "Base/Title/TitleText": "Enter Player Name",
+    "DebugButton/Label": "Skip Tutorial\n(Debug)",
+    "DebugButton2/Label": "Skip Tutorial\n+\nStory Clear\n＋\nObtain All Cards\n(Debug)"
+}

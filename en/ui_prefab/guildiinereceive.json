@@ -1,0 +1,9 @@
+{
+ "Base/BottomWarning/HealCount/HealCountText": "所持上限のためプレゼントボックスへ送られました。",
+ "Base/Buttons/CancelButton/CancelButtonText": "閉じる",
+ "Base/InnerBase/CostBase/PointCost/Label/Text": "MC",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/Fitter/Message1": "組織のメンバーから<color=#13BF86>99</color>回いいねをされて、\nMC×<color=#13BF86>99999999</color>を獲得しました。",
+ "Base/Title/SubTitleText": "- RECEIVED -",
+ "Base/Title/TitleText": "いいね結果"
+}

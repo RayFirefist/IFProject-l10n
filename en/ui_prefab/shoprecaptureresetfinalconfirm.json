@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/CancelButton/Text": "閉じる",
+ "Base/Buttons/DecideButton/Text": "リセットする",
+ "Base/InnerBase/Base/ConsumeMoney/Label": "所持数",
+ "Base/InnerBase/Base/GetMoney/Label": "所持数",
+ "Base/InnerBase/Message": "本当に奪還コインをリセットしてもよろしいですか？\r\n全ての奪還コインは組織コインに変換されます。\r",
+ "Base/Title/SubTitleText": "- EVENTCOIN EXCHANGE -",
+ "Base/Title/TitleText": "リセットと交換の最終確認",
+ "Base/Warning/WarningText": "所持上限です。超過した{0}枚は破棄されます。"
+}

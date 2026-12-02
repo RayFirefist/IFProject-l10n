@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/InnerBase/Money/HaveLabel": "所持数",
+ "Base/Message": "[消費アイテム] を [必要数]消費して\n\r交換所の内容をリセットしますか？",
+ "Base/Title/SubTitleText": "- RESET CONFIRMATION -",
+ "Base/Title/TitleText": "リセット確認"
+}

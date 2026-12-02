@@ -1,0 +1,12 @@
+{
+ "Base/BottomWarning/Warning01/WarningText": "前日からのバトルは日付変更後に終了したため、\n当日分の挑戦としてカウントされました",
+ "Base/BottomWarning/Warning02/WarningText": "挑戦可能チームは毎日5：00にリセットされます。\r",
+ "Base/Buttons/CancelButton/CancelButtonText": "OK",
+ "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/CostBase/TeamCost/Label/Text": "挑戦可能チーム",
+ "Base/InnerBase/Fitter/Message1": "挑戦可能チームがリセットされました。\r\n",
+ "Base/InnerBase/Message2": "※ 無償アイテムを優先して消費します。",
+ "Base/Title/SubTitleText": "-INFORMATION-\n",
+ "Base/Title/TitleText": "挑戦可能チームのリセット通知\r\n"
+}

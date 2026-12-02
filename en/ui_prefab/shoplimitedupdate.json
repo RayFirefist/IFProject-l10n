@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/GaugeBase/Text": "更新回数:",
+ "Base/Message": "更新回数を消費して\nショップの内容を更新しますか？",
+ "Base/Title/SubTitleText": "- UPDATE CONFIRMATION -",
+ "Base/Title/TitleText": "更新確認"
+}

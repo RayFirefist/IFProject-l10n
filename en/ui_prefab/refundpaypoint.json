@@ -1,0 +1,12 @@
+{
+    "Base/Buttons/Button1/Text": "Close",
+    "Base/Buttons/Button2/Text": "About Refunds",
+    "Base/Buttons/Button3/Text": "Refund Procedure",
+    "Base/InnerBase/Labels/Label1/Text": "Unused Gekota Stones (Paid)",
+    "Base/InnerBase/Labels/Label2/BottomWarning/Text": "※ After the scheduled refund acceptance period ends on March 15, 2025 at 23:59, \"Refund Procedures\" will no longer be available.",
+    "Base/InnerBase/Labels/Label2/BottomWarning/Text2": "※ The refund amount is calculated at 1.12 yen per unused Gekota Stone (Paid), rounded up.",
+    "Base/InnerBase/Labels/Label2/Text": "Refund Amount",
+    "Base/Schedual": "Scheduled Refund Period:",
+    "Base/Title/SubTitleText": "- 残り有償ゲコ太石 -",
+    "Base/Title/TitleText": "Remaining Paid Gekota Stones"
+}

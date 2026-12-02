@@ -1,0 +1,20 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/Have/Message": "入手済みのキャラが選択されています",
+ "Base/Have/Message1": "すでに入手済みのキャラは覚醒結晶として交換できます",
+ "Base/Have/Message2": "選択したキャラの覚醒結晶でよろしいですか？",
+ "Base/NoGet/Message": "以下のキャラが選択されています",
+ "Base/NoGet/Message2": "選択したキャラでよろしいですか？",
+ "Base/Title/SubTitleText": "- SELECT CHARACTER CONFIRMATION -",
+ "Base/Title/TitleText": "選択キャラ確認",
+ "BaseOther/Buttons/Button1/Text": "OK",
+ "BaseOther/Buttons/Button2/Text": "キャンセル",
+ "BaseOther/Have/Message": "入手済みのキャラが選択されています",
+ "BaseOther/Have/Message2": "すでに入手済みのキャラは覚醒結晶として交換できます",
+ "BaseOther/Have/Message3": "以下の未入手キャラがいますが\n選択したキャラの覚醒結晶でよろしいですか？",
+ "BaseOther/NoGet/Message": "以下のキャラが選択されています",
+ "BaseOther/NoGet/Message2": "以下の未入手キャラがいますが\n選択したキャラでよろしいですか？",
+ "BaseOther/Title/SubTitleText": "- SELECT CHARACTER CONFIRMATION -",
+ "BaseOther/Title/TitleText": "選択キャラ確認"
+}

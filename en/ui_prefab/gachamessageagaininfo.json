@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/Button3/Button2": "閉じる",
+ "Base/InnerBase/Layout/Message1": "未確定の引き直しガチャがあります",
+ "Base/InnerBase/Layout/Message2": "ガチャ名",
+ "Base/InnerBase/Layout/Message3": "内容は「メニュー＞ガチャ獲得履歴」をご確認ください\n内容は「メニュー＞ガチャ獲得履歴」をご確認ください\n内容は「メニュー＞ガチャ獲得履歴」をご確認ください",
+ "Base/InnerBase/Layout/PiriodoArea/Piriodo/Text": "終了時刻：YYYY/MM/DD XX:XX",
+ "Base/InnerBase/Layout/Warning/WarningText": "※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "インフォメーション"
+}

@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/SortName": "表示順",
+ "Base/Title/SubTitleText": "- SORT -",
+ "Base/Title/TitleText": "ソート",
+ "Base/Toggles/Rule1/Label": "レアリティ順",
+ "Base/Toggles/Rule2/Label": "50音順",
+ "Base/Toggles/Rule3/Label": "入手順"
+}

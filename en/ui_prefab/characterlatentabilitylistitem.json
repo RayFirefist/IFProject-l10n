@@ -1,0 +1,7 @@
+{
+    "Base/HaveItem/Text": "Owned",
+    "Base/NeedItem/Text": "Required",
+    "Base/PotentialTitle/SkillName": "Latent Ability Name",
+    "Base/Rank/Text": "Rank",
+    "Base/UseBtn/Text": "Upgrade"
+}

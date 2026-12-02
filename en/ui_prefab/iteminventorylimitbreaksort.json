@@ -1,0 +1,20 @@
+{
+    "Panel/Button1/Button1": "OK",
+    "Panel/Button2/Button2": "Cancel",
+    "Panel/Title/DecorationText": "- フィルタ・ソート -",
+    "Panel/Title/TitleText": "Filter / Sort",
+    "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/InputField/Placeholder": "Enter character name",
+    "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/Name": "WWWWWWWWWW",
+    "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/NameToggle/Label": "Character Name",
+    "Panel/ToggleRoot/FilterPanel/Panel/StarCount/Label": "Stars",
+    "Panel/ToggleRoot/FilterPanel/Panel/Type/ASSISTToggle/Label": "Assist",
+    "Panel/ToggleRoot/FilterPanel/Panel/Type/BattleToggle/Label": "Battle",
+    "Panel/ToggleRoot/FilterPanel/Panel/Type/Label": "Type",
+    "Panel/ToggleRoot/FilterPanel/Title/Text": "Filter",
+    "Panel/ToggleRoot/SortPanel/Panel/AvailableToggle/ToggleTarget/Label": "Character",
+    "Panel/ToggleRoot/SortPanel/Panel/GradeToggle/ToggleTarget/Label": "Type",
+    "Panel/ToggleRoot/SortPanel/Panel/RankToggle/ToggleTarget/Label": "Rarity",
+    "Panel/ToggleRoot/SortPanel/Panel/RarityToggle/ToggleTarget/Label": "Owned",
+    "Panel/ToggleRoot/SortPanel/Title/Text": "Sort By",
+    "Panel/ToggleRoot/SubButton/Text": "Reset"
+}

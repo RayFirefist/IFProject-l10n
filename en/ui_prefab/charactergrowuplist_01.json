@@ -1,0 +1,17 @@
+{
+ "ChangeInfo/InfoLabel": "キャラランク",
+ "EditOverlay/Scaler/TextL": "お\n気\nに\n入\nり\n設\n定\n中",
+ "EditOverlay/Scaler/TextR": "お\n気\nに\n入\nり\n設\n定\n中",
+ "FavoriteButton/Button/Label": "設定",
+ "FavoriteRegistrationBtn/CancelButton/Button/Label": "キャンセル",
+ "FavoriteRegistrationBtn/FinishButton/Label": "設定完了",
+ "FilterButton/Button/Label": "ソート",
+ "ListBase/CautionText": "絞り込みに該当するキャラクターはいません",
+ "PairInfo/Image/PairType": "設定中\n<size=18>アシスト</size>",
+ "PairInfo/Position/Position": "メインメンバー",
+ "ToggleGroup/Asisst/Background/Checkmark/LabelOn": "アシストキャラ",
+ "ToggleGroup/Asisst/Label": "アシストキャラ",
+ "ToggleGroup/Battlle/Background/Checkmark/LabelOn": "バトルキャラ",
+ "ToggleGroup/Battlle/Label": "バトルキャラ",
+ "TortalInfo/TotalInfo": "<size=22\n\n\n>099</size>/999"
+}

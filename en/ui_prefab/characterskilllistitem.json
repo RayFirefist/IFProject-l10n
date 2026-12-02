@@ -1,0 +1,9 @@
+{
+    "Base/NeedMc/Text": "Required",
+    "Base/Rank/Text": "Rank",
+    "Base/SkillTitle/SkillName": "Skill Name",
+    "Base/SpecialTitle/SkillName": "Special Name",
+    "Base/SuperSpecialTitle/SkillName": "Special Name",
+    "Base/UseBtn/Text": "Upgrade",
+    "OuterTitle/Text": "Skill Upgrade"
+}

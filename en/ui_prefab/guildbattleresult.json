@@ -1,0 +1,16 @@
+{
+ "ResultUI/Details/Base/HPLabel": "残りHP",
+ "ResultUI/Details/Base/Title/Text": "戦闘結果",
+ "ResultUI/Details/Base/TotalDamage/LabelText": "トータルダメージ(割合)",
+ "ResultUI/NextButton/Label": "NEXT",
+ "ResultUI/Score/Score/BaseScore/Label": "基本スコア",
+ "ResultUI/Score/Score/DailyBonus/Label": "合計討伐数ボーナス",
+ "ResultUI/Score/Score/EventBoost/Label": "キャラクターボーナス",
+ "ResultUI/Score/Score/OrganizationBonus/Label": "参加ボーナス",
+ "ResultUI/Score/Score/RankBonus/Label": "ランクボーナス",
+ "ResultUI/Score/Score/SurvivalBonus/Label": "生存ボーナス",
+ "ResultUI/Score/Score/Title/Text": "内訳詳細\n",
+ "ResultUI/Top/Rank/RankText": "Rank",
+ "ResultUI/Top/TotalScore/Label": "スコア",
+ "ResultUI/Top/TotalScore/ScoreNum": "0<color=#49E0AE>(+999%)</color>"
+}

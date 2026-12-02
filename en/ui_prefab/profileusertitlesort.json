@@ -1,0 +1,10 @@
+{
+    "Base/Buttons/Button1/Button1": "OK",
+    "Base/Buttons/Button3/Button3": "Cancel",
+    "Base/SortName": "Sort By",
+    "Base/Title/SubTitleText": "- ソート -",
+    "Base/Title/TitleText": "Sort",
+    "Base/Toggles/Rule1/Label": "Rarity",
+    "Base/Toggles/Rule2/Label": "Kana Order",
+    "Base/Toggles/Rule3/Label": "Obtained"
+}

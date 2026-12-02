@@ -1,0 +1,20 @@
+{
+ "Base/Bottom/Consumption/Black/Text": "獲得数",
+ "Base/Bottom/Consumption/Blue/Text": "獲得数",
+ "Base/Bottom/Consumption/Green/Text": "獲得数",
+ "Base/Bottom/Consumption/Purple/Text": "獲得数",
+ "Base/Bottom/Consumption/Red/Text": "獲得数",
+ "Base/Bottom/Consumption/White/Text ": "獲得数",
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button2/Button2": "キャンセル",
+ "Base/Message": "以下の覚醒結晶を全て分解しますか？",
+ "Base/Title/SubTtileText": "- CONFIRMATION -",
+ "Base/Title/TitleText": "まとめて分解確認",
+ "Old/Bottom/Consumption/AssistLimitBreakPiece/Blue/HaveLabel": "所持数",
+ "Old/Bottom/Consumption/BattleLimitBreakPiece/Red/HaveLabel": "所持数",
+ "Old/Buttons/Button1/Button1": "OK",
+ "Old/Buttons/Button2/Button2": "キャンセル",
+ "Old/Message": "以下の覚醒結晶を全て分解しますか？",
+ "Old/Title/SubTtileText": "- CONFIRMATION -",
+ "Old/Title/TitleText": "まとめて分解確認"
+}

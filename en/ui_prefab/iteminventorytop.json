@@ -1,0 +1,23 @@
+{
+    "Scaler/Base/InnerBase/NoItemText": "You have no items",
+    "Scaler/Base/ItemView/ItemView/Bottom/LimitBreakInfo/RarityLabel/Label/LabelText": "Rarity",
+    "Scaler/Base/ItemView/ItemView/Bottom/LimitBreakInfo/TypeLabel/Label/LabelText": "Type",
+    "Scaler/Base/ItemView/ItemView/Bottom/LimitBreakInfo/TypeLabel/Label/Text": "Assist",
+    "Scaler/Base/ItemView/ItemView/Bottom/LimitWarningText/Text": "Valid until: YYYY/MM/DD hh:mm",
+    "Scaler/Base/ItemView/ItemView/Bottom/SaleButton/Text": "Sell",
+    "Scaler/Base/ItemView/ItemView/Bottom/SellPrice/Label/Text": "Sell Price",
+    "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/GrowTarget/Label/LabelText": "Growth Target",
+    "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/GrowTarget/Label/Text": "Strength",
+    "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/MaterialLevel/Label/LabelText": "Material Level",
+    "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/MaterialLevel/Label/Text": "Lv. 10",
+    "Scaler/Base/ItemView/ItemView/Bottom/UseButton/Text": "Use",
+    "Scaler/Base/ItemView/ItemView/Bottom/WarningText/Text": "Crystals can be dismantled after growing to ★6",
+    "Scaler/Base/ItemView/ItemView/Top/ItemName": "Item Name 890123456789\n8123456",
+    "Scaler/Base/NoItemSelectText": "Select an\nitem",
+    "Scaler/LimitBreakMultipleSellButton/Text": "Bulk Dismantle",
+    "Scaler/OrderBtn/Text": "Asc ",
+    "Scaler/SortButton/Text": "Sort",
+    "Scaler/TabRoot/TabItem/Text": "Items",
+    "Scaler/TabRoot/TabLimitBreak/Text": "Crystals",
+    "Scaler/TabRoot/TabMaterial/Text": "Materials"
+}

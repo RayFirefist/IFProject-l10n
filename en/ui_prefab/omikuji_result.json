@@ -1,0 +1,12 @@
+{
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "ランクアップ!",
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/CardRoot/RankUpAnimation/ExpRankUp": "ランクアップ!",
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/LimitLabel/Text": "有効期限<size=13>あり</size>",
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/PurchaseLabel/Text": "有償",
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/StatusUpTicket/Grade": "g999",
+ "Right/Result/01/InnerBase/Item/ItemIcon/Body/StatusUpTicket/Rank": "r999",
+ "Right/Result/01/InnerBase/LuckyItem": "【ラッキーアイテム】WWWWWWWWWWWW",
+ "Right/Result/01/InnerBase/WarningText/Text": "ゲコ太石はプレゼントボックスに送られます。",
+ "Right/Result/02/InnerBase/LuckyItem": "【ラッキーアイテム】WWWWWWWWWWWW"
+}

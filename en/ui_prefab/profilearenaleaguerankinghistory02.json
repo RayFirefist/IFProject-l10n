@@ -1,0 +1,10 @@
+{
+ "Base/Btn/Button3": "閉じる",
+ "Base/InnerBase/InfomationText": "対象者となるプレイヤーが存在しません",
+ "Base/RankListBtn/Label": "１位～",
+ "Base/RankListBtn/Template/Viewport/Content/Item/Item Label": "257位～",
+ "Base/TabRoot/Tab01/Text": "一部トーナメント進出プレイヤー",
+ "Base/TabRoot/Tab02/Text": "二部トーナメント進出プレイヤー",
+ "Base/Title/SubTitleText": "- MAINBATTLE RANKING-",
+ "Base/Title/TitleText": "異能頂上決戦ランキング"
+}

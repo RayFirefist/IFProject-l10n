@@ -1,0 +1,20 @@
+{
+ "01/Base/DayText": "1日目",
+ "01/Base/ExchangeButton/Text": "交換所へ",
+ "01/Base/ExchangeListButton/Text": "交換アイテム一覧",
+ "01/Base/FinishedText": "ログインボーナス期間は終了しました",
+ "01/Base/LoginBonusButton/Text": "ログインボーナス報酬",
+ "01/Base/NowLoginText": "現在の連続ログイン",
+ "01/Base/NumberText": "100本GET！",
+ "01/Base/TodaysLoginText": "明日のログインで",
+ "01/Label/Text": "集めたジュースで豪華アイテムと交換しよう！",
+ "01/Schedule/ScheduleLoginTitle": "連続ログインボーナス期間:",
+ "01/Schedule/ScheduleOpenTitle": "交換所オープン期間:",
+ "02_Gekota/Base/DayText": "1日目",
+ "02_Gekota/Base/FinishedText": "ログインボーナス期間は終了しました",
+ "02_Gekota/Base/LoginBonusButton/Text": "ログインボーナス報酬",
+ "02_Gekota/Base/NowLoginText": "現在の連続ログイン",
+ "02_Gekota/Base/TodaysLoginText": "明日のログインで",
+ "02_Gekota/Label/Text": "連続ログインしてゲコ太石をゲットしよう！",
+ "02_Gekota/Schedule/ScheduleLoginText": "連続ログインボーナス期間:"
+}

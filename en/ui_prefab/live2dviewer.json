@@ -1,0 +1,18 @@
+{
+ "CharaSerif/SerifLabel/NameText": "キャラクター名前",
+ "CharacterSelectDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "CubismSetting/ResetButton/Text": "Reset",
+ "CubismSetting/Scale/Input/Placeholder": "Enter text...",
+ "CubismSetting/Scale/Text": "Scale",
+ "CubismSetting/SwitchTarget/Text": "対象切替",
+ "CubismSetting/Target/Text": "編集対象",
+ "CubismSetting/X/Input/Placeholder": "Enter text...",
+ "CubismSetting/X/Text": "X",
+ "CubismSetting/Y/Input/Placeholder": "Enter text...",
+ "CubismSetting/Y/Text": "Y",
+ "FaceSelectDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "ReactionButton/Text": "再生",
+ "ReactionDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "VoiceID/Image/Text": "Voice\nID",
+ "VoiceID/InputVoiceID/Placeholder": "Enter text..."
+}

@@ -1,0 +1,13 @@
+{
+ "Base/BattleInfoButton/BattleInfoButton": "バトル補足",
+ "Base/BottomWarning/HealCountText": "この挑戦は追加挑戦となります",
+ "Base/Buttons/CancelButton/CancelButton": "キャンセル",
+ "Base/Buttons/OKButton/OKButton": "挑戦する",
+ "Base/Title/SubTitleText": "- CHALLENGE START -",
+ "Base/Title/TitleText": "挑戦の確認",
+ "Base/TopText1": "以下のチームで挑戦しますか？",
+ "Base/UserInfo/CharacterBonus/Damage/EffectName": "ダメージ量アップ\n",
+ "Base/UserInfo/CharacterBonus/Element/EffectName": "ボーナスレベル",
+ "Base/UserInfo/CharacterBonus/HP/EffectName": "HPアップ\n",
+ "Base/UserInfo/CharacterBonus/Score/EffectName": "スコア獲得量アップ\n"
+}

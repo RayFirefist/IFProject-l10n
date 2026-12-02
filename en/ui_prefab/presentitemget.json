@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button1/Text": "肯定的ボタン",
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/Icon/Amount": "x999",
+ "Base/InnerBase/ItemText": "アイテム名　×999",
+ "Base/Text/BottomText/Text": "プレゼントを受け取りました。",
+ "Base/Text/WarningText_01/Text": "アイテムボックスはアイテム一覧で使用できます",
+ "Base/Text/WarningText_02/Text": "所持数の上限により受け取れないアイテムがありました",
+ "Base/Title/DecorationText": "- RECEIVED RESULT -",
+ "Base/Title/TitleText": "受け取り結果"
+}

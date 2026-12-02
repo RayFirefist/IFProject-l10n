@@ -1,0 +1,16 @@
+{
+ "Btn/01Join/Comment/Text": "組織コメント４０文字\n",
+ "Btn/02Scout/ButtonArea/BlackBtn/Button3": "拒 否",
+ "Btn/02Scout/ButtonArea/BlueBtn/Button1": "加 入",
+ "Btn/02Scout/ButtonArea/WhiteBtn/Button2": "申 請",
+ "Btn/03Common/BlackBtn/Button3": "拒 否",
+ "Btn/03Common/BlueBtn/Button1": "O K",
+ "Btn/03Common/WhiteBtn/Button2": "キャンセル",
+ "Btn/04JoinRequest/BlackBtn/Button3": "拒 否",
+ "Btn/04JoinRequest/BlueBtn/Button1": "取り消し",
+ "Btn/04JoinRequest/WhiteBtn/Button2": "キャンセル",
+ "Btn/MemberNum": "99/99人",
+ "Btn/Policy/PolicyLabel": "活動方針\n",
+ "Btn/Terms/TermsLabel": "加入条件",
+ "Btn/Time/TimeLabel": "活動時間"
+}

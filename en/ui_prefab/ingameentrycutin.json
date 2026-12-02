@@ -1,0 +1,8 @@
+{
+ "BossEntryEvent_01/Text": "STAGE BOSS APPROACHING !",
+ "BossEntryEvent_02/LeftTopObject/LabelBoxBottom/Text": "WARNING!! BOSS ENGAGE!! WARNING!!  BOSS ENGAGE!! WARNING!! ",
+ "BossEntryEvent_02/LeftTopObject/LabelBoxTop/Text": "WARNING!! BOSS ENGAGE!! WARNING!! BOSS ENGAGE!! BOSS ENGAGE!! WARNING!! ",
+ "BossEntryEvent_02/NameFrame/BossNameNoRuby": "一方通行アクセラレータ最大２０文字入るよ",
+ "BossEntryEvent_02/NameFrame/BossNameRuby": "<ruby=aaaaaa>一方通行</ruby>アクセラレータ<ruby=さいだい>最大</ruby>２０文字入るよ",
+ "BossEntryEvent_02/NameFrame/NickName": "異名が入る最大１０文字"
+}

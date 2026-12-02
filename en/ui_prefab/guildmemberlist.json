@@ -1,0 +1,16 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/CampaignBadge/Num": "あと<size=20>◯</size>名加入で\n報酬◯が成立！",
+ "Base/CampaignInfo/InfoBtn/BtnImage/Text": "i",
+ "Base/CampaignInfo/Message/Text": "メンバー増員キャンペーン開催中！",
+ "Base/Param1/Num": "<color=#cccccc>00</color>999",
+ "Base/Param1/Text": "現在のメンバー",
+ "Base/Param2/Num": "<color=#cccccc>00</color>999",
+ "Base/Param2/Text": "最大メンバー",
+ "Base/Param3/Num": "<color=#cccccc>00</color>999",
+ "Base/Param3/Text": "今日の出席メンバー",
+ "Base/SortButton/Text": "最終プレイ:▲昇順",
+ "Base/Title/SubTitleText": "- MEMBER LIST -",
+ "Base/Title/TitleText": "組織メンバーリスト"
+}

@@ -1,0 +1,9 @@
+{
+ "Base/CloseButton/Text": "閉じる",
+ "Base/HelpMessage/Text": "マップボーナスはチーム編成にセットされたキャラクター単体に効果が発動します。",
+ "Base/Schedule/DateTimeTitle": "開催期間",
+ "Base/Tab/Tab01/Text": "バトルマップ",
+ "Base/Tab/Tab02/Text": "デイリースケジュール",
+ "Base/Title/DecorationText": "- SCHEDULE -",
+ "Base/Title/TitleText": "スケジュール"
+}

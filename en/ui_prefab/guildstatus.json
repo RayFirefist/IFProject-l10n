@@ -1,0 +1,15 @@
+{
+ "Base/Badge/1LineBase/BadgeBG/BadgeText": "開催中！",
+ "Base/Buttons/Button1/Text": "申請する",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/GuildAttendanceBonusButton/Text": "組織出席ボーナス",
+ "Base/Title/SubTitleText": "- GUILD INFORMATION -",
+ "Base/Title/TitleText": "組織情報",
+ "Base/VerticalGroup/Contents/HistoryBase/InnerBase/HistoryEmpty": "戦歴はありません",
+ "Base/VerticalGroup/Contents/InformationBase/Comment/Label": "組織からのコメント",
+ "Base/VerticalGroup/Contents/InformationBase/Comment/Text": "WWWWWWWWWW\nWWWWWWWWWW\nWWWWWWWWWW\nWWWWWWWWWW",
+ "Base/VerticalGroup/Contents/Tabs/Tab1/Text": "組織",
+ "Base/VerticalGroup/Contents/Tabs/Tab2/Text": "メンバー",
+ "Base/VerticalGroup/Contents/Tabs/Tab3/Text": "戦歴",
+ "Base/VerticalGroup/Message": "【組織名】に対して<color=#FF0060>加入申請</color>を行います。"
+}

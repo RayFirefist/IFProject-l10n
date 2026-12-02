@@ -1,0 +1,10 @@
+{
+ "Base/BottomButtons/Button/Button3": "閉じる",
+ "Base/Button2/Text": "年齢設定確認と使用額\r",
+ "Base/InnerBase/PresentNoneMessage": "利用履歴はありません。",
+ "Base/TabRoot/TabProfile/Text": "ゲコ太石入手",
+ "Base/TabRoot/TabProgress/Text": "ゲコ太石使用",
+ "Base/Title/SubTitleText": "- SHOP HISTORY -",
+ "Base/Title/TitleText": "履歴",
+ "Base/TopText": "※過去100件まで表示"
+}

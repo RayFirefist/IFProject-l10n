@@ -1,0 +1,11 @@
+{
+ "Base/BottomWarning/Warning/WarningText": "本日の回復可能回数: 30/30回",
+ "Base/BottomWarning2/Warning01/WarningText": "前日からのバトルは日付変更後に終了したため、\n当日分の挑戦としてカウントされました",
+ "Base/BottomWarning2/Warning02/WarningText": "挑戦可能チームは毎日5：00にリセットされます。\r",
+ "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/CostBase/TeamCost/Label/Text": "挑戦可能チーム",
+ "Base/InnerBase/Fitter/Message1": "Message",
+ "Base/InnerBase/Message2": "※ 無償アイテムを優先して消費します。",
+ "Base/Title/SubTitleText": "- STAMINA RECOVERY -"
+}

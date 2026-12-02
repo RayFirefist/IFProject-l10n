@@ -1,0 +1,21 @@
+{
+    "Base/Buttons/Button1/_Button1": "OK",
+    "Base/Buttons/Button3/_Button3": "Cancel",
+    "Base/NoVoiceCheck/DataSize2": "( XXXX MB )",
+    "Base/NoVoiceCheck/MiddleMessage2": "Voice data will also be downloaded.\n",
+    "Base/NoVoiceCheck/NoBottomWarning/01/Text01": "Story voice data is deleted each time the app is launched.",
+    "Base/NoVoiceCheck/NoBottomWarning/02/Text02": "Story scene graphics are deleted each time the app is launched.",
+    "Base/NoVoiceCheck/TopMessage": "Downloading additional data.\n(You can also perform a bulk download in advance from the \"Menu\")",
+    "Base/StorySkipCheck/DataSize3": "( XXXX MB )",
+    "Base/StorySkipCheck/TopMessage": "Downloading additional data.\n(You can also perform a bulk download in advance from the \"Menu\")",
+    "Base/Title/SubTitleText": "- 追加データダウンロード -",
+    "Base/Title/TitleText": "Additional Data Download",
+    "Base/YesVoiceCheck/CheckBox/Voice/Label": "Do not ask about voice playback again",
+    "Base/YesVoiceCheck/DataSize": "( XXXX MB )",
+    "Base/YesVoiceCheck/MiddleMessage": "If you play with \"Voice On\", voice data will be downloaded at the same time.\n",
+    "Base/YesVoiceCheck/RadioGroup/NoToggle/Label": "No Voice",
+    "Base/YesVoiceCheck/RadioGroup/YesToggle/Label": "With Voice",
+    "Base/YesVoiceCheck/TopMessage": "Downloading additional data.\n(You can also perform a bulk download in advance from the \"Menu\")",
+    "Base/YesVoiceCheck/YesBottomWarning/01/Text01": "Story voice data is deleted each time the app is launched.",
+    "Base/YesVoiceCheck/YesBottomWarning/02/Text02": "Story scene graphics are deleted each time the app is launched."
+}

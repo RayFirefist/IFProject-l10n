@@ -1,0 +1,15 @@
+{
+ "Base/CloseButton/Button2": "閉じる",
+ "Base/Tabs/Tab1/Text": "前回使用した攻撃チーム",
+ "Base/Tabs/Tab1/TextOn": "前回使用した攻撃チーム",
+ "Base/Tabs/Tab2/Text": "前回使用した防衛チーム",
+ "Base/Tabs/Tab2/TextOn": "前回使用した防衛チーム",
+ "Base/Team1/Title": "チーム１",
+ "Base/Team1/TotalPower/Text": "チーム総戦力",
+ "Base/Team2/Title": "チーム2",
+ "Base/Team2/TotalPower/Text": "チーム総戦力",
+ "Base/Team3/Title": "チーム3",
+ "Base/Team3/TotalPower/Text": "チーム総戦力",
+ "Base/Title/SubTitleText": "- OPPONENT CONFIRMATION  -",
+ "Base/Title/TitleText": "対戦相手確認"
+}

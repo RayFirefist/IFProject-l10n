@@ -1,0 +1,7 @@
+{
+ "Base/Buttons/Button1/Button1": "分解",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/InnerBase/MessageText": "[キャラクタ名７８９０１２]\nの覚醒結晶を分解しようとしています。\n\n\r\r本当に分解しますか？",
+ "Base/Title/SubTitleText": "- MESSAGE -",
+ "Base/Title/TitleText": "分解確認"
+}

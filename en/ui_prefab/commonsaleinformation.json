@@ -1,0 +1,13 @@
+{
+ "Base/BottomButtons/CharaTradeButton/Text": "交換キャラ・商品詳細",
+ "Base/BottomButtons/CheckBox/Text": "今日はこのお知らせを表示しない",
+ "Base/BottomButtons/CloseButton/Button": "閉じる",
+ "Base/Button01/Text": "所持ゲコ太石",
+ "Base/Button02/Text": "使用履歴",
+ "Base/Button03/Text": "資金決済法及び特定商取引法に基づく表示",
+ "Base/BuyButton/Button": "購入する",
+ "Base/ScheduleBase01/Schedule": "販売期間：2020/12/31 00:00 まで",
+ "Base/ScheduleBase02Ticket/Schedule": "チケット使用期限：2020/12/31 00:00",
+ "Base/Title/SubTitleText": "- SHOP INFORMATION -",
+ "Base/Title/TitleText": "ショップからのお知らせ"
+}

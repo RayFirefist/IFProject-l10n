@@ -1,0 +1,11 @@
+{
+ "Base/Button/Button/Button2": "閉じる",
+ "Base/TabRoot /Tab1/Text": "魔術サイド部門",
+ "Base/TabRoot /Tab1/TextOn": "魔術サイド部門",
+ "Base/TabRoot /Tab2/Text": "科学サイド部門",
+ "Base/TabRoot /Tab2/TextOn": "科学サイド部門",
+ "Base/TabRoot /Tab3/Text": "特別部門",
+ "Base/TabRoot /Tab3/TextOn": "特別部門",
+ "Base/Title/SubTitleText": "- REWARDS -",
+ "Base/Title/TitleText": "入賞特典"
+}

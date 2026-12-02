@@ -1,0 +1,15 @@
+{
+ "Base/Bottom/Text/BottomText/Text": "アイテムを受け取りました。",
+ "Base/Bottom/Text/CardLimitBreakWarningText/Text": "すでに入手済みのキャラクターは覚醒結晶に変換されます",
+ "Base/Bottom/Text/GachaUnsettledWarning/Text1/Text": " 未確定のため獲得していません",
+ "Base/Bottom/Text/GachaUnsettledWarning/Text2/Text": "入手済みのものは覚醒結晶に変換されます",
+ "Base/Bottom/Text/GekotaWarningText/Text": "ゲコ太石はプレゼントボックスに送られます。",
+ "Base/Bottom/Text/ItemShortageWarningText/Text": "アイテムが不足しています。",
+ "Base/Bottom/Text/PlayerLvMaxWarningText/Text": "獲得したプレイヤーEXPは試練コインに変換されました。",
+ "Base/Bottom/Text/PresentBoxMaxWarningText/Text": "プレゼントボックスに送られたアイテムがあります。",
+ "Base/Bottom/Text/ToPresentText/Text": "おまけアイテムはプレゼントボックスにて受け取りください",
+ "Base/Bottom/Text/ToPresentText2/Text": "有効期限はYYYY/MM/DD  hh:mmまでです。",
+ "Base/InnerBase/ItemText": "アイテム名　×999",
+ "Base/Title/SubTitleText": "- RECEIVED RESULT -",
+ "Base/Title/TitleText": "アイテム受け取り結果"
+}

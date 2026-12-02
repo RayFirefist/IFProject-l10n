@@ -1,0 +1,12 @@
+{
+ "Base/Button/Button1": "10回使用",
+ "Base/Description/ItemNum/HaveLabel": "所持数",
+ "Base/ItemIcon/Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
+ "Base/ItemIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "ランクアップ!",
+ "Base/ItemIcon/Body/CardRoot/RankUpAnimation/ExpRankUp": "ランクアップ!",
+ "Base/ItemIcon/Body/LimitLabel/Text": "有効期限<size=13>あり</size>",
+ "Base/ItemIcon/Body/PurchaseLabel/Text": "有償",
+ "Base/ItemIcon/Body/StatusUpTicket/Grade": "g999",
+ "Base/ItemIcon/Body/StatusUpTicket/Rank": "r999",
+ "Base/MinusBtn/Text": "ー"
+}

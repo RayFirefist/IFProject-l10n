@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/CancelButton/CancelButton": "キャンセル",
+ "Base/Buttons/OKButton/OKButton": "OK",
+ "Base/Text1": "以下のキャラクターのキャラクターボーナスは反映されません。\r\n",
+ "Base/Title/SubTitleText": "- CHARACTER BONUS -",
+ "Base/Title/TitleText": "キャラクターボーナスの確認",
+ "Base/WarningText1": "学園都市奪還戦イベントのキャラクターボーナスは、\r\n1チームにつき最大6キャラクターまで適用されます。"
+}

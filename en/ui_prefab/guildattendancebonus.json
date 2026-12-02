@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button1/Button2": "閉じる",
+ "Base/InnerBase/Info/Duration/Text": "YYYY/MM/DD(◯)XX:XX～YYYY/MM/DD(◯)XX:XX",
+ "Base/InnerBase/MemberBonus/Num": "昨日の出席メンバー　<size=20>00/00</size>",
+ "Base/InnerBase/MemberBonus/TitleBase/Title": "組織メンバー出席数ボーナス",
+ "Base/InnerBase/PersonalBonus/Label1/Title": "12月　第1.2週目　12月　第1.2週目",
+ "Base/InnerBase/PersonalBonus/Label2/Title": "達成報酬",
+ "Base/InnerBase/PersonalBonus/TitleBase/Title": "個人累計組織出席ボーナス",
+ "Base/Title/SubTitleText": "- ATTENDANCE BONUS -",
+ "Base/Title/TitleText": "組織出席ボーナス"
+}

@@ -1,0 +1,13 @@
+{
+ "SafeArea/Enemy/Arena/Enemy/EnemyLabel1": "ENEMY",
+ "SafeArea/Enemy/Arena/Enemy/EnemyLabel2/Label": "体",
+ "SafeArea/Enemy/Arena/Turn/TurnLabel": "TURN",
+ "SafeArea/Enemy/FreeQuest/EnemyHP/Gauge/Label": "BOSS HP",
+ "SafeArea/Enemy/FreeQuest/EnemyHP/Gauge/LabelTotal": "BOSS TOTAL",
+ "SafeArea/Enemy/FreeQuest/EnemyHP/Rank/RankLabel": "Rank",
+ "SafeArea/Enemy/FreeQuest/Turn/TurnLabel": "TURN",
+ "SafeArea/Enemy/Header/Enemy/EnemyLabel1": "ENEMY",
+ "SafeArea/Enemy/Header/Enemy/EnemyLabel2/Label": "体",
+ "SafeArea/Enemy/Header/Turn/TurnLabel": "TURN",
+ "SafeArea/Enemy/Header/Wave/WaveLabel": "WAVE"
+}

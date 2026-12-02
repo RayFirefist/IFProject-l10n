@@ -1,0 +1,22 @@
+{
+ "Onscreen01/Bonus/BonusIcon/Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
+ "Onscreen01/Bonus/BonusIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "ランクアップ!",
+ "Onscreen01/Bonus/BonusIcon/Body/CardRoot/RankUpAnimation/ExpRankUp": "ランクアップ!",
+ "Onscreen01/Bonus/BonusIcon/Body/LimitLabel/Text": "有効期限<size=13>あり</size>",
+ "Onscreen01/Bonus/BonusIcon/Body/PurchaseLabel/Text": "有償",
+ "Onscreen01/Bonus/BonusIcon/Body/StatusUpTicket/Grade": "g999",
+ "Onscreen01/Bonus/BonusIcon/Body/StatusUpTicket/Rank": "r999",
+ "Onscreen01/Bonus/BonusLabel": "クエストクリアチケット",
+ "Onscreen01/ButtonBase/Buttons02/StepupInfo/StepupInfoLabel01": "残りセット数",
+ "Onscreen01/ButtonBase/Buttons02/StepupInfo/StepupInfoLabel02": "残り[99]回",
+ "Onscreen01/CardListBtn/Label": "提供割合",
+ "Onscreen01/CharacterDetailBtn/Label": "キャラ詳細",
+ "Onscreen01/GachaPTBtn/Label": "ゲコ太メダル交換",
+ "Onscreen01/Info/Info/Item/HaveGachaPTLabel/Label": "所持数",
+ "Onscreen01/Info/Info/Item/HaveItemLabel/Label": "所持数",
+ "Onscreen01/Info/Info/Item/HaveItemLabel02/Label": "所持数",
+ "Onscreen01/Info/Info/Money/FreeMoneyBase/Label": "無償",
+ "Onscreen01/Info/Info/Money/PayMoneyBase/Label": "有償",
+ "Onscreen01/LineupBase/Detail/Label": "ガチャ詳細",
+ "Onscreen02/LineupBtn/Open/Text": "Lineup"
+}

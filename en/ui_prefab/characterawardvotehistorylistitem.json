@@ -1,0 +1,6 @@
+{
+ "Base/AgainButton/Button": "もう一度\n投票する",
+ "Base/NumberOfVotes/Label/Text": "個人票",
+ "Base/VotingTime/Text": "投票時刻",
+ "Base/VotingTime/Time": "HH:MM"
+}

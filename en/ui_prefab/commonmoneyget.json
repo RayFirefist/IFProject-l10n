@@ -1,0 +1,8 @@
+{
+ "Base/BottomWarning/Warning/WarningText": "本日の回復可能回数: 30/30回",
+ "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/Fitter/Message1": "Message",
+ "Base/InnerBase/Message2": "※ 無償アイテムを優先して消費します。",
+ "Base/Title/SubTitleText": "- STAMINA RECOVERY -"
+}

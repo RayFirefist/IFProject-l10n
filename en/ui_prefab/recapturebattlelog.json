@@ -1,0 +1,7 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/InnerBase/BlankMsg": "奪還ログはありません。",
+ "Window/MaxWarningText/Text": "最新の奪還ログが50件表示されます。",
+ "Window/Title/DecorationText": "- RECAPTURE BATTLE LOG -",
+ "Window/Title/TitleText": "奪還ログ"
+}

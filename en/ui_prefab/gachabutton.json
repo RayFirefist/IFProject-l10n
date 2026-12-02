@@ -1,0 +1,13 @@
+{
+ "Button/Badge/Base/BadgeBG/BadgeText": "2以上1人確定",
+ "Button/Badge/Base/BadgeBG/StepText": "STEP1 ",
+ "Button/Disable/Overlay/DisableLabel": "本日分は\r\n引き終わりました\r",
+ "Button/ItemCostCenter": "無料",
+ "Button/Limit/Text1": "日",
+ "Button/Limit/Text2": "回",
+ "Button/Limit/Text3": "有償限定",
+ "Button/Normal/Text1": "回",
+ "Button/Normal/Text2": "ガチャる",
+ "Button/Pay/Text1": "回",
+ "Button/Pay/Text2": "有償限定"
+}

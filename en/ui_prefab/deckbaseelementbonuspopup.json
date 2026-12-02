@@ -1,0 +1,19 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/Info/Text": "拠点で設定された属性のバトルとアシストのキャラクターが\nチームに多いほど高い効果が得られます。\n\n・チーム内全てのキャラクターの与えるダメージが増加\n・バトル開始時にSPが増加\n\n",
+ "Window/Info/Title/Text": "属性編成ボーナス(拠点)とは",
+ "Window/InnerBase/Item01/Activate": "バトル開始時SP＋50%",
+ "Window/InnerBase/Item01/Bonus": "ボーナスレベル<size=19>1</size>",
+ "Window/InnerBase/Item01/CharacterNum/Text": "1～5名",
+ "Window/InnerBase/Item02/Activate": "バトル開始時SP＋150%",
+ "Window/InnerBase/Item02/Bonus": "ボーナスレベル<size=19>2</size>",
+ "Window/InnerBase/Item02/CharacterNum/Text": "6～10名",
+ "Window/InnerBase/Item03/Activate": "バトル開始時SP＋200%",
+ "Window/InnerBase/Item03/Bonus": "ボーナスレベル<size=19>3</size>",
+ "Window/InnerBase/Item03/CharacterNum/Text": "11～12名",
+ "Window/Lv/Text": "ボーナスレベル",
+ "Window/LvInfo": "赤属性のキャラクターを\nあと<color=#ff0060>X</color>名加えるとボーナスレベルXになります。\n",
+ "Window/Title/DecorationText": "- BASE ELEMENT BONUS -",
+ "Window/Title/TitleText": "属性編成ボーナス(拠点)",
+ "Window/Warning/Text": "挑戦する【拠点】ごとに、要求される属性が変わります。"
+}

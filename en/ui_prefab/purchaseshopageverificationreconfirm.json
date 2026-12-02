@@ -1,0 +1,11 @@
+{
+ "Base/Ago": "2017年 12月 生まれ",
+ "Base/BottomWarning/Text": "一度登録した生年月は変更できません。",
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button3/Text": "キャンセル",
+ "Base/Text": "年齢は月単位で数えており、年齢到達月の翌月を満年齢としています。\n未成年の方は購入に法定代理人（両親等）の同意が必要です。",
+ "Base/Title/SubTitleText": "- AGE CONFIRMATION -",
+ "Base/Title/TitleText": "生年月の登録",
+ "Base/TopText": "以下の生年月で登録します。",
+ "Base/limit": "1ヶ月の購入上限は5000円です。\r"
+}

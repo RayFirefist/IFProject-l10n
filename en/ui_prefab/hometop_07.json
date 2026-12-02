@@ -1,0 +1,22 @@
+{
+ "Base/CharaSerif/SerifLabel/NameText": "キャラクター名前",
+ "Base/LeftObjects1/Campaign/01CloseType/IconList3orless/BeginnerBoostGrid/BeginnerBoost/Count/Num": "あと1日",
+ "Base/LeftObjects1/Campaign/01CloseType/IconList3orless/PLvSupportGrid/PLvSupport/Count/Num": "PLv.999まで",
+ "Base/LeftObjects1/Campaign/01CloseType/IconList4more/Viewport/CampaignGridLine/BeginnerBoostGrid/BeginnerBoost/Count/Num": "あと1日",
+ "Base/LeftObjects1/Campaign/01CloseType/IconList4more/Viewport/CampaignGridLine/PLvSupportGrid/PLvSupport/Count/Num": "PLv.999まで",
+ "Base/LeftObjects1/Campaign/02OpenType/CampaignGrid/BeginnerBoostGrid/BeginnerBoost/Count/Num": "あと1日",
+ "Base/LeftObjects1/Campaign/02OpenType/CampaignGrid/PLvSupportGrid/PLvSupport/Count/Num": "PLv.999まで",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Buttons/CancelBtn/Text": "中止",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Buttons/MeetBtn/MeetNowText": "すぐに会う",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Buttons/MeetBtn/MeetText": "会いに行く",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Time/TimeComplete": "12月31日 (日) 23:59",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Time/TimeLeft": "残り 12時間 59分",
+ "Base/RightObjects1/MyCharaAppointmentTimer/Title": "待ち合わせ時刻",
+ "Base/RightObjects1/SmallButtons/ArenaLeagueBtn/Badge/Text": "対戦終了 結果をみる",
+ "Base/RightObjects1/SmallButtons/ArenaLeagueBtn/Time/Remain": "対戦終了まで\n残り99:60",
+ "Base/RightObjects1/SmallButtons/Guild/GuildCampaign/Text": "加入で\n報酬GET",
+ "Base/RightObjects1/SmallButtons/TournamentBtn/Time/Remain": "残り99:60",
+ "MyCharaBase/LeftObjects2/CharaInfo/CpGauge/Label": "CPランク",
+ "MyCharaBase/LeftObjects2/CharaInfo/MyCharaName": "WWWWWWWWWWWWWWW",
+ "MyCharaBase/LeftObjects2/CharaInfo/RewardListBtn/RewardList/Text": "CPランク報酬"
+}

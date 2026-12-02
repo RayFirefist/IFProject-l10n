@@ -1,0 +1,7 @@
+{
+ "RightRectScaler/List/DurationText/Remain": "あと◯◯時間",
+ "RightRectScaler/List/DurationText/Text": "交換可能期間 ：",
+ "RightRectScaler/List/InnerBase/Empty": "開放されていないショップです。\n開放後にラインナップが表示されます。",
+ "RightRectScaler/List/WarningText/Text_01": "「ジュース」は期限付きのアイテムです。",
+ "RightRectScaler/List/WarningText/Text_02": "キャンペーンが終了すると破棄されますのでご注意ください。"
+}

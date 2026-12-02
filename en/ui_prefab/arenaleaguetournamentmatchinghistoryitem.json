@@ -1,0 +1,12 @@
+{
+ "Btn/BattlePoints/Num": "<color=#808080>0</color>999999\n",
+ "Btn/BattlePoints/Text": "デイリーバトルポイント",
+ "Btn/ClassPoints/Num": "<color=#808080>0</color>999999\n",
+ "Btn/ClassPoints/Text": "クラス値",
+ "Btn/DetailBtn/Label": "対戦詳細",
+ "Btn/Ranking/LowRank": "9999999i",
+ "Btn/Status/PlayerLvNum": "<color=#808080>0</color>99",
+ "Btn/Status/PlayerName": "プレイヤー名前文字数",
+ "Btn/WinLose/Num": "2勝1敗\n",
+ "Btn/WinLose/Text": "勝敗"
+}

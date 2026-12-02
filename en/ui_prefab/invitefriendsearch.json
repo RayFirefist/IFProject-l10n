@@ -1,0 +1,8 @@
+{
+ "Base/Button/Button1/Button1": "キャンセル",
+ "Base/Button/Button2/Button2": "検索する",
+ "Base/Input/InputField/Placeholder": "タップして友達のIDを入力",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": " 招待者プレイヤーID入力",
+ "Base/TopMessage": "あなたの招待者になるプレイヤーの\r\nプレイヤーIDを入力してください\r"
+}

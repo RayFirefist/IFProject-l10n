@@ -1,0 +1,8 @@
+{
+ "Base/Button/Label": "閉じる",
+ "Base/CoutionText": "現在このアイテムは\nクエストやショップなどでは入手できません。",
+ "Base/ItemName/Text": "WWWWWWWWWWWWWWWWWWWWWWWWW",
+ "Base/PickUpItem/NumberOfItems": "<size=21>999</size><size=18>/</size>999",
+ "Base/Title/DecorationText": "- MESSAGE -",
+ "Base/Title/TitleText": "素材入手"
+}

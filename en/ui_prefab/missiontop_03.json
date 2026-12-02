@@ -1,0 +1,10 @@
+{
+ "CharacterAndRight/CharaSerif/SerifLabel/NameText": "月詠 小萌",
+ "CharacterAndRight/CharaSerif/Text": "条件を満たすと、\n報酬がもらえるのですよ♪\n頑張れー、野郎どもー♪\n負けるなぁー、子猫ちゃんたちー♪\n",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/GetItemsBtn/Text": "一括受け取り",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/InnerBase/NoMissionText": "ミッションがありません",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/TimeLeftText": "受取可能期間: ",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/TimeLeftText_hold": "イベント期間: ",
+ "CharacterAndRight/RightRectScaler/ToEventMissionBtn/Text": "イベント\nミッション",
+ "CharacterAndRight/RightRectScaler/ToMissionBtn/Text": "通常\nミッション"
+}

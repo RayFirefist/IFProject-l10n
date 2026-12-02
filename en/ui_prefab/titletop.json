@@ -1,0 +1,9 @@
+{
+    "Attention/AttentionText/Text01": "This game is a recompilation made for the sake of preservation.\r\nThis build is still under development. Expect to see some bugs and instabilities.",
+    "Attention/AttentionText/Text02": "\rThe following decompiling is achieved through the usage of AI.\r\n\r\nAI is not used on any asset files besides on reworking file formats\nfor optimisation purposed.\r\n\r\n",
+    "Attention/AttentionText/Title01": "◆Warning◆",
+    "Attention/AttentionText/Title02": "◆AI◆",
+    "Back/SafeArea/AppVerGrp/Title": "IFPrVer:",
+    "Back/SafeArea/MenuButton/Label": "Menu",
+    "Back/SafeArea/UserIDGrp/Title": "ID:"
+}

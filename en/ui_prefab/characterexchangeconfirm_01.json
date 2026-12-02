@@ -1,0 +1,9 @@
+{
+ "Base/BottomText/Text": "覚醒結晶を消費し、キャラクターを入手しますか？",
+ "Base/BottomWarning/Text": "アイテムが不足しています  ",
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/InnerBase/Text": "所持数",
+ "Base/Title/DecorationText": "- MESSEAGE -",
+ "Base/Title/TitleText": "キャラクター入手"
+}

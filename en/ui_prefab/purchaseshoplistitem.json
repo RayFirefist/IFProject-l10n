@@ -1,0 +1,11 @@
+{
+ "Base/BuyButton/Label": "購入する\n",
+ "Base/InfoBtn/Label": "i",
+ "Base/Item/Text": "作成中",
+ "Base/ItemCost/Label": "値段:",
+ "Base/ItemDescription/Bonus": "おまけでゲコ太石100個",
+ "Base/ItemDescription/Num": "ゲコ太石1000個",
+ "Base/ItemLeft": "残り1回",
+ "Base/ItemName": "セット名前は最大十文字",
+ "Base/LimitedLabel/Text": "１回限定"
+}

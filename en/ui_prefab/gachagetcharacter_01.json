@@ -1,0 +1,15 @@
+{
+ "CharagetEffectRoot/Animation1Root/Animation1/Cutin/CharacterName": "インデックス",
+ "CharagetEffectRoot/Animation1Root/Animation1/Cutin/CharacterName2": "インデックス",
+ "CharagetEffectRoot/Animation1Root/Animation1/Cutin/Cutin/CutinText/Mask/DoubleCharaText": "DOUBLE! DOUBLE! DOUBLE! DOUBLE! DOUBLE! DOUBLE! DOUBLE! DOUBLE! DOUBLE! ",
+ "CharagetEffectRoot/Animation1Root/Animation1/Cutin/Cutin/CutinText/Mask/NewCharaText": "NEW CHARACTER! NEW CHARACTER! NEW CHARACTER! NEW CHARACTER! NEW",
+ "CharagetEffectRoot/Animation1Root/Animation1/Cutin/Double/DoubleText": "<size=26>覚醒結晶</size>GET!",
+ "CharagetEffectRoot/Animation1Root/Animation1/Cutin/Double/GetAmount": "x999",
+ "CharagetEffectRoot/Animation1Root/Animation1/TapText": "<size=\"22\">◆</size> TAP <size=\"22\">◆</size>",
+ "CharagetEffectRoot/Animation2Root/Animation2/TapText": "<size=\"22\">◆</size> TAP <size=\"22\">◆</size>",
+ "CharagetEffectRoot/Animation2Root/Animation2/UiAnchor/CharacterName": "インデックス",
+ "CharagetEffectRoot/Animation2Root/Animation2/UiAnchor/CharacterName2": "インデックス",
+ "CharagetEffectRoot/Animation2Root/Animation2/UiAnchor/Double/DoubleText": "<size=26>覚醒結晶</size>GET!",
+ "CharagetEffectRoot/Animation2Root/Animation2/UiAnchor/Double/GetAmount": "x999",
+ "CharagetEffectRoot/Serif/SerifText": "ああああああああああああああああああああ\nああああああああああああああああああああ"
+}

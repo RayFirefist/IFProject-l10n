@@ -1,0 +1,8 @@
+{
+ "Base/Bottom/Text/BottomText/Text": "獲得した組織異名は組織設定で確認できます。\n組織の「リーダー」「サブリーダー」が設定できます。",
+ "Base/Buttons/Button/Button": "閉じる",
+ "Base/GetItem/GuildTitleGet/Button/ItemDescription": "アイテム詳細",
+ "Base/GetItem/GuildTitleGet/Button/ItemName": "アイテム名",
+ "Base/Title/DecorationText": "- RECIVED RESULT -",
+ "Base/Title/TitleText": "組織異名受け取り結果"
+}

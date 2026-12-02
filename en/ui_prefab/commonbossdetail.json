@@ -1,0 +1,15 @@
+{
+ "Base/BossDetail/Name/BossName": "ボスの名前略称８",
+ "Base/Break/BreakPoint/BreakPointBase/BreakPointNum": "i",
+ "Base/Button/Button/Button2": "閉じる",
+ "Base/HpGauge/Text": "残りHP",
+ "Base/Title/SubTitleText": "- ENEMY INFO -",
+ "Base/Title/TitleText": "出現エネミー",
+ "Base/TotalPower/TotalPowerText": "基準総戦力",
+ "Base_old/BossDetail/Name/BossName": "ボスの名前略称８",
+ "Base_old/Break/BreakPoint/BreakPointBase/BreakPointNum": "i",
+ "Base_old/Button/Button/Button2": "閉じる",
+ "Base_old/HpGauge/Text": "残りHP",
+ "Base_old/Title/SubTitleText": "- ENEMY INFO -",
+ "Base_old/Title/TitleText": "出現エネミー"
+}

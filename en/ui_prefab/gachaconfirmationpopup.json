@@ -1,0 +1,15 @@
+{
+ "Base/BottomMessage": "※ <color=#FF0060>\r無償ゲコ太石 </color>を優先して消費します。",
+ "Base/BottomWarning/HealCount": "有償 ゲコ太石が不足しています。",
+ "Base/Buttons/BuyMoneyButton/BuyMoneyButtonText": "ゲコ太石購入",
+ "Base/Buttons/CancelButton/CancelButtonText": "キャンセル",
+ "Base/Buttons/DecideButton/DecideButtonText": "OK",
+ "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/CostBase/PointCost/Label/Text": "スタミナ回復量",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/DisplayBtn/Label": "特定商取引法に基づく表示",
+ "Base/InnerBase/Fitter/Message1": "ゲコ太石を消費してガチャを10回引きますか？",
+ "Base/Serif/TimerLabel": "待ち合わせまで",
+ "Base/Title/SubTitleText": "- GACHA CONFIRMATION -",
+ "Base/Title/TitleText": "プレミアムガチャ"
+}

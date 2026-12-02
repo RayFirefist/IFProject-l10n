@@ -1,0 +1,20 @@
+{
+    "Panel/Button1/Button1": "OK",
+    "Panel/Button2/Button2": "Cancel",
+    "Panel/Title/DecorationText": "- フィルタ・ソート -",
+    "Panel/Title/TitleText": "Filter / Sort",
+    "Panel/ToggleRoot/FilterPanel/Panel01/Name/InputField/Placeholder": "Enter character name",
+    "Panel/ToggleRoot/FilterPanel/Panel01/Name/Name": "WWWWWWWWWW",
+    "Panel/ToggleRoot/FilterPanel/Panel01/NameToggle/Label": "Character Name",
+    "Panel/ToggleRoot/FilterPanel/Panel02/Magic/MagicToggle/Label": "Magic Side",
+    "Panel/ToggleRoot/FilterPanel/Panel02/Magic/Other/OtherToggle/Label": "Other Side",
+    "Panel/ToggleRoot/FilterPanel/Panel02/Science/ScienceToggle/Label": "Science Side",
+    "Panel/ToggleRoot/FilterPanel/ResetButton/Button/Label": "Reset",
+    "Panel/ToggleRoot/FilterPanel/Title/Text": "Filter",
+    "Panel/ToggleRoot/SortPanel/OrderButton/AscendingOrder": "▲ Ascending",
+    "Panel/ToggleRoot/SortPanel/OrderButton/DownOrder": "▼ Descending",
+    "Panel/ToggleRoot/SortPanel/Panel/IDToggle/ToggleTarget/Label": "CP Rank Order",
+    "Panel/ToggleRoot/SortPanel/Panel/OrderToggle/ToggleTarget/Label": "Aiueo Order",
+    "Panel/ToggleRoot/SortPanel/Panel/VoteToggle/ToggleTarget/Label": "Character Order",
+    "Panel/ToggleRoot/SortPanel/Title/Text": "Sort By"
+}

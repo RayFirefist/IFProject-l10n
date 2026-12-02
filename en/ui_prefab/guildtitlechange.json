@@ -1,0 +1,13 @@
+{
+ "Base/After/InnerBase/DetailAfter": "あああ\nああ\nあ\nあ\nああ\nあああ",
+ "Base/After/Text1": "変更後の組織異名",
+ "Base/After/Text2": "組織異名獲得条件",
+ "Base/Before/InnerBase/DetailBefore": "あああ\nああ\nあ\nあ\nああ\nあああ",
+ "Base/Before/Text1": "設定中の組織異名",
+ "Base/Before/Text2": "組織異名獲得条件",
+ "Base/BottomText": "設定している組織異名を変更しますか？",
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/Title/SubTitleText": "- CHANGE ORGANIZATION NICK NAME -",
+ "Base/Title/TitleText": "組織異名変更"
+}

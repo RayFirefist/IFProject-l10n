@@ -1,0 +1,14 @@
+{
+    "Base/Buttons/Button1/Button1": "Refund Procedure",
+    "Base/Buttons/Button2/Button2": "Close",
+    "Base/Buttons/Button3/Button3": "Contact Us",
+    "Base/CheckBox/Text": "Do not show this notice today",
+    "Base/InnerBase/Message": "Thank you for always using \"A Certain Magical Index: Imaginary Fest\".\nWe regret to inform you that \"A Certain Magical Index: Imaginary Fest\" has ended service\nas of 20XX/XX/XX (X).\n\nWe sincerely thank all of our customers for their continued support.\nFor details regarding the service termination, please check the notices.\nCustomers who still have Gekota Stones (Paid) are requested to apply via the \"Refund Procedure\".\n\nRefund acceptance period: 20XX/XX/XX (X) XX:XX ~ 20XX/XX/XX (X) XX:XX",
+    "Base/InnerBase/MoneyBase/Labels/Label1/HaveItem": "Please wait until the refund period begins",
+    "Base/InnerBase/MoneyBase/Labels/Label1/Text": "Unused Gekota Stones (Paid)",
+    "Base/InnerBase/MoneyBase/Labels/Label2/HaveItem": "Please wait until the refund period begins",
+    "Base/InnerBase/MoneyBase/Labels/Label2/LabelLeft/Text": "Refund Amount",
+    "Base/InnerBase/Notes": "※ After the refund acceptance period (20XX/XX/XX XX:XX), \"Refund Procedures\" will no longer be available.\n※ The refund amount is calculated at 1.12 yen per unused Gekota Stone (Paid), rounded up.",
+    "Base/Title/SubTitleText": "- インフォメーション -",
+    "Base/Title/TitleText": "Information"
+}

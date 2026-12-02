@@ -1,0 +1,16 @@
+{
+ "Base/Buttons/Button1/Text": "強化する",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/InnerBase/BottomWarning/Text": "以上の素材を消費して、おまかせ強化を行います。よろしいですか？",
+ "Base/InnerBase/CautionText": "現在の条件では、強化できません。",
+ "Base/InnerBase/Scroll View/Viewport/Content/WarningContent/GradeWarning/MaxGradeWarningText": "MAX強化",
+ "Base/InnerBase/Scroll View/Viewport/Content/WarningContent/GradeWarning/OneGradeWarningText": "1グレード強化",
+ "Base/Title/DecorationText": "- CUSTOM REINFORCEMENT -",
+ "Base/Title/TitleText": "おまかせ強化",
+ "Base/Top/CheckBoxLatentAbility/Label": "潜在能力強化",
+ "Base/Top/CheckBoxRank/Label": "ランク強化",
+ "Base/Top/CheckBoxSkill/Label": "スキル強化",
+ "Base/Top/CheckBoxStatus/Label": "グレード強化",
+ "Base/Top/SwitchGradeMax/SwitchGradeMaxBaseOFF/Label": "MAX",
+ "Base/Top/SwitchGradeMax/SwitchGradeMaxBaseON/Label": "MAX"
+}

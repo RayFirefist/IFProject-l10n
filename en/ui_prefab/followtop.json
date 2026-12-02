@@ -1,0 +1,11 @@
+{
+ "RectScaler/Follow/TXT_FOLLOW": "フォロー",
+ "RectScaler/Follower/TXT_FOLLOWER": "フォロワー",
+ "RectScaler/List/ListMsg": "リストに表示するプレイヤーがいません",
+ "RectScaler/SearchButton/STR_SEARCH_BTN": "ID検索",
+ "RectScaler/SortButton/STR_ASCENDING_ORDER": "最終プレイ: ▲ 昇順",
+ "RectScaler/SortButton/STR_DOWN_ORDER": "最終プレイ: ▼ 降順",
+ "RectScaler/Tabs/Tab1/STR_FOLLOW": "フォロー",
+ "RectScaler/Tabs/Tab2/STR_FOLLOWER": "フォロワー",
+ "RectScaler/Tabs/Tab6/STR_TOGETHER_PLAYED": "一緒に遊んだ人"
+}

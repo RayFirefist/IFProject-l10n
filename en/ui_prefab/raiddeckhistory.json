@@ -1,0 +1,7 @@
+{
+ "Base/Buttons/CloseButton/Label": "閉じる",
+ "Base/Buttons/CopyButton/Label": "このチームを使う",
+ "Base/Title/SubTitleText": "- RECENT TEAM -",
+ "Base/Title/TitleText": "最近使用したチーム",
+ "Base/Warning/Text": "最近のバトルで使用したチームを選択して現在のチームに上書きします。"
+}

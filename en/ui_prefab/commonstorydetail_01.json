@@ -1,0 +1,17 @@
+{
+ "Base/DropItem/Text": "ドロップアイテム ",
+ "Base/Enemy/Dungeon/WaveLabel": "Wave",
+ "Base/Enemy/NoHpInheritText": "HPは引き継がれません",
+ "Base/Enemy/Text": "出現エネミー",
+ "Base/PlaySelect/BossTicket/BossPlayCount/Text": "クリア可能回数",
+ "Base/PlaySelect/BossTicket/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/BossTicket/EventBossPlayButton/Text": "挑戦準備",
+ "Base/PlaySelect/BossTicket/Label/LabelRight/Text": "所持",
+ "Base/PlaySelect/Dungeon/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/Dungeon/Floor/Text": "1Fクリアで開放",
+ "Base/PlaySelect/Dungeon/StaminaUseButton/Text": "挑戦準備",
+ "Base/PlaySelect/FreeQuestPointDetail/CancelButton/Text": "キャンセル",
+ "Base/PlaySelect/FreeQuestPointDetail/QuestPointUseButton/Text": "挑戦準備",
+ "Base/PlaySelect/FreeQuestPointDetail/Text": "挑戦回数:",
+ "Base/Title/DecorationText": "- QUEST INFORMATION -"
+}

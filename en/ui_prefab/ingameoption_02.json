@@ -1,0 +1,15 @@
+{
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/Settings/Scroll View/Viewport/Content/AutoMode/Title/TitleText": "オートモード種類設定",
+ "Base/Settings/Scroll View/Viewport/Content/AutoMode/Toggle/Text": "キャラクター配置演出を\nスキップする",
+ "Base/Settings/Scroll View/Viewport/Content/CombinationAwakeningMode/Title/TitleText": "リミッター解除の演出設定",
+ "Base/Settings/Scroll View/Viewport/Content/CombinationAwakeningMode/Toggle/Text": "スキップする",
+ "Base/Settings/Scroll View/Viewport/Content/DirectionSkipMode/Title/TitleText": "簡易演出モード設定",
+ "Base/Settings/Scroll View/Viewport/Content/DirectionSkipMode/Toggle/Text": "１日1回\n必殺技演出を再生する",
+ "Base/Settings/Scroll View/Viewport/Content/InheritAutoMode/Title/TitleText": "オートモード引き継ぎ設定",
+ "Base/Settings/Scroll View/Viewport/Content/InheritAutoMode/Toggle/Text": "ON",
+ "Base/Settings/Scroll View/Viewport/Content/InheritSpeedMode/Title/TitleText": "倍速モード引き継ぎ設定",
+ "Base/Settings/Scroll View/Viewport/Content/InheritSpeedMode/Toggle/Text": "OFF",
+ "Base/Title/SubTitleText": "- OPTION -",
+ "Base/Title/TitleText": "オプション"
+}

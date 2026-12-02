@@ -1,0 +1,9 @@
+{
+ "Base/BottomWarning/HealCount/HealCountText": "所持上限のためプレゼントボックスへ送られました。",
+ "Base/Buttons/CancelButton/CancelButtonText": "閉じる",
+ "Base/InnerBase/CostBase/PointCost/Label/Text": "スタミナ",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/Fitter/Message1": "○○プレイヤー名○○にいいねをしてスタミナを獲得しました。",
+ "Base/Title/SubTitleText": "- SENDED -",
+ "Base/Title/TitleText": "いいね完了"
+}

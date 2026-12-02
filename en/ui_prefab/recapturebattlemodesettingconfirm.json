@@ -1,0 +1,11 @@
+{
+ "Base/BottomWarning": "学園都市奪還戦のイベント開始後に、モードの変更はできません。",
+ "Base/Button/Button1/Button1": "OK",
+ "Base/Hard/Hard/Text": "組織のメンバー数やチーム編成などが\r\n高く設定されている<color=#ff0060>チャレンジ</color>モード！",
+ "Base/Hard/ModeName": "ハード",
+ "Base/Normal/ModeName": "ノーマル",
+ "Base/Normal/Normal/Text": "全体奪還率100％を目指す組織向け\n比較的<color=#ff0060>カジュアル</color>に遊べるモード！",
+ "Base/Title/SubTitleText": "- MODE CHECK -",
+ "Base/Title/TitleText": "学園都市奪還戦 XX月 モード設定の確認",
+ "Base/TopText ": "下記のモードに設定されました。"
+}

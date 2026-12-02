@@ -1,0 +1,12 @@
+{
+ "Base/2Buttons/Button1/Button1": "OK",
+ "Base/2Buttons/Button2/Button2": "キャンセル",
+ "Base/Hard/ModeSelectBtn/Hard/ModeName": "ハード",
+ "Base/Hard/Text": "組織のメンバー数やチーム編成などが\r\n高く設定されている<color=#ff0060>チャレンジ</color>モード！",
+ "Base/Normal/ModeSelectBtn/Normal/ModeName": "ノーマル",
+ "Base/Normal/Text": "全体奪還率100％を目指す組織向け\n比較的<color=#ff0060>カジュアル</color>に遊べるモード！",
+ "Base/Schedule/DateTime": "開催期間： 2020/12/31 00:00～2020/12/31 00:00",
+ "Base/Title/SubTitleText": "- MODE DETAILS -",
+ "Base/Title/TitleText": "学園都市奪還戦 XX月 モード設定",
+ "Base/TopText/01": "参加するモードを選んでください。遊び方や報酬が変わります。"
+}

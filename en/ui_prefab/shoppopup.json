@@ -1,0 +1,22 @@
+{
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/List/AllCartButton/Text": "すべて選択",
+ "Base/List/AllClearButton/Text": "すべて解除",
+ "Base/List/BuyCartButton/Contents/Text": "9,999,999でまとめて交換",
+ "Base/List/ExchangeCeiling/Text": "デイリー交換上限数の回復時刻",
+ "Base/List/GotoButton/GotoLabel": "コンテンツへ",
+ "Base/List/InnerBase/Empty": "開放されていないショップです。\n開放後にラインナップが表示されます。",
+ "Base/List/LimitResetText/Text": "購入回数のリセット日時",
+ "Base/List/LimitUpdateButton/UpdateLabel": "ラインナップを更新する",
+ "Base/List/LimitUpdateGauge/Badge/LimitedLabel": "本日はあと00回チャージできます",
+ "Base/List/LimitUpdateGauge/Count": "更新回数: 10/10",
+ "Base/List/OrderButton/Text": "▲ 昇順",
+ "Base/List/SaleButton/Text": "分解",
+ "Base/List/SaleButton_02/Text": "分解",
+ "Base/List/SortButton/Text": "ソート",
+ "Base/List/UpdateButton/UpdateLabel": "999,999で今すぐ更新",
+ "Base/List/UpdateTimeText/Text": "次のラインナップ更新時刻",
+ "Base/Money/Text": "<color=#525252>000</color>999999",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "インフォメーション"
+}

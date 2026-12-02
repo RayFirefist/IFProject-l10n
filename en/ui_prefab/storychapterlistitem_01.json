@@ -1,0 +1,11 @@
+{
+ "Base/ChapterText": "＃04 不幸になる右手",
+ "Base/LabelRegulation/Text": "レギュレーション",
+ "Base/Stamina/Label": "スタミナ:",
+ "Base/TitleBattle/Text": "BATTLE",
+ "Base/TitleStory/Text": "STORY",
+ "InfoBtn/Text": "i",
+ "Overlay/Label/Text": "未開放",
+ "Overlay/Label/Text/Decoration": "-  L O C K E D  -",
+ "Overlay/UnlockConditionText": "開放条件キャラクターのCPランクを999にする\n開放条件キャラクターのCPランクを999にする"
+}

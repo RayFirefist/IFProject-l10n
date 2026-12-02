@@ -1,0 +1,98 @@
+{
+    "1": {
+        "name": "Science",
+        "ruby": "かがく"
+    },
+    "2": {
+        "name": "Magic",
+        "ruby": "まじゅつ"
+    },
+    "4": {
+        "name": "Other (Reserve Category)",
+        "ruby": "そのた"
+    },
+    "11": {
+        "name": "A Certain High School",
+        "ruby": "とあるこうこう"
+    },
+    "12": {
+        "name": "Tokiwadai Middle School",
+        "ruby": "ときわだいちゅうがく"
+    },
+    "13": {
+        "name": "Judgment",
+        "ruby": "じゃっじめんと"
+    },
+    "14": {
+        "name": "Anti-Skill",
+        "ruby": "あんちすきる"
+    },
+    "15": {
+        "name": "Group",
+        "ruby": "ぐるーぷ"
+    },
+    "16": {
+        "name": "ITEM",
+        "ruby": "あいてむ"
+    },
+    "17": {
+        "name": "SCHOOL",
+        "ruby": "すくーる"
+    },
+    "18": {
+        "name": "MEMBER",
+        "ruby": "めんばー"
+    },
+    "19": {
+        "name": "BLOCK",
+        "ruby": "ぶろっく"
+    },
+    "20": {
+        "name": "Kamisato Faction",
+        "ruby": "かみさとせいりょく"
+    },
+    "21": {
+        "name": "Necessarius (Church of England)",
+        "ruby": "いぎりすせいきょう"
+    },
+    "22": {
+        "name": "Russian Orthodox Church - Annihilatus",
+        "ruby": "あないあれいたす"
+    },
+    "23": {
+        "name": "Roman Catholic Church",
+        "ruby": "ろーませいきょう"
+    },
+    "24": {
+        "name": "Dawn of the Golden (Golden Dawn)",
+        "ruby": "おうごんのよあけ"
+    },
+    "25": {
+        "name": "Magic God Faction",
+        "ruby": "まじんせいりょく"
+    },
+    "26": {
+        "name": "Civilian Category",
+        "ruby": "いっぱんじんわく"
+    },
+    "27": {
+        "name": "KonoSuba",
+        "ruby": "このすば"
+    },
+    "28": {
+        "name": "Yomikawa Family",
+        "ruby": "よみかわふぁみりー"
+    },
+    "29": {
+        "name": "A Certain Church Female Dormitory",
+        "ruby": "とあるきょうかいのじょしりょう"
+    },
+    "30": {
+        "name": "Amakusa-Style Remix Church",
+        "ruby": "あまくさしきじゅうじせいきょう"
+    },
+    "31": {
+        "name": "The Irregular at Magic High School / Collab Reprint Memorial Edition",
+        "ruby": "まほうかこうこうこらぼふっこくきねんばん"
+    }
+}

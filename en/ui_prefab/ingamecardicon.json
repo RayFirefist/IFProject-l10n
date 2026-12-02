@@ -1,0 +1,7 @@
+{
+ "BreakPoint/BreakPointBase/BreakPointNum": "i",
+ "CollaboOverlay/Text": "<color=\"#FFFFFF\">あと</color>1<color=\"#FFFFFF\">人</color>",
+ "LifeGauge/Gauge/LifeGaugeBg/HpLabel": "HP",
+ "Pocket0/LifeGaugeBg/Pocket0Hp": "HP",
+ "Pocket1/LifeGaugeBg/Pocket1Hp": "HP"
+}

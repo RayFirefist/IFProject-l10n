@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/InnerBase/Layout /Message": "結果が未確定のガチャがあります\n結果の確定または引き直しを行ってください",
+ "Base/InnerBase/Layout /Warning/WarningText": "※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "ガチャ"
+}

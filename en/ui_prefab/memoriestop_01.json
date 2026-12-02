@@ -1,0 +1,12 @@
+{
+ "BtnLayout1/MainStoryBtn/BottomText": "Main Story\n",
+ "BtnLayout1/MainStoryBtn/TopText": "メインストーリー",
+ "BtnLayout1/OriginalStoryBtn/BottomText": "Original Story",
+ "BtnLayout1/OriginalStoryBtn/TopText": "オリジナルストーリー",
+ "BtnLayout2/ExtraBtn/BottomText": "Extra",
+ "BtnLayout2/ExtraBtn/TopText": "エクストラ",
+ "BtnLayout2/SideStoryBtn/BottomText": "Side Story",
+ "BtnLayout2/SideStoryBtn/TopText": "サイドストーリー",
+ "BtnLayout2/SpotStoryBtn/BottomText": "Spot Story",
+ "BtnLayout2/SpotStoryBtn/TopText": "スポットストーリー"
+}

@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button2/Button2": "キャンセル",
+ "Base/InnerBase/List/PersonalVote/HaveLabel": "個人票",
+ "Base/InnerBase/List/Point/HaveLabel": "所持数",
+ "Base/InnerBase/List/Ticket/HaveLabel": "所持数",
+ "Base/Message": "「○○○○」に投票しますか？",
+ "Base/Title/SubTitleText": "- CONFIRMATIOn-",
+ "Base/Title/TitleText": "投票確認",
+ "Base/WarningText /Text": "不正票が確認された場合、該当票を無効にする場合がございます。"
+}

@@ -1,0 +1,10 @@
+{
+ "Base/BottomBox/PointNum/HaveLabel": "挑戦ポイント",
+ "Base/BottomBox/StaminaNum/HaveLabel": "スタミナ",
+ "Base/BottomBox/TicketNum/HaveLabel": "チケット",
+ "Base/CancelBtn/Label": "キャンセル",
+ "Base/ConfirmBtn/Label": "OK",
+ "Base/Title/SubTitleText": "- MESSAGE -",
+ "Base/Title/TitleText": "クエストクリアチケット選択\r",
+ "Base/TopBox/Text": "一度に使用できるチケットは99枚までです。"
+}

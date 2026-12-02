@@ -1,0 +1,12 @@
+{
+    "Base/CloseButton/Text": "Close",
+    "Base/Contents/ResetButton/Text": "Reset Settings",
+    "Base/Tabs/Tab1/ActiveText": "Battle",
+    "Base/Tabs/Tab1/NonActiveText": "Battle",
+    "Base/Tabs/Tab2/ActiveText": "Audio",
+    "Base/Tabs/Tab2/NonActiveText": "Audio",
+    "Base/Tabs/Tab3/ActiveText": "System",
+    "Base/Tabs/Tab3/NonActiveText": "System",
+    "Base/Title/DecorationText": "- オプション -",
+    "Base/Title/TitleText": "Option"
+}

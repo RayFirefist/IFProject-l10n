@@ -1,0 +1,10 @@
+{
+ "Onscreen01/ButtonBase/Buttons02/StepupInfo/StepupInfoLabel01": "残りセット数",
+ "Onscreen01/ButtonBase/Buttons02/StepupInfo/StepupInfoLabel02": "残り[99]回",
+ "Onscreen01/CardListBtn/Label": "提供割合",
+ "Onscreen01/Info/HaveItemLabel/Label": "所持数",
+ "Onscreen01/Info/Money/FreeMoneyBase/Label": "無償",
+ "Onscreen01/Info/Money/PayMoneyBase/Label": "有償",
+ "Onscreen01/LineupBase/Detail/Label": "ガチャ詳細",
+ "Onscreen02/LineupBtn/Open/Text": "Lineup"
+}

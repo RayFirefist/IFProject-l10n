@@ -1,0 +1,19 @@
+{
+ "Base/Buttons/Button1/Button1": "組織へ",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/InnerBase/Content_Join/JoinStatusText": "(現在の状態：加入済み)",
+ "Base/InnerBase/Content_Join/Reward/Label/Title": "報酬",
+ "Base/InnerBase/Content_Join/Text": "期間中に組織に加入した方に『加入報酬』をプレゼント！",
+ "Base/InnerBase/Content_Scout/Count": "(現在のメンバー：◯/◯名)",
+ "Base/InnerBase/Content_Scout/Text": "期間終了時の組織のメンバー数に応じてメンバー全員に『メンバー数報酬』をプレゼント！",
+ "Base/InnerBase/Info/DetailButton/BtnImage/Text": "i",
+ "Base/InnerBase/Info/Duration/Text": "YYYY/MM/DD(◯)XX:XX～YYYY/MM/DD(◯)XX:XX",
+ "Base/InnerBase/Tabs/Tab_Join/ActiveText": "加入キャンペーン",
+ "Base/InnerBase/Tabs/Tab_Join/NonActiveText": "加入キャンペーン",
+ "Base/InnerBase/Tabs/Tab_Scout/ActiveText": "メンバー増員キャンペーン",
+ "Base/InnerBase/Tabs/Tab_Scout/NonActiveText": "メンバー増員キャンペーン",
+ "Base/Title/SubTitleText": "- CAMPAIGN -",
+ "Base/Title/TitleText": "キャンペーン",
+ "Base/Warning/WarningText/Text": "獲得できる報酬は、所属人数に応じた報酬のみ獲得可能になります",
+ "Base/Warning/WarningText2/Text": "メンバー増員キャンペーンのメンバー数報酬はキャンペーン終了後に配布されます"
+}

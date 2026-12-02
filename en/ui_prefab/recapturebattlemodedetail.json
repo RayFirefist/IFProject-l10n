@@ -1,0 +1,10 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/InnerBase/Title01/Text": "ノーマルモードのルール",
+ "Window/InnerBase/Title02/Text": "イベントの報酬について",
+ "Window/InnerBase/Title03/Text": "奪還コインの入手方法",
+ "Window/Tabs/Tab1/Text": "ノーマルモード",
+ "Window/Tabs/Tab2/Text": "ハードモード",
+ "Window/Title/DecorationText": "-MODE DETAILS -",
+ "Window/Title/TitleText": "学園都市奪還戦 XX月 モード詳細"
+}

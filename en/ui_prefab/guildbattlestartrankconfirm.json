@@ -1,0 +1,15 @@
+{
+ "Base/2Buttons/Button1/Button1": "スタートランクの詳細",
+ "Base/2Buttons/Button2/Button2": "閉じる",
+ "Base/3Buttons/Button1/Button1": "設定する",
+ "Base/3Buttons/Button2/Button2": "スタートランクの詳細",
+ "Base/3Buttons/Button3/Button3": "閉じる",
+ "Base/BottomText/Text": "イベント開始までに未設定の場合は、<color=#ff0060>スタートランク1</color>での開催となります。\r\nスタートランクの変更は組織の<color=#ff0060>リーダー</color>及び<color=#ff0060>サブリーダー</color>が行うことができます。",
+ "Base/BottomWarning": "組織頂上決戦のイベント開始後に、スタートランクの変更はできません。",
+ "Base/Title/SubTitleText": "- STARTRANK CONFIRMATION -",
+ "Base/Title/TitleText": "組織頂上決戦 スタートランク確認",
+ "Base/TopText/01": "スタートランクが設定されていません。",
+ "Base/TopText/02": "下記のスタートランクに設定されています。",
+ "Base/TopText/03": "引き続き、このスタートランクで挑戦しますか？",
+ "Base/TopText/03/Text02/Text": "前回挑戦したスタートランクになります。"
+}

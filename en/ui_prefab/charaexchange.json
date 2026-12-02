@@ -1,0 +1,14 @@
+{
+ "Base/Button/Button": "閉じる",
+ "Base/Information/Text": "既に入手済みのキャラは覚醒結晶として交換できます",
+ "Base/Lineup/Blank": "対象キャラがいません",
+ "Base/Title/DecorationText": "- CHARACTER EXCHANGE -",
+ "Base/Title/TitleText": "キャラ交換",
+ "Base/Top/Attention/Label": "注意事項",
+ "Base/Top/Schedule/DateTimeTitle": "交換期限：",
+ "Base/Top/Tab/Tab01/Background/Checkmark/LabelOn": "バトルキャラ",
+ "Base/Top/Tab/Tab01/Label": "バトルキャラ",
+ "Base/Top/Tab/Tab02/Background/Checkmark/LabelOn": "アシストキャラ",
+ "Base/Top/Tab/Tab02/Label": "アシストキャラ",
+ "Base/Top/Ticket/Label": "所持数\n"
+}

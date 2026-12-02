@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button2/Text": "閉じる",
+ "Base/InnerBase/Conditions1/FirstAdvanceRankTitle": "一部トーナメント進出条件\r",
+ "Base/InnerBase/Conditions2/SecondAdvanceRankTitle": "二部トーナメント進出条件\r",
+ "Base/InnerBase/Ranking/InfoBase/Text": "8192位以内で二部トーナメント進出",
+ "Base/InnerBase/Ranking/RankingBase/LowRank": "9999999i",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "異能頂上決戦・進出条件\r\n"
+}

@@ -1,0 +1,23 @@
+{
+ "Scaler/Base/InnerBase/NoItemText": "所持しているアイテムはありません",
+ "Scaler/Base/ItemView/ItemView/Bottom/LimitBreakInfo/RarityLabel/Label/LabelText": "レアリティ",
+ "Scaler/Base/ItemView/ItemView/Bottom/LimitBreakInfo/TypeLabel/Label/LabelText": "タイプ",
+ "Scaler/Base/ItemView/ItemView/Bottom/LimitBreakInfo/TypeLabel/Label/Text": "アシスト",
+ "Scaler/Base/ItemView/ItemView/Bottom/LimitWarningText/Text": "有効期限：YYYY/MM/DD hh:mmまで",
+ "Scaler/Base/ItemView/ItemView/Bottom/SaleButton/Text": "売却",
+ "Scaler/Base/ItemView/ItemView/Bottom/SellPrice/Label/Text": "売却価格",
+ "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/GrowTarget/Label/LabelText": "成長対象",
+ "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/GrowTarget/Label/Text": "筋力",
+ "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/MaterialLevel/Label/LabelText": "素材レベル",
+ "Scaler/Base/ItemView/ItemView/Bottom/StatusUpInfo/MaterialLevel/Label/Text": "Lv. 10",
+ "Scaler/Base/ItemView/ItemView/Bottom/UseButton/Text": "使用",
+ "Scaler/Base/ItemView/ItemView/Bottom/WarningText/Text": "結晶は★６に成長後に分解できます",
+ "Scaler/Base/ItemView/ItemView/Top/ItemName": "アイテムの名前８９０１２３４５６７８\n９８１２３４５",
+ "Scaler/Base/NoItemSelectText": "アイテムを\n選択してください",
+ "Scaler/LimitBreakMultipleSellButton/Text": "まとめて分解",
+ "Scaler/OrderBtn/Text": "昇順 ",
+ "Scaler/SortButton/Text": "ソート",
+ "Scaler/TabRoot/TabItem/Text": "アイテム",
+ "Scaler/TabRoot/TabLimitBreak/Text": "覚醒結晶",
+ "Scaler/TabRoot/TabMaterial/Text": "強化素材"
+}

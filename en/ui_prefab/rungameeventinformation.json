@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button1/Button1": "参加する",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/InnerBase/Schedule/Schedule01Title": "開催期間:",
+ "Base/InnerBase/Schedule/Schedule01Title/Schedule01": "YYYY/MM/DD hh:mm ～ YYYY/MM/DD hh:mm",
+ "Base/InnerBase/Schedule/Schedule02Title": "報酬受取可能期間：",
+ "Base/InnerBase/Schedule/Schedule02Title/Schedule02": "YYYY/MM/DD hh:mm",
+ "Base/InnerBase/Schedule/Schedule02Title/Text": "まで",
+ "Base/Title/SubTitleText": "- EVENT INFORMATION -",
+ "Base/Title/TitleText": "インデックスからの招待状"
+}

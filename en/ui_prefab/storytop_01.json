@@ -1,0 +1,20 @@
+{
+ "Scaler/ArenaBtn/Label/Subtitle": "Player Vs. Player",
+ "Scaler/ArenaBtn/Label/Title": "異能決戦",
+ "Scaler/ArenaTrinityBtn/Label/Subtitle": "3Team vs 3Team",
+ "Scaler/ArenaTrinityBtn/Label/Title": "異能大戦",
+ "Scaler/DungeonBtn/Label/Subtitle": "Simulation",
+ "Scaler/DungeonBtn/Label/Title": "仮想試練",
+ "Scaler/DungeonBtn/NoticeBadgeEventDungeon /Text": "限定状況\n試験",
+ "Scaler/EventBtn/Label/Subtitle": "Event",
+ "Scaler/EventBtn/Label/Title": "イベント",
+ "Scaler/EvolutionBtn/Label/Subtitle": "Evolution Quest",
+ "Scaler/EvolutionBtn/Label/Title": "成長\nクエスト",
+ "Scaler/FreeQuestBtn/Label/Subtitle": "Co-op Play",
+ "Scaler/FreeQuestBtn/Label/Title": "共闘",
+ "Scaler/MainBtn/Label/Subtitle": "Main Story",
+ "Scaler/MainBtn/Label/Title": "メイン\nストーリー",
+ "Scaler/TrialBtn/Label/Subtitle": "Climax Battle",
+ "Scaler/TrialBtn/Label/Title": "絶極領域",
+ "Scaler/TrialBtn/NoticeBadge/Text": "挑戦可能"
+}

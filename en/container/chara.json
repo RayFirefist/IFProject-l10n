@@ -1,0 +1,1325 @@
+{
+    "1": {
+        "name": "Touma Kamijou",
+        "name_ruby": "Touma Kamijou",
+        "kana": "かみじょうとうま"
+    },
+    "2": {
+        "name": "Index",
+        "kana": "いんでっくす"
+    },
+    "3": {
+        "name": "Motoharu Tsuchimikado",
+        "name_ruby": "Motoharu Tsuchimikado",
+        "kana": "つちみかどもとはる"
+    },
+    "4": {
+        "name": "Mikoto Misaka",
+        "name_ruby": "Mikoto Misaka",
+        "kana": "みさかみこと"
+    },
+    "5": {
+        "name": "Kuroko Shirai",
+        "name_ruby": "Kuroko Shirai",
+        "kana": "しらいくろこ"
+    },
+    "6": {
+        "name": "Komoe Tsukuyomi",
+        "name_ruby": "Komoe Tsukuyomi",
+        "kana": "つくよみこもえ"
+    },
+    "7": {
+        "name": "Aiho Yomikawa",
+        "name_ruby": "Aiho Yomikawa",
+        "kana": "よみかわあいほ"
+    },
+    "8": {
+        "name": "Seiri Fukiyose",
+        "name_ruby": "Seiri Fukiyose",
+        "kana": "ふきよせせいり"
+    },
+    "9": {
+        "name": "Mitsuko Kongou",
+        "name_ruby": "Mitsuko Kongou",
+        "kana": "こんごうみつこ"
+    },
+    "10": {
+        "name": "Misaki Shokuhou",
+        "name_ruby": "Misaki Shokuhou",
+        "kana": "しょくほうみさき"
+    },
+    "11": {
+        "name": "Shizuri Mugino",
+        "name_ruby": "Shizuri Mugino",
+        "kana": "むぎのしずり"
+    },
+    "12": {
+        "name": "Mitsuki Unabara",
+        "name_ruby": "Mitsuki Unabara",
+        "kana": "うなばらみつき"
+    },
+    "13": {
+        "name": "Accelerator",
+        "name_ruby": "Accelerator",
+        "kana": "あくせられーた"
+    },
+    "14": {
+        "name": "Aleister Crowley",
+        "short_name": "Aleister",
+        "kana": "あれいすたーくろうりー"
+    },
+    "15": {
+        "name": "Hyouka Kazakiri",
+        "name_ruby": "Hyouka Kazakiri",
+        "kana": "かざきりひょうか"
+    },
+    "16": {
+        "name": "Amata Kihara",
+        "name_ruby": "Amata Kihara",
+        "kana": "きはらあまた"
+    },
+    "17": {
+        "name": "Awaki Musujime",
+        "name_ruby": "Awaki Musujime",
+        "kana": "むすじめあわき"
+    },
+    "18": {
+        "name": "Saiai Kinuhata",
+        "name_ruby": "Saiai Kinuhata",
+        "kana": "きぬはたさいあい"
+    },
+    "19": {
+        "name": "Frenda Seivelun",
+        "short_name": "Frenda",
+        "kana": "ふれんだせいうぇるん"
+    },
+    "20": {
+        "name": "Rikou Takitsubo",
+        "name_ruby": "Rikou Takitsubo",
+        "kana": "たきつぼりこう"
+    },
+    "21": {
+        "name": "Misaka Imouto",
+        "name_ruby": "Misaka Imouto",
+        "kana": "みさかいもうと"
+    },
+    "22": {
+        "name": "Last Order",
+        "name_ruby": "Last Order",
+        "kana": "らすとおーだー"
+    },
+    "23": {
+        "name": "Aissa Himegami",
+        "name_ruby": "Aissa Himegami",
+        "kana": "ひめがみあいさ"
+    },
+    "24": {
+        "name": "Stiyl Magnus",
+        "short_name": "Stiyl",
+        "kana": "すているまぐぬす"
+    },
+    "25": {
+        "name": "Kaori Kanzaki",
+        "name_ruby": "Kaori Kanzaki",
+        "kana": "かんざきかおり"
+    },
+    "26": {
+        "name": "Laura Stuart",
+        "short_name": "Laura",
+        "kana": "ろーらすちゅあーと"
+    },
+    "27": {
+        "name": "Sherry Cromwell",
+        "short_name": "Sherry",
+        "kana": "しぇりーくろむうぇる"
+    },
+    "28": {
+        "name": "Orsola Aquinas",
+        "short_name": "Orsola",
+        "kana": "おるそらあくぃなす"
+    },
+    "29": {
+        "name": "Saiji Tatemiya",
+        "name_ruby": "Saiji Tatemiya",
+        "kana": "たてみやさいじ"
+    },
+    "30": {
+        "name": "Itsuwa",
+        "name_ruby": "Itsuwa",
+        "kana": "いつわ"
+    },
+    "31": {
+        "name": "Agnese Sanctis",
+        "short_name": "Agnese",
+        "kana": "あにぇーぜさんくてぃす"
+    },
+    "32": {
+        "name": "Lucia",
+        "kana": "るちあ"
+    },
+    "33": {
+        "name": "Angelene",
+        "kana": "あんじぇれね"
+    },
+    "34": {
+        "name": "Misha Kreutzev",
+        "short_name": "Misha",
+        "kana": "みーしゃくろいつぇふ"
+    },
+    "35": {
+        "name": "Mii Konori",
+        "name_ruby": "Mii Konori",
+        "kana": "このりみい"
+    },
+    "36": {
+        "name": "Kazari Uiharu",
+        "name_ruby": "Kazari Uiharu",
+        "kana": "ういはるかざり"
+    },
+    "37": {
+        "name": "Ruiko Saten",
+        "name_ruby": "Ruiko Saten",
+        "kana": "さてんるいこ"
+    },
+    "38": {
+        "name": "Aureolus Izzard",
+        "short_name": "Aureolus",
+        "kana": "あうれおるすいざーど"
+    },
+    "39": {
+        "name": "Maika Tsuchimikado",
+        "name_ruby": "Maika Tsuchimikado",
+        "kana": "つちみかどまいか"
+    },
+    "40": {
+        "name": "Oriana Thomson",
+        "short_name": "Oriana",
+        "kana": "おりあなとむそん"
+    },
+    "41": {
+        "name": "Harumi Kiyama",
+        "name_ruby": "Harumi Kiyama",
+        "kana": "きやまはるみ"
+    },
+    "42": {
+        "name": "Teitoku Kakine",
+        "name_ruby": "Teitoku Kakine",
+        "kana": "かきねていとく"
+    },
+    "43": {
+        "name": "Vessenia Birdway",
+        "short_name": "Vessenia",
+        "kana": "れいうぃにあばーどうぇい"
+    },
+    "44": {
+        "name": "Umidori Kuroyoru",
+        "name_ruby": "Umidori Kuroyoru",
+        "kana": "くろよるうみどり"
+    },
+    "45": {
+        "name": "Othinus",
+        "kana": "おてぃぬす"
+    },
+    "46": {
+        "name": "Ouma Yamisaka",
+        "name_ruby": "Ouma Yamisaka",
+        "kana": "やみさかおうま"
+    },
+    "47": {
+        "name": "Heaven Canceller",
+        "name_ruby": "Heaven Canceller",
+        "kana": "かえるがおのいしゃ"
+    },
+    "48": {
+        "name": "Blue Hair Pierce",
+        "name_ruby": "Blue Hair Pierce",
+        "kana": "あおがみぴあす"
+    },
+    "49": {
+        "name": "Touya Kamijou",
+        "name_ruby": "Touya Kamijou",
+        "kana": "かみじょうとうや"
+    },
+    "50": {
+        "name": "Shiina Kamijou",
+        "name_ruby": "Shiina Kamijou",
+        "kana": "かみじょうしいな"
+    },
+    "51": {
+        "name": "Inn Male Owner",
+        "name_ruby": "Inn Male Owner",
+        "kana": "りょかんのおとこしゅじん"
+    },
+    "52": {
+        "name": "Inn Landlady",
+        "name_ruby": "Inn Landlady",
+        "kana": "りょかんのおかみ"
+    },
+    "53": {
+        "name": "Kinuho Wannai",
+        "name_ruby": "Kinuho Wannai",
+        "kana": "わんないきぬほ"
+    },
+    "54": {
+        "name": "Kikyou Yoshikawa",
+        "name_ruby": "Kikyou Yoshikawa",
+        "kana": "よしかわききょう"
+    },
+    "55": {
+        "name": "Maaya Awatsuki",
+        "name_ruby": "Maaya Awatsuki",
+        "kana": "あわつきまあや"
+    },
+    "56": {
+        "name": "Seria Kumokawa",
+        "name_ruby": "Seria Kumokawa",
+        "kana": "くもかわせりあ"
+    },
+    "57": {
+        "name": "Gensei Kihara",
+        "name_ruby": "Gensei Kihara",
+        "kana": "きはらげんせい"
+    },
+    "58": {
+        "name": "Boy",
+        "name_ruby": "Boy",
+        "kana": "おとこのこ"
+    },
+    "59": {
+        "name": "Girl",
+        "name_ruby": "Girl",
+        "kana": "おんなのこ"
+    },
+    "60": {
+        "name": "Clerk",
+        "name_ruby": "Clerk",
+        "kana": "てんいん"
+    },
+    "61": {
+        "name": "Biagio Busoni",
+        "short_name": "Biagio",
+        "kana": "びあーじおぶぞーに"
+    },
+    "62": {
+        "name": "Vasilisa",
+        "kana": "わしりーさ"
+    },
+    "63": {
+        "name": "Vento of the Front",
+        "name_ruby": "Vento of the Front",
+        "kana": "ぜんぽうのうぇんと"
+    },
+    "64": {
+        "name": "Acqua of the Back",
+        "name_ruby": "Acqua of the Back",
+        "kana": "こうほうのあっくあ"
+    },
+    "65": {
+        "name": "Tritoku Komaba",
+        "name_ruby": "Tritoku Komaba",
+        "kana": "こまばりとく"
+    },
+    "66": {
+        "name": "Shiage Hamazura",
+        "name_ruby": "Shiage Hamazura",
+        "kana": "はまづらしあげ"
+    },
+    "67": {
+        "name": "Misuzu Misaka",
+        "name_ruby": "Misuzu Misaka",
+        "kana": "みさかみすず"
+    },
+    "68": {
+        "name": "Ao Amai",
+        "name_ruby": "Ao Amai",
+        "kana": "あまいあお"
+    },
+    "69": {
+        "name": "Arisa Meigo",
+        "name_ruby": "Arisa Meigo",
+        "kana": "めいごありさ"
+    },
+    "70": {
+        "name": "Shutaura Sequenzia",
+        "short_name": "Shutaura",
+        "kana": "しゃっとあうらせくうぇんつぃあ"
+    },
+    "71": {
+        "name": "Lidvielle Tangleroad",
+        "short_name": "Lidvielle",
+        "kana": "れでぃりーたんぐるろーど"
+    },
+    "72": {
+        "name": "Jane Elves",
+        "short_name": "Jane",
+        "kana": "じぇーんえるぶす"
+    },
+    "73": {
+        "name": "Mariebeate Blackball",
+        "short_name": "Mariebeate",
+        "kana": "まりーべーとぶらっくぼーる"
+    },
+    "74": {
+        "name": "Marye Spearhead",
+        "short_name": "Marye",
+        "kana": "めありえすぴあへっど"
+    },
+    "75": {
+        "name": "Usamimi",
+        "kana": "うさみみ"
+    },
+    "76": {
+        "name": "Measure Heart",
+        "name_ruby": "Measure Heart",
+        "kana": "めじゃーはーと"
+    },
+    "77": {
+        "name": "Carissa",
+        "kana": "きゃーりさ"
+    },
+    "78": {
+        "name": "Villian",
+        "kana": "うぃりあん"
+    },
+    "79": {
+        "name": "Knight Leader",
+        "name_ruby": "Knight Leader",
+        "kana": "ないとりーだー"
+    },
+    "80": {
+        "name": "Lesser",
+        "kana": "れっさー"
+    },
+    "81": {
+        "name": "Floris",
+        "kana": "ふろりす"
+    },
+    "82": {
+        "name": "Bayrope",
+        "kana": "べいろーぷ"
+    },
+    "83": {
+        "name": "Lancis",
+        "kana": "らんしす"
+    },
+    "84": {
+        "name": "Misaka Worst",
+        "name_ruby": "Misaka Worst",
+        "kana": "みさかわーすと"
+    },
+    "85": {
+        "name": "Marian Slingeneyer",
+        "short_name": "Marian",
+        "kana": "まりあんすりんげないやー"
+    },
+    "86": {
+        "name": "Lidivia Lorenzetti",
+        "short_name": "Lidivia",
+        "kana": "りどうぃあろれんつぇってぃ"
+    },
+    "87": {
+        "name": "Index-tan",
+        "name_ruby": "Index-tan",
+        "kana": "いんでっくすたん"
+    },
+    "88": {
+        "name": "Agnese-tan",
+        "kana": "あにぇーぜたん"
+    },
+    "89": {
+        "name": "Misaka-tan",
+        "kana": "みさかたん"
+    },
+    "90": {
+        "name": "Hibiki Kukimoto",
+        "name_ruby": "Hibiki Kukimoto",
+        "kana": "くきもとひびき"
+    },
+    "91": {
+        "name": "Fuga Sakurazaka",
+        "name_ruby": "Fuga Sakurazaka",
+        "kana": "さくらざかふうが"
+    },
+    "92": {
+        "name": "Esther Rosenthal",
+        "short_name": "Esther",
+        "kana": "えすてるろーぜんたーる"
+    },
+    "93": {
+        "name": "Junko Hokaze",
+        "name_ruby": "Junko Hokaze",
+        "kana": "ほかぜじゅんこ"
+    },
+    "94": {
+        "name": "Fiamma of the Right",
+        "name_ruby": "Fiamma of the Right",
+        "kana": "うほうのふぃあんま"
+    },
+    "95": {
+        "name": "Terra of the Left",
+        "name_ruby": "Terra of the Left",
+        "kana": "さほうのてっら"
+    },
+    "96": {
+        "name": "Dormitory Supervisor",
+        "name_ruby": "Dormitory Supervisor",
+        "kana": "りょうかん"
+    },
+    "97": {
+        "name": "Cleaning Robot",
+        "name_ruby": "Cleaning Robot",
+        "kana": "おそうじろぼっと"
+    },
+    "98": {
+        "name": "Kato",
+        "name_ruby": "Kato",
+        "kana": "かと"
+    },
+    "99": {
+        "name": "Thor",
+        "kana": "とーる"
+    },
+    "100": {
+        "name": "Ollerus",
+        "kana": "おっれるす"
+    },
+    "101": {
+        "name": "Stephanie Gorgeouspalace",
+        "short_name": "Stephanie",
+        "kana": "すてふぁにーごーじゃすぱれす"
+    },
+    "102": {
+        "name": "Gunha Sogiita",
+        "name_ruby": "Gunha Sogiita",
+        "kana": "そぎいたぐんは"
+    },
+    "103": {
+        "name": "Kakeru Kamisato",
+        "name_ruby": "Kakeru Kamisato",
+        "kana": "かみさとかける"
+    },
+    "104": {
+        "name": "Furan Karasuma",
+        "name_ruby": "Furan Karasuma",
+        "kana": "からすまふらん"
+    },
+    "105": {
+        "name": "Furan Karasuma",
+        "name_ruby": "Furan Karasuma",
+        "kana": "からすまふらん",
+        "name_toarubook": "Furan Karasuma 2"
+    },
+    "106": {
+        "name": "High Priest",
+        "name_ruby": "High Priest",
+        "kana": "そうじょう"
+    },
+    "107": {
+        "name": "Nephthys",
+        "kana": "ねふてゅす"
+    },
+    "108": {
+        "name": "Niang-Niang",
+        "name_ruby": "Niang-Niang",
+        "kana": "にゃんにゃん"
+    },
+    "109": {
+        "name": "Patricia Birdway",
+        "short_name": "Patricia",
+        "kana": "ぱとりしあばーどうぇい"
+    },
+    "110": {
+        "name": "Misaki Shokuhou's Faction Member",
+        "name_ruby": "Misaki Shokuhou Faction Member",
+        "kana": "しょくほうみさきのはばつめんばー"
+    },
+    "111": {
+        "name": "Leader",
+        "kana": "りーだー"
+    },
+    "112": {
+        "name": "Naru",
+        "kana": "なる"
+    },
+    "113": {
+        "name": "Seike",
+        "name_ruby": "Seike",
+        "kana": "せいけ"
+    },
+    "114": {
+        "name": "Yakumaru",
+        "name_ruby": "Yakumaru",
+        "kana": "やくまる"
+    },
+    "115": {
+        "name": "Ryoko Kuriba",
+        "name_ruby": "Ryoko Kuriba",
+        "kana": "くりばりょうこ"
+    },
+    "116": {
+        "name": "Doppelganger",
+        "kana": "どっぺるげんがー"
+    },
+    "117": {
+        "name": "Fräulein Kreutune",
+        "kana": "ふろいらいんくろいとぅーね"
+    },
+    "118": {
+        "name": "Rakko Yumiya",
+        "name_ruby": "Rakko Yumiya",
+        "kana": "ゆみやらっこ"
+    },
+    "119": {
+        "name": "Misaka Imouto-tan",
+        "name_ruby": "Misaka Imouto-tan",
+        "kana": "みさかいもうとたん"
+    },
+    "120": {
+        "name": "Cendrillon",
+        "kana": "さんどりよん"
+    },
+    "121": {
+        "name": "Fremea Seivelun",
+        "short_name": "Fremea",
+        "kana": "ふれめあせいうぇるん"
+    },
+    "122": {
+        "name": "Brunhild Eikthyrnir",
+        "kana": "ぶりゅんひるどえいくとべる"
+    },
+    "123": {
+        "name": "Silvia",
+        "kana": "しるびあ"
+    },
+    "124": {
+        "name": "Mjolnir",
+        "kana": "みょるにる",
+        "name_toarubook": "Mjolnir"
+    },
+    "125": {
+        "name": "Five Over",
+        "kana": "ふぁいぶおーばー"
+    },
+    "126": {
+        "name": "Shinobu Nunotaba",
+        "name_ruby": "Shinobu Nunotaba",
+        "kana": "ぬのたばしのぶ"
+    },
+    "127": {
+        "name": "Tsuzuri Tessou",
+        "name_ruby": "Tsuzuri Tessou",
+        "kana": "てっそうつづり"
+    },
+    "128": {
+        "name": "Therestina Kihara Lifeline",
+        "name_ruby": "Therestina Kihara Lifeline",
+        "short_name": "Therestina",
+        "kana": "てれすてぃーなきはららいふらいん"
+    },
+    "129": {
+        "name": "Erii Haruue",
+        "name_ruby": "Erii Haruue",
+        "kana": "はるうええりい"
+    },
+    "130": {
+        "name": "Febri",
+        "name_ruby": "Febri",
+        "kana": "ふぇぶり"
+    },
+    "131": {
+        "name": "Journey",
+        "kana": "じゃーにー"
+    },
+    "132": {
+        "name": "Mina Mathers",
+        "short_name": "Mina",
+        "kana": "みなめいざーす"
+    },
+    "133": {
+        "name": "Ureapadde Exica",
+        "short_name": "Ureapadde",
+        "kana": "うれあぱでぃーえきしか"
+    },
+    "134": {
+        "name": "Sodshty Exica",
+        "short_name": "Sodshty",
+        "kana": "そーずてぃえきしか"
+    },
+    "135": {
+        "name": "Group Contact Male",
+        "name_ruby": "Group Contact Male",
+        "kana": "ぐるーぷのれんらくまどぐちのおとこ"
+    },
+    "136": {
+        "name": "ITEM Contact Female",
+        "name_ruby": "ITEM Contact Female",
+        "kana": "あいてむのれんらくまどぐちのおんな"
+    },
+    "137": {
+        "name": "Civilian",
+        "name_ruby": "Civilian",
+        "kana": "いっぱんじん"
+    },
+    "138": {
+        "name": "Pen of John",
+        "name_ruby": "Pen of John",
+        "kana": "よはねのぺん",
+        "name_toarubook": "Pen of John"
+    },
+    "139": {
+        "name": "Mitsuri Kosaku",
+        "name_ruby": "Mitsuri Kosaku",
+        "kana": "こうざくみとり"
+    },
+    "140": {
+        "name": "Female Researcher",
+        "name_ruby": "Female Researcher",
+        "kana": "じょせいけんきゅういん"
+    },
+    "141": {
+        "name": "Xochitl",
+        "kana": "しょちとる"
+    },
+    "150": {
+        "name": "Shaei Miyama",
+        "name_ruby": "Shaei Miyama",
+        "kana": "みやましゃえい"
+    },
+    "153": {
+        "name": "Etzali",
+        "kana": "えつぁり"
+    },
+    "154": {
+        "name": "Mikoto Misaka",
+        "name_ruby": "Mikoto Misaka",
+        "kana": "みさかみこと",
+        "name_toarubook": "Mikoto Misaka (PHASE-NEXT)"
+    },
+    "155": {
+        "name": "Salome",
+        "name_ruby": "Salome",
+        "kana": "さろめ"
+    },
+    "163": {
+        "name": "Aomi Yanagisako",
+        "name_ruby": "Aomi Yanagisako",
+        "kana": "やなぎさこあおみ"
+    },
+    "164": {
+        "name": "Miho Juufuku",
+        "name_ruby": "Miho Juufuku",
+        "kana": "じゅうふくみほ"
+    },
+    "165": {
+        "name": "Wataru Kurozuma",
+        "name_ruby": "Wataru Kurozuma",
+        "kana": "くろづまわたる"
+    },
+    "166": {
+        "name": "FOOS Disguise Body",
+        "name_ruby": "FOOS Disguise Body",
+        "kana": "ふぁいぶおーばーおーえすぎそうたい"
+    },
+    "167": {
+        "name": "Hanzo Hattori",
+        "name_ruby": "Hanzo Hattori",
+        "kana": "はっとりはんぞう"
+    },
+    "168": {
+        "name": "Banka Yobo",
+        "name_ruby": "Banka Yobo",
+        "kana": "よぼうばんか"
+    },
+    "169": {
+        "name": "Fuse-Kazakiri",
+        "kana": "ひゅーずかざきり"
+    },
+    "170": {
+        "name": "Hatsuya Kaitabi",
+        "name_ruby": "Hatsuya Kaitabi",
+        "kana": "かいたびはつや"
+    },
+    "171": {
+        "name": "Cabbage",
+        "kana": "きゃべつ"
+    },
+    "172": {
+        "name": "Trick Art",
+        "name_ruby": "Trick Art",
+        "kana": "とりっくあーと"
+    },
+    "173": {
+        "name": "Tsuguo Hebitani",
+        "name_ruby": "Tsuguo Hebitani",
+        "kana": "へびたにつぐお"
+    },
+    "174": {
+        "name": "Ayu Mitsuari",
+        "name_ruby": "Ayu Mitsuari",
+        "kana": "みつありあゆ"
+    },
+    "175": {
+        "name": "Kaitz Knockleben",
+        "short_name": "Kaitz",
+        "kana": "かいつのっくれーべん"
+    },
+    "176": {
+        "name": "Dolly",
+        "kana": "どりー"
+    },
+    "177": {
+        "name": "Elizard",
+        "kana": "えりざーど"
+    },
+    "178": {
+        "name": "Rimeaea",
+        "kana": "りめえあ"
+    },
+    "179": {
+        "name": "Noukan Kihara",
+        "name_ruby": "Noukan Kihara",
+        "kana": "きはらのうかん"
+    },
+    "185": {
+        "name": "Yoshio Baba",
+        "name_ruby": "Yoshio Baba",
+        "kana": "ばばよしお"
+    },
+    "186": {
+        "name": "Mikoto Misaka (Child)",
+        "name_ruby": "Mikoto Misaka (Child)",
+        "kana": "みさかみことようしょうき"
+    },
+    "193": {
+        "name": "Medical Staff",
+        "kana": "いりょうすたっふ"
+    },
+    "194": {
+        "name": "Tsushima",
+        "name_ruby": "Tsushima",
+        "kana": "つしま"
+    },
+    "195": {
+        "name": "Ayame Fusou",
+        "name_ruby": "Ayame Fusou",
+        "kana": "ふそうあやめ"
+    },
+    "201": {
+        "name": "Komaki Makigami",
+        "name_ruby": "Komaki Makigami",
+        "kana": "まきがみこまき"
+    },
+    "203": {
+        "name": "Aleister Crowley (Young Girl)",
+        "name_ruby": "Aleister Crowley (Young Girl)",
+        "short_name": "Aleister (Young Girl)",
+        "kana": "あれいすたーくろうりー"
+    },
+    "204": {
+        "name": "Megumi Teshio",
+        "name_ruby": "Megumi Teshio",
+        "kana": "てしおめぐみ"
+    },
+    "205": {
+        "name": "Beetle 05",
+        "kana": "かぶとむしぜろご"
+    },
+    "206": {
+        "name": "Haruki Aritomi",
+        "name_ruby": "Haruki Aritomi",
+        "kana": "ありとみはるき"
+    },
+    "207": {
+        "name": "Shunichi Kosako",
+        "name_ruby": "Shunichi Kosako",
+        "kana": "こさこしゅんいち"
+    },
+    "208": {
+        "name": "Hirotada Sekimura",
+        "name_ruby": "Hirotada Sekimura",
+        "kana": "せきむらひろただ"
+    },
+    "209": {
+        "name": "Jun Sakurai",
+        "name_ruby": "Jun Sakurai",
+        "kana": "さくらいじゅん"
+    },
+    "210": {
+        "name": "Kenji Madarame",
+        "name_ruby": "Kenji Madarame",
+        "kana": "まだらめけんじ"
+    },
+    "217": {
+        "name": "Banri Edasaki",
+        "name_ruby": "Banri Edasaki",
+        "kana": "えださきばんり"
+    },
+    "221": {
+        "name": "Teitoku Kakine",
+        "name_ruby": "Teitoku Kakine",
+        "kana": "かきねていとく"
+    },
+    "231": {
+        "name": "Matthai Reese (Pope)",
+        "name_ruby": "Matthai Reese (Pope)",
+        "short_name": "Matthai",
+        "kana": "またいりーすろーまきょうこう"
+    },
+    "232": {
+        "name": "Suama Oyafune",
+        "name_ruby": "Suama Oyafune",
+        "kana": "おやふねすあま"
+    },
+    "233": {
+        "name": "Monaka Oyafune",
+        "name_ruby": "Monaka Oyafune",
+        "kana": "おやふねもなか"
+    },
+    "234": {
+        "name": "Coronzon",
+        "kana": "ころんぞん"
+    },
+    "235": {
+        "name": "Chimitsu Sunazara",
+        "name_ruby": "Chimitsu Sunazara",
+        "kana": "すなざらちみつ"
+    },
+    "236": {
+        "name": "Saraku",
+        "name_ruby": "Saraku",
+        "kana": "さらく"
+    },
+    "237": {
+        "name": "Hakase",
+        "name_ruby": "Hakase",
+        "kana": "はかせ"
+    },
+    "238": {
+        "name": "Tatsuhiko Saku",
+        "name_ruby": "Tatsuhiko Saku",
+        "kana": "さくたつひこ"
+    },
+    "239": {
+        "name": "Yamate",
+        "name_ruby": "Yamate",
+        "kana": "やまて"
+    },
+    "240": {
+        "name": "Tetsumou",
+        "name_ruby": "Tetsumou",
+        "kana": "てつもう"
+    },
+    "241": {
+        "name": "Thirteen Death",
+        "kana": "さーてぃーんです"
+    },
+    "242": {
+        "name": "City Macabre",
+        "kana": "してぃまかーぶる"
+    },
+    "243": {
+        "name": "Kuruwa",
+        "name_ruby": "Kuruwa",
+        "kana": "くるわ"
+    },
+    "244": {
+        "name": "Diane Fortune",
+        "short_name": "Diane",
+        "kana": "だいあん"
+    },
+    "245": {
+        "name": "Yuiitsu Kihara",
+        "name_ruby": "Yuiitsu Kihara",
+        "kana": "きはらゆいいつ"
+    },
+    "246": {
+        "name": "Kagun Kihara",
+        "name_ruby": "Kagun Kihara",
+        "kana": "きはらかぐん"
+    },
+    "247": {
+        "name": "Ruka Toyama",
+        "name_ruby": "Ruka Toyama",
+        "kana": "とやまるか"
+    },
+    "249": {
+        "name": "Maria Kumokawa",
+        "name_ruby": "Maria Kumokawa",
+        "kana": "くもかわまりあ"
+    },
+    "250": {
+        "name": "Yuriko Suzushina",
+        "name_ruby": "Yuriko Suzushina",
+        "kana": "すずしなゆりこ"
+    },
+    "251": {
+        "name": "Eren Arimura",
+        "name_ruby": "Eren Arimura",
+        "kana": "ありむらえれん"
+    },
+    "252": {
+        "name": "Hirumi Hishigata",
+        "name_ruby": "Hirumi Hishigata",
+        "kana": "ひしがたひるみ"
+    },
+    "253": {
+        "name": "Kliffoth Puzzle 545",
+        "kana": "くりふぁぱずる"
+    },
+    "256": {
+        "name": "Mikihiko Hishigata",
+        "name_ruby": "Mikihiko Hishigata",
+        "kana": "ひしがたみきひこ"
+    },
+    "263": {
+        "name": "Mark Space",
+        "name_ruby": "Mark Space",
+        "short_name": "Mark",
+        "kana": "まーくすぺーす"
+    },
+    "265": {
+        "name": "Salome A. Iliyevica",
+        "short_name": "Salome",
+        "kana": "さろーにゃえーいりうぃか"
+    },
+    "266": {
+        "name": "Roberto Katze",
+        "short_name": "Roberto",
+        "kana": "ろべるとかっつぇ"
+    },
+    "273": {
+        "name": "Noel Cox Shankar",
+        "name_ruby": "Noel Cox Shankar",
+        "short_name": "Noel",
+        "kana": "のえるこっくすしゃんかーる"
+    },
+    "274": {
+        "name": "Humpty",
+        "name_ruby": "Humpty",
+        "kana": "はんぷてぃ"
+    },
+    "284": {
+        "name": "Soutai",
+        "name_ruby": "Soutai",
+        "kana": "そうたい"
+    },
+    "285": {
+        "name": "Sugitani",
+        "name_ruby": "Sugitani",
+        "kana": "すぎたに"
+    },
+    "287": {
+        "name": "Sasha Kreutzev",
+        "short_name": "Sasha",
+        "kana": "さーしゃくろいつぇふ"
+    },
+    "288": {
+        "name": "Rensa",
+        "name_ruby": "Rensa",
+        "kana": "れんさ"
+    },
+    "292": {
+        "name": "Accelerator (Child)",
+        "name_ruby": "Accelerator (Child)",
+        "kana": "あくせられーたようしょうき"
+    },
+    "293": {
+        "name": "Souji Kihara",
+        "name_ruby": "Souji Kihara",
+        "kana": "きはらそうじ"
+    },
+    "294": {
+        "name": "Ringo Yuzuriha",
+        "name_ruby": "Ringo Yuzuriha",
+        "kana": "ゆずりはりんご"
+    },
+    "295": {
+        "name": "\"Woman of Desolation\"",
+        "name_ruby": "\"Woman of Desolation\"",
+        "kana": "けいこくのおんな"
+    },
+    "296": {
+        "name": "Tomoka Ryugou",
+        "name_ruby": "Tomoka Ryugou",
+        "kana": "りゅうごうともか"
+    },
+    "297": {
+        "name": "MacGregor Mathers",
+        "short_name": "MacGregor",
+        "kana": "まぐれがーめいざーす"
+    },
+    "298": {
+        "name": "Aleister Crowley (Great Demon)",
+        "name_ruby": "Aleister Crowley (Great Demon)",
+        "short_name": "Aleister (Great Demon)",
+        "kana": "あれいすたーくろうりーだいあくま"
+    },
+    "299": {
+        "name": "Tecpatl",
+        "kana": "てくぱとる"
+    },
+    "300": {
+        "name": "Tochitli",
+        "kana": "とちとり"
+    },
+    "302": {
+        "name": "Elizarina",
+        "kana": "えりざりーな"
+    },
+    "303": {
+        "name": "Clans R. Tsarsky",
+        "short_name": "Clans",
+        "kana": "くらんすあーるつぁーるすきー"
+    },
+    "304": {
+        "name": "Digurv",
+        "kana": "でぃぐるう"
+    },
+    "305": {
+        "name": "Nikolai Tolstoy",
+        "short_name": "Nikolai",
+        "kana": "にこらいとるすとい"
+    },
+    "501": {
+        "name": "Security Robot",
+        "name_ruby": "Security Robot",
+        "kana": "けいびろぼっと"
+    },
+    "502": {
+        "name": "Anti-Skill",
+        "name_ruby": "Anti-Skill",
+        "kana": "あんちすきる"
+    },
+    "503": {
+        "name": "Hound Dog",
+        "name_ruby": "Hound Dog",
+        "kana": "はうんどどっぐ"
+    },
+    "504": {
+        "name": "Delinquent",
+        "name_ruby": "Delinquent",
+        "kana": "ふりょう"
+    },
+    "505": {
+        "name": "Amakusa-shiki Member",
+        "name_ruby": "Amakusa-shiki Member",
+        "kana": "あまくさしきじゅうじせいきょうと"
+    },
+    "506": {
+        "name": "Student",
+        "name_ruby": "Student",
+        "kana": "がくせい"
+    },
+    "507": {
+        "name": "Student",
+        "name_ruby": "Student",
+        "kana": "がくせい"
+    },
+    "508": {
+        "name": "Agent",
+        "kana": "えーじぇんと"
+    },
+    "509": {
+        "name": "Golem Ellis",
+        "kana": "ごーれむえりす"
+    },
+    "510": {
+        "name": "Magician",
+        "name_ruby": "Magician",
+        "kana": "まじゅつし"
+    },
+    "511": {
+        "name": "Sister",
+        "kana": "しすたー"
+    },
+    "512": {
+        "name": "Innocentius",
+        "name_ruby": "Innocentius",
+        "kana": "いのけんてぃうす"
+    },
+    "513": {
+        "name": "Amakusa-shiki Member",
+        "name_ruby": "Amakusa-shiki Member",
+        "kana": "あまくさしきじゅうじせいきょうと"
+    },
+    "514": {
+        "name": "Judgment",
+        "name_ruby": "Judgment",
+        "kana": "じゃっじめんと"
+    },
+    "515": {
+        "name": "Judgment",
+        "name_ruby": "Judgment",
+        "kana": "じゃっじめんと"
+    },
+    "516": {
+        "name": "Delinquent",
+        "name_ruby": "Delinquent",
+        "kana": "ふりょう"
+    },
+    "517": {
+        "name": "Powered Suit",
+        "name_ruby": "Powered Suit",
+        "kana": "ぱわーどすーつ"
+    },
+    "518": {
+        "name": "Ice Golem",
+        "kana": "あいすごーれむ"
+    },
+    "519": {
+        "name": "DA Operative",
+        "name_ruby": "DA Operative",
+        "kana": "でぃーえーたいいん"
+    },
+    "520": {
+        "name": "AIM Burst",
+        "name_ruby": "AIM Burst",
+        "kana": "えーあいえむばーすと"
+    },
+    "521": {
+        "name": "AIM Burst",
+        "name_ruby": "AIM Burst",
+        "kana": "えーあいえむばーすと"
+    },
+    "522": {
+        "name": "Delinquent",
+        "name_ruby": "Delinquent",
+        "kana": "ふりょう"
+    },
+    "523": {
+        "name": "Delinquent",
+        "name_ruby": "Delinquent",
+        "kana": "ふりょう"
+    },
+    "524": {
+        "name": "Therestina Kihara Lifeline",
+        "name_ruby": "Therestina Kihara Lifeline",
+        "short_name": "Therestina",
+        "kana": "てれすてぃーなきはららいふらいん"
+    },
+    "525": {
+        "name": "Vending Machine",
+        "name_ruby": "Vending Machine",
+        "kana": "じどうはんばいき"
+    },
+    "526": {
+        "name": "Gabriel",
+        "name_ruby": "Gabriel",
+        "kana": "がぶりえる",
+        "name_toarubook": "Gabriel"
+    },
+    "527": {
+        "name": "Aiwass",
+        "kana": "えいわす"
+    },
+    "528": {
+        "name": "Liquid Shadow",
+        "name_ruby": "Liquid Shadow",
+        "kana": "りきっどしゃどう"
+    },
+    "529": {
+        "name": "Watermelon",
+        "name_ruby": "Watermelon",
+        "kana": "すいか"
+    },
+    "530": {
+        "name": "\"Denizens of the Red World\"",
+        "name_ruby": "\"Denizens of the Red World\"",
+        "kana": "ぐぜのともがら"
+    },
+    "531": {
+        "name": "\"Rinne\"",
+        "name_ruby": "\"Rinne\"",
+        "kana": "りんね"
+    },
+    "532": {
+        "name": "Skill-Out",
+        "name_ruby": "Skill-Out",
+        "kana": "すきるあうと"
+    },
+    "533": {
+        "name": "Skill-Out",
+        "name_ruby": "Skill-Out",
+        "kana": "すきるあうと"
+    },
+    "534": {
+        "name": "Knight",
+        "name_ruby": "Knight",
+        "kana": "きし"
+    },
+    "535": {
+        "name": "Broken Robot",
+        "name_ruby": "Broken Robot",
+        "kana": "こしょうちゅうのろぼっと"
+    },
+    "536": {
+        "name": "Unidentified Monster",
+        "name_ruby": "Unidentified Monster",
+        "kana": "えたいのしれないかいぶつ"
+    },
+    "537": {
+        "name": "Deadlock",
+        "kana": "でっどろっく"
+    },
+    "538": {
+        "name": "Deadlock",
+        "kana": "でっどろっく"
+    },
+    "539": {
+        "name": "Therestina",
+        "short_name": "Therestina",
+        "kana": "てれすてぃーな"
+    },
+    "540": {
+        "name": "Student (Demon Clan)",
+        "name_ruby": "Student (Demon Clan)",
+        "kana": "がくせいまぞく"
+    },
+    "541": {
+        "name": "Delinquent (Demon Clan)",
+        "name_ruby": "Delinquent (Demon Clan)",
+        "kana": "ふりょうまぞく"
+    },
+    "542": {
+        "name": "Edge Bee",
+        "kana": "えっじびー"
+    },
+    "543": {
+        "name": "Silvercloth Alpha",
+        "short_name": "Silvercloth",
+        "kana": "しるばーくろーすあるふぁ"
+    },
+    "800": {
+        "name": "Touma Kamijou & Index",
+        "name_ruby": "Touma Kamijou & Index",
+        "kana": "かみじょうとうまインデックス"
+    },
+    "801": {
+        "name": "Mikoto Misaka & Kuroko Shirai",
+        "name_ruby": "Mikoto Misaka & Kuroko Shirai",
+        "kana": "みさかみことしらいくろこ"
+    },
+    "802": {
+        "name": "Accelerator & Touma Kamijou",
+        "name_ruby": "Accelerator & Touma Kamijou",
+        "kana": "アクセラレータかみじょうとうま"
+    },
+    "996": {
+        "name": "Sisters",
+        "name_ruby": "Sisters",
+        "kana": "しすたーず"
+    },
+    "997": {
+        "name": "Index-tan",
+        "name_ruby": "Index-tan",
+        "kana": "いんでっくすたん"
+    },
+    "998": {
+        "name": "Index-tan",
+        "name_ruby": "Index-tan",
+        "kana": "いんでっくすたん"
+    },
+    "999": {
+        "name": "???"
+    }
+}

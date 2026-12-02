@@ -1,0 +1,10 @@
+{
+ "Window/FootBtn/BtnClose/Text": "閉じる",
+ "Window/NumberOfVotes/Label/Text": "個人票",
+ "Window/Rank/Label/Text": "投票数順位",
+ "Window/RankingBase/InnerBase/BlankMsg": "投票情報はありません\r\n投票期間中に投票してみましょう\r",
+ "Window/Title/SubTitle": "- RANKING -",
+ "Window/Title/Title": "○○部門:○○○○:個人票ランキング",
+ "Window/TotalDateBase/Title": "更新日時 :",
+ "Window/VotingSubject/Text": "投票対象"
+}

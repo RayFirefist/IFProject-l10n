@@ -1,0 +1,18 @@
+{
+ "Window/DailyResult/Text": "ランキング確認",
+ "Window/FootBtn/BtnClose/Text": "閉じる",
+ "Window/GroupTitle/Text": "本日：グループ999",
+ "Window/Normal/DetailsBase/DateTime/Label": "集計日時:",
+ "Window/Normal/DetailsBase/GuildScore/Text": "グループ",
+ "Window/Normal/DetailsBase/MemberScore/Text": "組織内個人",
+ "Window/Normal/DetailsBase/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Window/Normal/DetailsBase/TotalGuildScore/Text": "総合",
+ "Window/Normal/PlayerRanking/CurrentRank/Unit": "i\n",
+ "Window/RankingBase/InnerBase/Empty": "ランキングはまだ集計されていません",
+ "Window/RankingReward/Text": "ランキング報酬",
+ "Window/Tabs/Tab1/Text": "グループ",
+ "Window/Tabs/Tab2/Text": "組織内個人",
+ "Window/Tabs/Tab3/Text": "総合",
+ "Window/Title/DecorationText": "- BATTLE RANKING -",
+ "Window/Title/TitleText": "組織戦線 ランキング"
+}

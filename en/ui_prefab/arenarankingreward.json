@@ -1,0 +1,8 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/Tabs/Tab1/Text": "デイリー報酬",
+ "Window/Tabs/Tab2/Text": "ベストランク報酬",
+ "Window/Tabs/Tab3/Text": "防衛報酬",
+ "Window/Title/DecorationText": "-MESSAGE -",
+ "Window/Title/TitleText": "報酬一覧"
+}

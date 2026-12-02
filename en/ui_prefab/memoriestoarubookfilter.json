@@ -1,0 +1,10 @@
+{
+    "Panel/Button1/Button1": "OK",
+    "Panel/Button2/Button2": "Cancel",
+    "Panel/Title/DecorationText": "- フィルタ・ソート -",
+    "Panel/Title/TitleText": "Filter / Sort",
+    "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/InputField/Placeholder": "Enter character name",
+    "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/Name": "WWWWWWWWWW",
+    "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/NameToggle/Label": "Character Name",
+    "Panel/ToggleRoot/FilterPanel/Title/Text": "Filter"
+}

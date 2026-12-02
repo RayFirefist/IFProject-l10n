@@ -1,0 +1,16 @@
+{
+ "Window/Button/Text": "閉じる",
+ "Window/ChangeButton/Label": "中間結果",
+ "Window/Tabs/Tab1/Text": "TOP5",
+ "Window/Tabs/Tab2/Text": "TOP６～",
+ "Window/Title/DecorationText": "- VOTING STATUS -",
+ "Window/Title/TitleText": "中間結果",
+ "Window/Top5/1st/Base/Contents/CharaName/Text": "キャラ名５６７８９０１２",
+ "Window/Top5/1st/Base/Contents/NumberOfVotes/Base/Label/Text": "投票数",
+ "Window/Top5/RightContents/2nd/Contents/NumberOfVotes/NumberOfVotes/Label/Text": "個人票",
+ "Window/Top5/RightContents/3rd/Contents/NumberOfVotes/NumberOfVotes/Label/Text": "個人票",
+ "Window/Top5/RightContents/4th/Contents/NumberOfVotes/NumberOfVotes/Label/Text": "個人票",
+ "Window/Top5/RightContents/5th/Contents/NumberOfVotes/NumberOfVotes/Label/Text": "個人票",
+ "Window/TotalDateBase/Title": "更新日時 :",
+ "Window/WarningText/Text": "最終結果は最終結果発表期間に閲覧できるようになります。"
+}

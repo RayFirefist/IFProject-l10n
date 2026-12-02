@@ -1,0 +1,18 @@
+{
+ "Base/Buttons/Button1/Button1": "イベントへ",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/InnerBase/ArenaLeague01/Message": "チーム編成のみの準備期間です。\r\nスケジュールで「マップボーナス」を確認、\rチーム編成を行い、\nPvPバトルに向けて準備しましょう！",
+ "Base/InnerBase/ArenaLeague01/ScheduleBase/Schedule": "2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/InnerBase/ArenaLeague01/ScheduleBase/Text": "チーム編成時間：",
+ "Base/InnerBase/ArenaLeague02/Message": "規定時間にバトルが発生しますのでチーム編成の最終チェックをしましょう！",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase01/Schedule": "2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase01/Text": "チーム編成時間：",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase02/Schedule": "2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase02/Text": "バトル時間　：",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase03/Schedule": "2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase03/Text": "チーム編成時間：",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase04/Schedule": "2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/InnerBase/ArenaLeague02/ScheduleBase/ScheduleBase04/Text": "バトル時間　：",
+ "Base/Title/SubTitleText": "- EVENT INFORMATION -",
+ "Base/Title/TitleText": "イベント開催情報"
+}

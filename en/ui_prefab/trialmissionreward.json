@@ -1,0 +1,11 @@
+{
+ "Anchor/Offset/Base/ItemIcon/Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
+ "Anchor/Offset/Base/ItemIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "ランクアップ!",
+ "Anchor/Offset/Base/ItemIcon/Body/CardRoot/RankUpAnimation/ExpRankUp": "ランクアップ!",
+ "Anchor/Offset/Base/ItemIcon/Body/LimitLabel/Text": "有効期限<size=13>あり</size>",
+ "Anchor/Offset/Base/ItemIcon/Body/PurchaseLabel/Text": "有償",
+ "Anchor/Offset/Base/ItemIcon/Body/StatusUpTicket/Grade": "g999",
+ "Anchor/Offset/Base/ItemIcon/Body/StatusUpTicket/Rank": "r999",
+ "Anchor/Offset/Base/Text": "アイテム名\nWWWWWWWWWWWWW",
+ "Anchor/Offset/Base/Title/Text": "プレイ評価ミッション報酬"
+}

@@ -1,0 +1,11 @@
+{
+    "Choice/ChoiceBase/Choice1/Text": "Button",
+    "Choice/ChoiceBase/Choice2/Text": "Button",
+    "Choice/ChoiceBase/Choice3/Text": "Button",
+    "Choice/ChoiceBase/Choice4/Text": "Button",
+    "Front/TextBase/IconBase/IconDefault": "I",
+    "MenuBase2/SafeArea/MenuBtnBase/ButtonBase/TweenBase/BtnAuto/Label/AutoText": "AUTO",
+    "MenuBase2/SafeArea/MenuBtnBase/ButtonBase/TweenBase/BtnHide/Label/LogText": "HIDE",
+    "MenuBase2/SafeArea/MenuBtnBase/ButtonBase/TweenBase/BtnLog/Label/LogText": "LOG",
+    "MenuBase2/SafeArea/MenuBtnBase/ButtonBase/TweenBase/BtnSkip/Label/SkipText": "SKIP"
+}

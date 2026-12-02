@@ -1,0 +1,14 @@
+{
+ "Base/Buttons/Button1/Text": "OK",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/InnerBase/ExchangeCeiling/HaveLabel": "デイリー交換上限数",
+ "Base/InnerBase/HaveMoney/HaveLabel": "所持数",
+ "Base/InnerBase/ItemNum/HaveLabel": "所持数",
+ "Base/InnerBase/Max/Text": "MAX",
+ "Base/InnerBase/Reset/Text": "リセット",
+ "Base/InnerBase/TotalBase/HaveLabel": "必要数",
+ "Base/ItemName/Name": "WWWWWWWWWWWWWWWWWWWWWWWWW",
+ "Base/Message": "以下のアイテムと交換しますか？",
+ "Base/Title/SubTitleText": "- EXCHANGE CONFIRMATION -",
+ "Base/Title/TitleText": "交換確認\n"
+}

@@ -1,0 +1,10 @@
+{
+    "Base/Base/Setting/BottomWarning/Text": "You can change this after the game has started.",
+    "Base/Base/Setting/RadioGroup/RadioButton1/Btn/Label": "Low",
+    "Base/Base/Setting/RadioGroup/RadioButton2/Btn/Label": "Medium",
+    "Base/Base/Setting/RadioGroup/RadioButton3/Btn/Label": "High",
+    "Base/Base/Setting/TopMessage": "Configure the in-game graphics settings.\nYou can choose from three levels of visual quality.",
+    "Base/Button/Button1/Button1": "OK",
+    "Base/Title/SubTitleText": "- グラフィック設定 -",
+    "Base/Title/TitleText": "Graphics Settings"
+}

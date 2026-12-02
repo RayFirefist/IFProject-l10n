@@ -1,0 +1,13 @@
+{
+ "Base/Buttons/Button1/Button1": "イベントへ",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/InnerBase/GuildBattle/BossInfo/Boss/BossName": "【二つ名二つ名二つ名○】キャラクター名○○○キャラクター２０文字",
+ "Base/InnerBase/GuildBattle/BossInfo/Text": "今日のボス情報",
+ "Base/InnerBase/GuildBattle/Message1": "組織みんなでボスを撃破して、本戦出場を目指そう！",
+ "Base/InnerBase/GuildBattle/Message2": "ボスを選んで戦い、〇回戦突破を目指そう！",
+ "Base/InnerBase/GuildBattle/Message3": "ボスを選んで戦い、優勝を目指そう！",
+ "Base/InnerBase/ScheduleBase1/Schedule": "バトル時間：2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/InnerBase/ScheduleBase2/Schedule": "休憩時間：2020/12/31(土) 18:00 ~ 2020/12/31(土) 00:00",
+ "Base/Title/SubTitleText": "- EVENT INFORMATION -",
+ "Base/Title/TitleText": "イベント開催情報"
+}

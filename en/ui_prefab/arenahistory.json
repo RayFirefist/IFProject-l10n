@@ -1,0 +1,6 @@
+{
+ "Window/BottomWarning/Text": "対戦履歴の最大表示は10件、及び過去7日間で表示されます",
+ "Window/Button/Text": "閉じる",
+ "Window/Title/DecorationText": "- MATCH HISTORY -",
+ "Window/Title/TitleText": "対戦履歴"
+}

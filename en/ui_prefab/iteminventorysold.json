@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/InnerBase/GetMc/Label/Text": "所持数",
+ "Base/InnerBase/HaveItem/Label/Text": "所持数",
+ "Base/Message1/SellItemText": "を売却して",
+ "Base/Message2/GetMcText": "を獲得しました。",
+ "Base/Title/SubTitleText": "- COMPLETE -",
+ "Base/Title/TitleText": "売却完了"
+}

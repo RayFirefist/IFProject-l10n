@@ -1,0 +1,13 @@
+{
+ "Base/Base/01InviteUser/Buttons/Button1/Button1": "閉じる",
+ "Base/Base/01InviteUser/Buttons/Button2/Button2": "友達招待TOPへ",
+ "Base/Base/01InviteUser/CheckBox/CheckBox/Label": "今後表示しない",
+ "Base/Base/01InviteUser/Message": "友達を招待して、ゲコ太石をゲットしよう！",
+ "Base/Base/02InvitedUser/Buttons/Button1/Button1": "閉じる",
+ "Base/Base/02InvitedUser/Buttons/Button2/Button2": "友達招待TOPへ",
+ "Base/Base/02InvitedUser/Buttons/Button3/Button3": "Twitterで探す",
+ "Base/Base/02InvitedUser/CheckBox/CheckBox/Label": "次の月曜日まで表示しない",
+ "Base/Base/02InvitedUser/Message": "友達招待を受けて、ゲコ太石をゲットしよう！",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "友達招待"
+}

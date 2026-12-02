@@ -1,0 +1,7 @@
+{
+ "Base/CloseButton/Text": "閉じる",
+ "Base/InnerBase /Content/Message": "デイリーミッションパスAの期間がもうすぐ終了します。\r\n期間：YYYY/MM/DD hh:mmまで\r\nミッションパスの延長購入して期間を延長することができます。\r",
+ "Base/InnerBase /Content/ToShopButton/Text": "ゲコ太石・ショップで\r\n延長購入する\r",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "延長確認のお知らせ\r"
+}

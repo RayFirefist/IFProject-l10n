@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/AgainButton/Button1": "引き直す",
+ "Base/Buttons/AgainButton/InnerBase/Cost": "残り99回",
+ "Base/Buttons/AgainConfirmButton/Button1": "確定する",
+ "Base/InnerBase/AgainLastMessage": "最後の引き直しとなります\n得られた抽選結果で自動的に確定します",
+ "Base/Title/SubTitleText": "- INFORMATION -",
+ "Base/Title/TitleText": "引き直し可能 ガチャ名"
+}

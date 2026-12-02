@@ -1,0 +1,19 @@
+{
+ "Panel/Button1/Button1": "OK",
+ "Panel/Button2/Button2": "キャンセル",
+ "Panel/Title/DecorationText": "-MESSAGE -",
+ "Panel/Title/TitleText": "フィルタ・ソート",
+ "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/InputField/Placeholder": "キャラクター名を入力してください",
+ "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/Name": "WWWWWWWWWW",
+ "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/NameToggle/Label": "キャラクター名",
+ "Panel/ToggleRoot/FilterPanel/Panel/StarCount/Label": "★の数",
+ "Panel/ToggleRoot/FilterPanel/Panel/Type/ASSISTToggle/Label": "アシスト",
+ "Panel/ToggleRoot/FilterPanel/Panel/Type/BattleToggle/Label": "バトル",
+ "Panel/ToggleRoot/FilterPanel/Panel/Type/Label": "タイプ",
+ "Panel/ToggleRoot/FilterPanel/Title/Text": "絞り込み",
+ "Panel/ToggleRoot/SortPanel/Panel/AvailableToggle/ToggleTarget/Label": "人物順",
+ "Panel/ToggleRoot/SortPanel/Panel/GradeToggle/ToggleTarget/Label": "タイプ順",
+ "Panel/ToggleRoot/SortPanel/Panel/RankToggle/ToggleTarget/Label": "レアリティ順",
+ "Panel/ToggleRoot/SortPanel/Panel/RarityToggle/ToggleTarget/Label": "所持数順",
+ "Panel/ToggleRoot/SortPanel/Title/Text": "表示順"
+}

@@ -1,0 +1,9 @@
+{
+    "Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
+    "Body/CardRoot/RankUpAnimation/CpRankUp": "RANK UP!",
+    "Body/CardRoot/RankUpAnimation/ExpRankUp": "RANK UP!",
+    "Body/LimitLabel/Text": "Expiry Date<size=13> Set</size>",
+    "Body/PurchaseLabel/Text": "Paid",
+    "Body/StatusUpTicket/Grade": "g999",
+    "Body/StatusUpTicket/Rank": "r999"
+}

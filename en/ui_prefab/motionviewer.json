@@ -1,0 +1,11 @@
+{
+    "Base/Btn/CharaButton/Text": "Select Character",
+    "Base/Btn/HideButton/Text": "Toggle\nUI\n[U]",
+    "Base/Btn/SettingButton/Text": "Other Settings",
+    "Base/CharaListBase/SortButton/Button/Label": "Sort",
+    "Base/CharaListBase/Title/Text": "Character List",
+    "Base/CharaListBase/TotalInfo/TotalInfo": "<size=22>099</size>/999",
+    "Base/LeftMenu/CardName/Name": "Character Name",
+    "Base/LeftMenu/CardName/title": "[Character Epithet]",
+    "Base/LeftMenu/Title/Text": "Direction List"
+}

@@ -1,0 +1,74 @@
+{
+ "silence": {
+  "name": "沈黙",
+  "description": "スキル発動ができなくなる"
+ },
+ "str_up": {
+  "name": "物理攻撃力アップ",
+  "description": "物理攻撃力が上昇する"
+ },
+ "faint": {
+  "name": "気絶",
+  "description": "すべての行動ができなくなる"
+ },
+ "seal": {
+  "name": "封印",
+  "description": "必殺技発動ができなくなる"
+ },
+ "confusion": {
+  "name": "混乱",
+  "description": "混乱"
+ },
+ "assistban": {
+  "name": "アシストスキル禁止",
+  "description": "アシストスキル禁止"
+ },
+ "inte_up": {
+  "name": "異能攻撃力アップ",
+  "description": "異能攻撃力が上昇する"
+ },
+ "inte_down": {
+  "name": "異能攻撃力ダウン",
+  "description": "異能攻撃力が減少する"
+ },
+ "shock": {
+  "name": "感電",
+  "description": "移動以外の行動ができなくなる"
+ },
+ "vit_up": {
+  "name": "物理防御力アップ",
+  "description": "物理防御力が上昇する"
+ },
+ "paralysis": {
+  "name": "麻痺",
+  "description": "麻痺"
+ },
+ "str_down": {
+  "name": "物理攻撃力ダウン",
+  "description": "物理攻撃力が減少する"
+ },
+ "mind_down": {
+  "name": "異能防御力ダウン",
+  "description": "異能防御力が減少する"
+ },
+ "break": {
+  "name": "ブレイク",
+  "description": "すべての行動ができなくなる　※ターン経過以外では解除できない"
+ },
+ "mind_up": {
+  "name": "異能防御力アップ",
+  "description": "異能防御力が上昇する"
+ },
+ "vit_down": {
+  "name": "物理防御力ダウン",
+  "description": "物理防御力が減少する"
+ },
+ "freeze": {
+  "name": "移動不可",
+  "description": "キャラクターの移動ができなくなる"
+ },
+ "isolation": {
+  "name": "孤立",
+  "description": "孤立"
+ }
+}

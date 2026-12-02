@@ -1,0 +1,23 @@
+{
+ "Base/Buttons/CancelBtn/Button": "キャンセル",
+ "Base/Buttons/OKBtn/Button": "OK",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem1/List/Base/GuildName": "WWWWWWWWWWWWWWWWWWWW",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem1/RankDropdown/Label": "選択",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem1/RankDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem1/RankingExpected/Base/Text": "予想順位：1位",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem2/List/Base/GuildName": "WWWWWWWWWWWWWWWWWWWW",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem2/RankDropdown/Label": "選択",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem2/RankDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem2/RankingExpected/Base/Text": "予想順位：1位",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem3/List/Base/GuildName": "WWWWWWWWWWWWWWWWWWWW",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem3/RankDropdown/Label": "選択",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem3/RankDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem3/RankingExpected/Base/Text": "予想順位：1位",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem4/List/Base/GuildName": "WWWWWWWWWWWWWWWWWWWW",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem4/RankDropdown/Label": "選択",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem4/RankDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+ "Base/InnerBase/List/GuildTournamentPredictionListItem4/RankingExpected/Base/Text": "予想順位：1位",
+ "Base/Text": "順位予想を確定させます。\nよろしいでしょうか。",
+ "Base/Title/SubTitleText": "- RANKING CONFIRMATION -",
+ "Base/Title/TitleText": "投票遊戯・確定確認"
+}

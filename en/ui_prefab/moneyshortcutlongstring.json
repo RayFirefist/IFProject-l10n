@@ -1,0 +1,14 @@
+{
+ "Base/Buttons/BuyMoneyButton/BuyMoneyButtonText": "ゲコ太石購入",
+ "Base/Buttons/CancelButton/CancelButtonText": "キャンセル",
+ "Base/Buttons/DecideButton/DecideButtonText": "OK",
+ "Base/Buttons/DecideButton02/DecideButtonText": "OK",
+ "Base/InnerBase/Layout/CostBase/MoneyCost/Label": "所持数",
+ "Base/InnerBase/Layout/CostBase/PointCost/LabelHealed/Text": "スタミナ",
+ "Base/InnerBase/Layout/Message1": "ゲコ太石を消費してガチャを99回引きますか？",
+ "Base/InnerBase/Layout/Message2": "※ 無償アイテムを優先して消費します。",
+ "Base/InnerBase/Layout/Warning/WarningText": "※引き直し可能回数が0になるまで再度抽選に挑戦することができます\r\n※引き直しを行った場合、前の抽選結果に戻すことはできません\r\n※ガチャの結果は抽選結果を確定することで獲得となります\r\n※ガチャのセット内容、おまけ、ゲコ太メダルは抽選結果の確定時に獲\r得となります\r\n※開催期間を過ぎると引き直しはできなくなり、最終結果で確定します",
+ "Base/InnerBase/Warning/HealCount/HealCountText": "本日の回復可能回数: 30/30回",
+ "Base/Serif/TimerLabel": "待ち合わせまで",
+ "Base/Title/SubTitleText": "- STAMINA RECOVERY -"
+}

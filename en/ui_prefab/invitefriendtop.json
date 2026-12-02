@@ -1,0 +1,21 @@
+{
+ "01/Base/Bottom/01Button/Disable/CautionText01": "条件を満たしていません",
+ "01/Base/Bottom/01Button/Disable/CautionText02": "入力済みです",
+ "01/Base/Bottom/01Button/Text": "招待者の\nプレイヤーID入力",
+ "01/Base/Bottom/02Button/Text": "ツイートで友達招待",
+ "01/Base/Bottom/CopyButton/Text": "IDコピー",
+ "01/Base/Bottom/PlayerID/Text": "プレイヤーID",
+ "01/Base/Text": "「とあるIF」を始めたての友達、\t\rもしくは「とあるIF」をお休みしていた友達に\t\rプレイヤーIDを入力してもらうと招待が成立！\n　\r招待が成立すると、\n　　友達へゲコ太石 3000個プレゼント！\n\r　　あなたに最大 10000個プレゼント！",
+ "02/List/ListMsg": "リストに表示するプレイヤーがいません",
+ "03/Base/Section01/Text": "あなたが招待したプレイヤー数",
+ "03/Base/Section02/Text": "招待者ログイン達成報酬のゲコ太石獲得数",
+ "03/Base/Section03/Text": "招待者ミッション達成報酬のゲコ太石獲得数",
+ "03/Base/Section04/SortButton/Button/Label": "詳細",
+ "03/Base/Section04/Text": "あなたを招待したプレイヤー情報",
+ "Tabs/Tab1/Text": "友達招待",
+ "Tabs/Tab1/TextOn": "友達招待",
+ "Tabs/Tab2/Text": "招待プレイヤー情報",
+ "Tabs/Tab2/TextOn": "招待プレイヤー情報",
+ "Tabs/Tab3/Text": "招待情報",
+ "Tabs/Tab3/TextOn": "招待情報"
+}

@@ -1,0 +1,10 @@
+{
+ "Base/BottomWarning/Text": "必要な覚醒結晶が不足しています",
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/Buttons/LimitBreakButton1/Text": "限界突破する",
+ "Base/Cost/HaveItem/Text": "所持数",
+ "Base/Cost/NeedItem/Text": "消費数",
+ "Base/LatentAbilityBand/Text": "潜在能力解放：能力の名前",
+ "Base/Title/DecorationText": "- LIMIT BREAK CONFIRMATION -",
+ "Base/Title/TitleText": "限界突破確認"
+}

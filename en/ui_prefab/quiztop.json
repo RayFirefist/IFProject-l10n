@@ -1,0 +1,11 @@
+{
+ "Bottom/AllAnswerNum": "/　問中\n",
+ "Bottom/QuizButton/Disable/Badge/Base/BadgeBG/StepText": "今日のクイズは終了しています",
+ "Bottom/QuizButton/Text": "今日のクイズに挑戦する",
+ "Bottom/Text": "現在の正答数",
+ "Label/Text": "日替わりでクイズ出題！忘れずに挑戦しよう！",
+ "Schedule/Schedule01Title": "クイズ開催期間:",
+ "Schedule/Schedule01Title/Schedule01": "MM/DD hh:mm ～ MM/DD hh:mm",
+ "Schedule/Schedule02Title": "今日のクイズの解答期限:",
+ "Schedule/Schedule02Title/Schedule02": "MM/DD hh:mm ～ MM/DD hh:mm"
+}

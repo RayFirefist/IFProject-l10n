@@ -1,0 +1,11 @@
+{
+ "Base/CloseButton/Button": "閉じる",
+ "Base/Title/SubTitleText": "- BATTLE HISTORY -",
+ "Base/Title/TitleText": "対戦確認 & 履歴【ｎ回目】",
+ "List/ResultList/Result01/DetailBtn/Text": "対戦詳細",
+ "List/ResultList/Result01/UsedBtn/Text": "前回使用チーム",
+ "List/ResultList/Result02/DetailBtn/Text": "対戦詳細",
+ "List/ResultList/Result02/UsedBtn/Text": "前回使用チーム",
+ "List/ResultList/Result03/DetailBtn/Text": "対戦詳細",
+ "List/ResultList/Result03/UsedBtn/Text": "前回使用チーム"
+}

@@ -1,0 +1,11 @@
+{
+ "SafeArea/FooterInfo/Stamina/Label/ChallengeCount": "<color=\"#ff0060\">0</color>/2",
+ "SafeArea/FooterInfo/Stamina/Label/Text": "残り挑戦回数",
+ "SafeArea/HeaderInfo/Floor/Label/Text": "現在の階層",
+ "SafeArea/HeaderInfo/GiveUpBtn/Button/Label": "帰還する",
+ "SafeArea/Items/Title/Title/Text": "ダンジョンの名前ダンジョンの名前\n<color=\"#5370ec\">Normal</color>",
+ "SafeArea/Legion/Label": "参加するチーム",
+ "SafeArea/RegulationInfo/RuleText": "ルールの詳細が入ります。\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n\n",
+ "SafeArea/RegulationInfo/Title/Text": "特殊ルール：ここにルールが入ります",
+ "SafeArea/RewardUp/RewardUpText": "報酬2倍チケット使用中"
+}

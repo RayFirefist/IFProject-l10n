@@ -1,0 +1,15 @@
+{
+ "Base/ChapterText": "第1章 ＃04 不幸になる右手",
+ "Base/ChapterText_Original": "第1章 ＃04 不幸になる右手",
+ "Base/LabelRegulation/Text": "レギュレーション",
+ "Base/Label_MainStory/Label_MainStory01/Text": "禁<size=2> </size>書<size=2> </size>目<size=2> </size>録",
+ "Base/Label_MainStory/Label_MainStory02/Text": "超<size=2> </size>電<size=2> </size>磁<size=2> </size>砲",
+ "Base/Label_OriginalStory/Text": "幻<size=2> </size>想<size=2> </size>収<size=2> </size>束",
+ "Base/Overlay/Label/Text": "未開放",
+ "Base/Overlay/Label/Text/Decoration": "-  L O C K E D  -",
+ "Base/Overlay/UnlockConditionText": "開放条件キャラクターのCPランクを999にする\n開放条件キャラクターのCPランクを999にする",
+ "Base/QuestInfo01/QuestInfo/NoticeBase/ Notice": "次回開催まであと24時間\n\n",
+ "Base/Stamina/Label": "スタミナ:",
+ "Base/Title/Text": "イベントクエスト",
+ "Base/TotalPower/Label": "必須総戦力:"
+}

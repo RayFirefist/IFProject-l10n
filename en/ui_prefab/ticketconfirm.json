@@ -1,0 +1,9 @@
+{
+ "Base/BottomBox/BossTicketNum/HaveLabel": "所持",
+ "Base/BottomBox/TicketNum/HaveLabel": "所持",
+ "Base/CancelBtn/Label": "キャンセル",
+ "Base/ConfirmBtn/Label": "OK",
+ "Base/SubText": "クエストクリアチケットとボスチケットを\r\n消費してクエストを99回クリアします。",
+ "Base/Title/SubTitleText": "- MESSAGE -",
+ "Base/Title/TitleText": "クエストクリアチケット確認"
+}

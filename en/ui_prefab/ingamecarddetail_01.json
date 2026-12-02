@@ -1,0 +1,18 @@
+{
+ "Base/EnemyBase/SkillDetail/Base/SkillDescript": "UNKNOWN",
+ "Base/EnemyBase/SkillDetail/Base/SkillTitle/Text": "スキル：UNKNOWN",
+ "Base/EnemyBase/SpecialDetail/Base/SpecialDescript": "UNKNOWN",
+ "Base/EnemyBase/SpecialDetail/Base/SpecialTitle/Text": "必殺技：UNKNOWN",
+ "Base/EnemyBase/StatusDetail/Base/StatusTitle/Text": "状態異常",
+ "Base/PlayerBase/AssistDetail/Base/AssistRemain": "発動回数: 残り 1 回",
+ "Base/PlayerBase/AssistDetail/Base/AssistTitle/AssistName": "アシスト：アシストキャラの名前１２３４５６７８９０",
+ "Base/PlayerBase/SkillDetail/Base/SkillTitle/SkillName": "スキル：スキルの名前７８９０１２３４５６７８９０",
+ "Base/PlayerBase/SpecialDetail/Base/SpecialTitle/SpecialName": "スペシャル：スペシャルの名前９０１２３４５６７８９０",
+ "Base/PlayerBase/StatusDetail/Base/StatusTitle/Text": "状態異常",
+ "Overlay2/Base2/EnemyStatusDetailOverlay/EnemyStateName": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+ "Overlay2/Base2/EnemyStatusDetailOverlay/EnemyTurnsLeft": "99 ターン",
+ "Overlay2/Base2/EnemyStatusDetailOverlay/StateTitle": "WWWWWW状態変化の名前は最大２０文字",
+ "Overlay2/Base2/StatusDetailOverlay/StateName": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+ "Overlay2/Base2/StatusDetailOverlay/StateTitle": "WWWWWW状態変化の名前は最大２０文字",
+ "Overlay2/Base2/StatusDetailOverlay/TurnsLeft": "99 ターン"
+}

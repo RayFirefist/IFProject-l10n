@@ -1,0 +1,12 @@
+{
+ "ChangeInfo/InfoLabel": "キャラランク",
+ "FilterButton/Button/Label": "ソート",
+ "ListBase/CautionText": "絞り込みに該当するキャラクターはいません",
+ "PairInfo/Image/PairType": "設定中\n<size=18>アシスト</size>",
+ "PairInfo/Position/Position": "メインメンバー",
+ "ToggleGroup/Asisst/Background/Checkmark/LabelOn": "アシストキャラ",
+ "ToggleGroup/Asisst/Label": "アシストキャラ",
+ "ToggleGroup/Battlle/Background/Checkmark/LabelOn": "バトルキャラ",
+ "ToggleGroup/Battlle/Label": "バトルキャラ",
+ "TortalInfo/TotalInfo": "<size=22\n\n\n>099</size>/999"
+}

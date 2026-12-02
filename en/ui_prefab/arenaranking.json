@@ -1,0 +1,17 @@
+{
+ "Window/FootBtn/BtnClose/Text": "閉じる",
+ "Window/Normal/DetailsBase/PlayerLv/Text": "プレイヤーLv.",
+ "Window/Normal/DetailsBase/PlayerTotalPower/Text": "攻撃チーム総戦力",
+ "Window/Normal/DetailsBase/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Window/Normal/PlayerRanking/CurrentRank/Unit": "i\n",
+ "Window/RankingBase/GroupLabel/Text": "グループ\n",
+ "Window/Title/DecorationText": "- BATTLE RANKING -",
+ "Window/Title/TitleText": "バトルランキング",
+ "Window/Trinity/DetailsBase/PlayerLv/Text": "プレイヤーLv.",
+ "Window/Trinity/DetailsBase/PlayerTotalPower/Text": "攻撃チーム総戦力",
+ "Window/Trinity/DetailsBase/PlayerTotalPower/TotalPowerNum01/Team1": "チーム1：",
+ "Window/Trinity/DetailsBase/PlayerTotalPower/TotalPowerNum02/Team2": "チーム2：",
+ "Window/Trinity/DetailsBase/PlayerTotalPower/TotalPowerNum03/Team3": "チーム3：",
+ "Window/Trinity/DetailsBase/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Window/Trinity/PlayerRanking/CurrentRank/Unit": "i\n"
+}

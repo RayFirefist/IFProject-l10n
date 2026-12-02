@@ -1,0 +1,11 @@
+{
+ "Base/Buttons/Button1/Button1": "協力クエストへ",
+ "Base/Buttons/Button2/Button2": "閉じる",
+ "Base/CheckBox/Label": "今後表示しない",
+ "Base/FreeQuestPointDetail/GaugeBase/Text": "挑戦回数:",
+ "Base/FreeQuestPointDetail/Warning/WarningText": "回数が上限に達しています",
+ "Base/InnerBase/Message": "挑戦回数が上限に達しています\n\rこれ以上ポイントを貯めることはできません",
+ "Base/InnerBase/Message2": "挑戦回数が増加しました\n\rフリークエストに挑戦できます",
+ "Base/Title/SubTitleText": "- MESSAGE -",
+ "Base/Title/TitleText": "メッセージ"
+}

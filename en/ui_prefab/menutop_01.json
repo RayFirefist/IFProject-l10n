@@ -1,0 +1,23 @@
+{
+ "BottomBtns/Btn10/Text": "実績",
+ "BottomBtns/Btn11/Text": "ガチャ獲得履歴",
+ "BottomBtns/Btn12_ios/Text": "タイトルへ戻る",
+ "BottomBtns/Btn14/Text": "ログインボーナス",
+ "BottomBtns/Btn9/Text": "フォロー管理",
+ "BottomBtns2/Btn12_and/Text": "タイトルへ戻る",
+ "BottomBtns2/Btn13/Text": "アカウント削除",
+ "MiddleButtons1/Btn1/Text": "オプション",
+ "MiddleButtons1/Btn2/Text": "問い合わせ",
+ "MiddleButtons1/Btn3/Text": "ヘルプ",
+ "MiddleButtons1/Btn4/Text": "データ連携",
+ "MiddleButtons2/Btn5/Text": "一括ダウンロード",
+ "MiddleButtons2/Btn6/Text": "データ修復",
+ "MiddleButtons2/Btn7/Text": "規約",
+ "MiddleButtons2/Btn8/Text": "公式情報",
+ "TopButtons/Btn1/BottomText": "Gekota Shop\n",
+ "TopButtons/Btn1/TopText": "ゲコ太石ショップ",
+ "TopButtons/Btn2/BottomText": "Item Inventory",
+ "TopButtons/Btn2/TopText": "アイテム一覧",
+ "TopButtons/Btn3/BottomText": "Profile",
+ "TopButtons/Btn3/TopText": "プロフィール"
+}

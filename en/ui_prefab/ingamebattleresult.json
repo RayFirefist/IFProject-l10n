@@ -1,0 +1,21 @@
+{
+ "ResultFinish/NextBtnSafeArea/NextButton/Label": "NEXT",
+ "ResultVictory01/Screen01/FrontUI/Items/Base/Text": "戦利品",
+ "ResultVictory01/Screen02/FrontUI/ExpBase/InnerBase/Title/Text": "キャラクター一覧",
+ "ResultVictory01/Screen02/FrontUI/PlayerExp1/Base/NextLabel": "Next:",
+ "ResultVictory01/Screen02/FrontUI/PlayerExp1/Base/TitleText": "プレイヤーLv.",
+ "ResultVictory01/Screen03/FrontUI/CpBase/InnerBase/Title/Text": "キャラクター一覧",
+ "ResultVictory01/TapBtnSafeArea/GoTopButton/Label": "成長クエストTOPへ",
+ "ResultVictory01/TapBtnSafeArea/NextButton/Label": "NEXT",
+ "ResultVictory01/TapBtnSafeArea/RematchButton/Label": "再戦",
+ "ResultVictory01/TapBtnSafeArea/Tap": "TAP",
+ "ResultVictory01/TapBtnSafeArea/TicketButton/Label": "チケットで再戦",
+ "ResultVictory02/NextBtnSafeArea/NextButton/Label": "NEXT",
+ "ResultVictory03/NextBtnSafeArea/NextButton/Label": "NEXT",
+ "ResultVictory03/Screen01/FrontUI/BattleResult/Base/Result/BasicDamage/Label": "基本ダメージ",
+ "ResultVictory03/Screen01/FrontUI/BattleResult/Base/Result/OverkillDamage/Label": "オーバーフローダメージ",
+ "ResultVictory03/Screen01/FrontUI/BattleResult/Base/Result/PassedTurn/HaveLabel": "経過ターン",
+ "ResultVictory03/Screen01/FrontUI/BattleResult/Base/Result/PassedTurn/ItemNum/AfterNum": "99ターン",
+ "ResultVictory03/Screen01/FrontUI/BattleResult/Base/Result/TotalDamage/HaveLabel": "トータルダメージ",
+ "ResultVictory03/Screen01/FrontUI/BattleResult/Base/Text": "戦闘結果"
+}

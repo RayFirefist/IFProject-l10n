@@ -1,0 +1,7 @@
+{
+ "Base/Buttons/BtnCancel/Text": "キャンセル",
+ "Base/Buttons/BtnConfirm/Text": "OK",
+ "Base/MessageText": "選択した強化素材を消費して、\n以下のアイテムと交換しますか？",
+ "Base/Title/SubTitleText": "- EXCHANGE CONFIRMATION -",
+ "Base/Title/TitleText": "交換確認"
+}

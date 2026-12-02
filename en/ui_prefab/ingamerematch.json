@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button2/Button2": "キャンセル",
+ "Base/InnerBase/Point/Text": "挑戦ポイント",
+ "Base/InnerBase/Stamina/Text": "スタミナ",
+ "Base/InnerBase/TopText": "スタミナを <color=\"#5370ec\">25</color> 消費して、同じチームで\r\nもう一度クエストに挑戦しますか？\r",
+ "Base/Title/SubTitleText": "- REMATCH CONFIRMED -",
+ "Base/Title/TitleText": "再戦確認"
+}

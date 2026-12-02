@@ -1,0 +1,22 @@
+{
+ "Base (1)/Buttons/Button1/Button1": "OK",
+ "Base (1)/Buttons/Button3/Button3": "閉じる",
+ "Base (1)/InnerBase/Items/Black/Label/Text": "所持数",
+ "Base (1)/InnerBase/Items/Blue/Label/Text": "所持数",
+ "Base (1)/InnerBase/Items/Red/Label/Text": "所持数",
+ "Base (1)/InnerBase/Items/White/Label/Text": "所持数",
+ "Base (1)/Message": "覚醒結晶を分解しました\n",
+ "Base (1)/Title/SubTitleText": "- COMPLETE -",
+ "Base (1)/Title/TitleText": "分解完了",
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/InnerBase/Black/Label/Text": "所持数",
+ "Base/InnerBase/Blue/Label/Text": "所持数",
+ "Base/InnerBase/Green/Label/Text": "所持数",
+ "Base/InnerBase/Purple/Label/Text": "所持数",
+ "Base/InnerBase/Red/Label/Text": "所持数",
+ "Base/InnerBase/White/Label/Text": "所持数",
+ "Base/Message/Text": "覚醒結晶を分解しました\n",
+ "Base/Title/SubTitleText": "- COMPLETE -",
+ "Base/Title/TitleText": "分解完了"
+}

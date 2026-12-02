@@ -1,0 +1,11 @@
+{
+ "Btn/Blank/Text": "対戦者をマッチング中です",
+ "Btn/PlayerInfo/ClassPoint/Text": "クラス値",
+ "Btn/PlayerInfo/Name/PlayerName": "プレイヤー名",
+ "Btn/PlayerInfo/Ranking/LowRank": "9999999i",
+ "Btn/PlayerInfo/Status/Status": "2回戦突破",
+ "Btn/PlayerInfo/Status/Text": "状況",
+ "Btn/PlayerInfo/WinLose/Status": "○勝○敗",
+ "Btn/PlayerInfo/WinLose/Text": "勝敗",
+ "Btn/PlayerInfo/WinPoint/Text": "デイリーバトルポイント"
+}

@@ -1,0 +1,11 @@
+{
+ "Base/CloseBtn/CloseBtn": "閉じる",
+ "Base/Infomation/Text1": "異能頂上決戦終了にともない クラスリフレッシュを行います。",
+ "Base/Infomation/Text2": "クラス値が一定値未満の為 クラス値の変動はございません。",
+ "Base/InnerBase/After/ClassName/Text": "プラチナⅣ",
+ "Base/InnerBase/After/Label/Text": "クラス値",
+ "Base/InnerBase/Before/ClassName/Text": "プラチナⅣ",
+ "Base/InnerBase/Before/Label/Text": "クラス値",
+ "Base/Title/SubTitleText": "- CLASS REFRESH -",
+ "Base/Title/TitleText": "クラスリフレッシュ"
+}

@@ -1,0 +1,7 @@
+{
+ "Base/Buttons/CancelButton/CancelButtonText": "キャンセル",
+ "Base/Buttons/DecideButton/DecideButtonText": "引く",
+ "Base/InnerBase/Message": "ノーマルガチャを無料で10回引きますか？\n\nノーマルガチャは毎日\n5時にリセットされます",
+ "Base/Title/SubTitleText": "- NORMAL GACHA -",
+ "Base/Title/TitleText": "ノーマルガチャ"
+}

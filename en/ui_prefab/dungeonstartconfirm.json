@@ -1,0 +1,15 @@
+{
+ "Base/BattleInfoButton/Label": "バトル情報",
+ "Base/Buttons/CancelButton/CancelButton": "キャンセル",
+ "Base/Buttons/OKButton/OKButton": "OK",
+ "Base/DropItem/Text": "ドロップアイテム ",
+ "Base/InnerBase/Message/01": "※ 挑戦を開始すると、「帰還」するまでは他の仮想試練に挑戦できなくなります。\r\n※ 挑戦中、ペア編成はできません。",
+ "Base/InnerBase/Message/02": "※ 挑戦中に開催期間が終了した場合、挑戦終了となります。",
+ "Base/Label/Text": "残り挑戦回数",
+ "Base/Title/SubTitleText": "- CHALLENGE START -",
+ "Base/Title/TitleText": "挑戦開始",
+ "Base/TopText1": "チームを編成し、挑戦を開始しますか？",
+ "Base/TopText2": "仮想試練クリアチケットを使用して、挑戦を開始しますか？",
+ "Base/WarningToggle/BottomWarning1/Text": "仮想試練クリアチケットを使用します。\r",
+ "Base/WarningToggle/BottomWarning2/Text": "報酬2倍チケットを使用します。"
+}

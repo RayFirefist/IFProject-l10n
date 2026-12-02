@@ -1,0 +1,10 @@
+{
+ "Window/BtnRound/Template/Viewport/Content/Item/Item Label": "Option A",
+ "Window/FootBtn/BtnClose/Text": "閉じる",
+ "Window/Label/Text": "ランキングの履歴を確認できます",
+ "Window/RankingBase/InnerBase/MatchingBase/Matching/Info/MatchingCount": "第1回戦",
+ "Window/RankingBase/InnerBase/MatchingBase/Matching/Info/MatchingText": "TORNAMENT",
+ "Window/RankingBase/InnerBase/Text": "○回戦目 戦歴はありません",
+ "Window/Title/DecorationText": "- HISTORY -",
+ "Window/Title/TitleText": "履歴"
+}

@@ -1,0 +1,10 @@
+{
+ "RectScaler/UI/ResultBase/Buttons/AgainButton/Button1": "引き直す",
+ "RectScaler/UI/ResultBase/Buttons/AgainButton/InnerBase/Cost": "残り99回",
+ "RectScaler/UI/ResultBase/Buttons/AgainConfirmButton/Button1": "確定する",
+ "RectScaler/UI/ResultBase/Buttons/Button1/Button1": "もう一回引く",
+ "RectScaler/UI/ResultBase/Buttons/CancelButton/Button2": "閉じる",
+ "RectScaler/UI/ResultBase/Buttons/StampButton/Button2": "スタンプ詳細",
+ "RectScaler/UI/ResultBase/Header/Text": "アイコンをTAP!",
+ "RectScaler/UI/ResultBase/Point/HaveLabel": "所持数"
+}

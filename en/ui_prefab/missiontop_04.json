@@ -1,0 +1,23 @@
+{
+ "CharacterAndRight/CharaSerif/SerifLabel/NameText": "月詠 小萌",
+ "CharacterAndRight/CharaSerif/Text": "条件を満たすと、\n報酬がもらえるのですよ♪\n頑張れー、野郎どもー♪\n負けるなぁー、子猫ちゃんたちー♪\n",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/GetItemsBtn/Text": "一括受け取り",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/InnerBase/NoMissionText": "ミッションがありません",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/TimeLeftText": "受取可能期間: ",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/TimeLeftTextCenter": "期限: ",
+ "CharacterAndRight/RightRectScaler/MissionListGrp/TimeLeftText_hold": "イベント期間: ",
+ "CharacterAndRight/RightRectScaler/PanelMissionListGrp/GetItemsBtn/Text": "一括受け取り",
+ "CharacterAndRight/RightRectScaler/PanelMissionListGrp/InnerBase/UnopenedImage/UnopenedText": "パネル1枚目コンプリートで開放",
+ "CharacterAndRight/RightRectScaler/PanelMissionListGrp/RewardCompleteText": "1枚目の報酬は全て受け取りました。",
+ "CharacterAndRight/RightRectScaler/PanelMissionListGrp/TimeLeftText": "受取可能期間: ",
+ "CharacterAndRight/RightRectScaler/PanelMissionListGrp/TimeLeftText_hold": "イベント期間:",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabOnly/Tab1/Text": "1枚目",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabRoot/Tab1/Text": "１枚目",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabRoot/Tab2/Text": "２枚目",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabRoot/Tab3/Text": "３枚目",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabRoot/Tab4/Text": "４枚目",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabRoot/Tab5/Text": "５枚目",
+ "CharacterAndRight/RightRectScaler/PanelMissionTabRoot/Tab6/Text": "６枚目",
+ "CharacterAndRight/RightRectScaler/ToEventMissionBtn/Text": "イベント\nミッション",
+ "CharacterAndRight/RightRectScaler/ToMissionBtn/Text": "通常\nミッション"
+}

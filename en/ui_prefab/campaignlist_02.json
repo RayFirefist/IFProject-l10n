@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/Layout02/BeginnerCampaignInfo/InfoBtn/BtnImage/Text": "i",
+ "Base/Layout02/BeginnerCampaignInfo/Text": "初心者ブースト効果\nについて",
+ "Base/Layout02/PlvCampaignInfo/InfoBtn/BtnImage/Text": "i",
+ "Base/Layout02/PlvCampaignInfo/Text": "PLvアップ応援\nキャンペーンについて",
+ "Base/Title/DecorationText": "- CAMPAIGN -",
+ "Base/Title/TitleText": "現在開催中のキャンペーン"
+}

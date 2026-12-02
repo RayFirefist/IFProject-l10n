@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/InnerBase/CautionMessage": "スタミナが超過するため、プレゼントボックスに送られます。",
+ "Base/InnerBase/Message": "スタミナが回復しました。",
+ "Base/InnerBase/PlayerLvLabel/Text": "プレイヤーLv.\n",
+ "Base/InnerBase/StaminaLabel/Text": "スタミナ最大値",
+ "Base/Title/SubTitleText": "- PLAYER LV. UP -",
+ "Base/Title/TitleText": "プレイヤーLv.アップ"
+}

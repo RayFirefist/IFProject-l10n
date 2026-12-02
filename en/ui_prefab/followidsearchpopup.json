@@ -1,0 +1,10 @@
+{
+ "Base/Buttons/Button1/STR_SEARCH_BTN": "検索する",
+ "Base/Buttons/Button3/STR_CANCEL_BTN": "キャンセル",
+ "Base/InnerBase/MyID/IdCopyBtn/STR_ID_COPY": "ID コピー",
+ "Base/InnerBase/MyID/UserIdLabel/STR_MY_LABEL": "あなたのID",
+ "Base/InnerBase/UserID/InputField/STR_INPUT": "タップして友達のIDを入力",
+ "Base/InnerBase/UserID/Name": "WWWWWWWWWW",
+ "Base/Title/STR_SUB_TITLE": "- ID SEARCH -",
+ "Base/Title/STR_TITLE": "ID検索"
+}

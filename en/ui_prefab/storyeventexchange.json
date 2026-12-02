@@ -1,0 +1,15 @@
+{
+ "UI/CharaSerif/SerifLabel/NameText": "初春 飾利",
+ "UI/CharaSerif/SerifText": "イベントでは珍しいアイテムが\n手に入りますので、\n積極的に遊んでくださいね。",
+ "UI/Exchange/ExchangeBase/Buttons/ContinuousBtn/Text": "連続交換",
+ "UI/Exchange/ExchangeBase/Buttons/ExchangeBtn/Label/Text02/Text02": "回",
+ "UI/Exchange/ExchangeBase/Buttons/ExchangeBtn/Label/Text03": "交換",
+ "UI/Exchange/ExchangeBase/HeadImage/Label/Date": "2018/MM/DD HH:MM ～ 2018/MM/DD HH:MM",
+ "UI/Exchange/ExchangeBase/HeadImage/Label/Title": "ポイントを集めて、イベント専用ガチャを回そう",
+ "UI/Exchange/ExchangeBase/HeadImage_CharacterAward/Label/Date": "2018/MM/DD HH:MM ～ 2018/MM/DD HH:MM",
+ "UI/Exchange/ExchangeBase/HeadImage_CharacterAward/Label/Title": "ポイントを集めて、イベント専用ガチャを回そう",
+ "UI/Exchange/ExchangeBase/MiddleButtons/Badge/Num": "リセット可能",
+ "UI/Exchange/ExchangeBase/MiddleButtons/BoxContentBtn/Text": "全ステップ詳細",
+ "UI/Exchange/ExchangeBase/MiddleButtons/CurrentBoxBtn/Text": "現在のステップ確認",
+ "UI/Exchange/ExchangeBase/Sliders/Remaining/RemainingLabel": "残り："
+}

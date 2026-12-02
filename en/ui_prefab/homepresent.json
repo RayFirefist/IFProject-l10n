@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button1/Button1": "OK",
+ "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/InnerBase/CPMaxText": "CPランク上限に達しているため\n渡せるアイテムがありません",
+ "Base/InnerBase/NoPresentText": "渡せるアイテムがありません",
+ "Base/Title/SubTitleText": "- GIFT -",
+ "Base/Title/TitleText": "ギフト",
+ "Base/Title2/TitleText": "プレゼントしたいアイテムを選んでください"
+}

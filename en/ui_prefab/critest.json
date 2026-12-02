@@ -1,0 +1,12 @@
+{
+    "Base/Menu/Button/Text": "Music",
+    "Base/MovieMenu/Image/MovieDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+    "Base/MovieMenu/Image/PlayButton/Text": "Play\n[E]",
+    "Base/MovieMenu/Image/StopButton/Text": "Stop\n([E])",
+    "Base/MovieMenu/Image/Text": "MOVIE",
+    "Base/SoundMenu/Image/PlayButton/Text": "Play\n[E]",
+    "Base/SoundMenu/Image/SoundDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
+    "Base/SoundMenu/Image/StopButton/Text": "Stop\n([E])",
+    "Base/SoundMenu/Image/Text": "SOUND",
+    "UIButton/Text": "Toggle\nUI\n[U]"
+}

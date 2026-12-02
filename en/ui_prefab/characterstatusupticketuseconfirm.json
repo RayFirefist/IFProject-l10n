@@ -1,0 +1,9 @@
+{
+ "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/Buttons/UseButton/Text": "強化する",
+ "Base/Cost/HaveItem/Text": "所持数",
+ "Base/Cost/NeedItem/Text": "消費数",
+ "Base/Message": "チケットを消費して、強化しますか？",
+ "Base/Title/DecorationText": "- CONFIRMATION -",
+ "Base/Title/TitleText": "チケット強化"
+}

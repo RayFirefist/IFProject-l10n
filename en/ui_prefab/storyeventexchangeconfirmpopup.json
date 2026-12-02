@@ -1,0 +1,8 @@
+{
+ "Base/Buttons/CancelButton/CancelButtonText": "キャンセル",
+ "Base/Buttons/OKButton/BuyMoneyButtonText": "OK",
+ "Base/Title/InnerBase/Message/Message1": "\r現在の残り交換ラインナップを全て交換しますか？\r",
+ "Base/Title/InnerBase/Message/Message2": "※\r所持しているポイント以上の数を交換することはできません",
+ "Base/Title/SubTitleText": "- CONTINUOUS EXCHANGE -",
+ "Base/Title/TitleText": "連続交換"
+}
