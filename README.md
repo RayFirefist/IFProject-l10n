@@ -17,11 +17,15 @@ Files must follow the following file structure:
 -- <root>
   -- en/              Language Code
     -- story_text/    This is meant for story texts
-    -- container/     This is meant for various elements such as card names, ui strings, enemies etc
+    -- strings/       This is meant for various elements such as card names, ui strings, enemies etc
+        -- container/ This is for characters name, description, card name etc. 
+        -- ui_prefab/ This is for UI elements
     -- <other path>/  This is for whatever reason you find more assets to translate you are more than welcome to provide it. (It will follow the mods folder structure of IFProject)
-  -- zh-CN/
+  -- zh-CN/           Example of other language
     -- story_text/
-    -- container/     
+    -- strings/       
+        -- container/ 
+        -- ui_prefab/ 
     -- <other path>/
 ```
 
