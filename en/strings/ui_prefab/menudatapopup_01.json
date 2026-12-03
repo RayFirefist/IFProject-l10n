@@ -5,6 +5,6 @@
  "Base/InnerBase/DataTakeoverBtn/Button": "データ連携",
  "Base/InnerBase/DataTakeoverLiftBtn/Button": "データ連携解除",
  "Base/InnerBase/DownloadBtn/Button": "一括ダウンロード",
- "Base/Title/SubTitleText": "- DATE RELATED -",
- "Base/Title/TitleText": "データ関連"
+ "Base/Title/SubTitleText": "- データ関連 -",
+ "Base/Title/TitleText": "Data Related"
 }

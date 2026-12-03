@@ -1,10 +1,10 @@
 {
- "Base/CloseButton/CloseButton": "閉じる",
- "Base/InnerBase/CreditBtn/Button": "クレジット",
- "Base/InnerBase/MovieBtn1/Button": "第1期OPムービー",
- "Base/InnerBase/MovieBtn2/Button": "第2期OPムービー",
- "Base/InnerBase/OfficialWebsiteBtn/Button": "公式サイト",
- "Base/InnerBase/TwitterBtn/Button": "公式Twitter",
- "Base/Title/SubTitleText": "- OFFICIAL INFORMATION -",
- "Base/Title/TitleText": "公式情報"
+ "Base/CloseButton/CloseButton": "Close",
+ "Base/InnerBase/CreditBtn/Button": "Credits",
+ "Base/InnerBase/MovieBtn1/Button": "Season 1 OP Movie",
+ "Base/InnerBase/MovieBtn2/Button": "Season 2 OP Movie",
+ "Base/InnerBase/OfficialWebsiteBtn/Button": "Official Website",
+ "Base/InnerBase/TwitterBtn/Button": "Official Twitter",
+ "Base/Title/SubTitleText": "- 公式情報 -",
+ "Base/Title/TitleText": "Official Information"
 }

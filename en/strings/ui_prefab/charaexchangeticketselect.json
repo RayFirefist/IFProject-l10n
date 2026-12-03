@@ -1,6 +1,6 @@
 {
- "Base/Button/Text": "閉じる",
- "Base/Message": "詳細を確認するチケットを選択してください。",
- "Base/Title/SubTitleText": "- TICKET SELECT -",
- "Base/Title/TitleText": "チケット選択"
+ "Base/Button/Text": "Close",
+ "Base/Message": "Select a ticket to view its details.",
+ "Base/Title/SubTitleText": "- チケット選択 -",
+ "Base/Title/TitleText": "Ticket Select"
 }

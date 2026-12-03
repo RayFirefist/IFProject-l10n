@@ -1,9 +1,9 @@
 {
- "Base/CloseButton/CloseButton": "閉じる",
- "Base/InnerBase/AccountDeleteBtn/Button": "アカウント削除",
- "Base/InnerBase/DataRepairBtn/Button": "データ修復",
- "Base/InnerBase/DataTakeoverBtn/Button": "データ連携",
- "Base/InnerBase/DownloadBtn/Button": "一括ダウンロード",
- "Base/Title/SubTitleText": "- DATE RELATED -",
- "Base/Title/TitleText": "データ関連"
+ "Base/CloseButton/CloseButton": "Close",
+ "Base/InnerBase/AccountDeleteBtn/Button": "Account Delete",
+ "Base/InnerBase/DataRepairBtn/Button": "Data Repair",
+ "Base/InnerBase/DataTakeoverBtn/Button": "Data Takeover",
+ "Base/InnerBase/DownloadBtn/Button": "Download All",
+ "Base/Title/SubTitleText": "- データ関連 -",
+ "Base/Title/TitleText": "Data Related"
 }

@@ -1,12 +1,12 @@
 {
- "Base/Buttons/Button1/Text": "交換する",
- "Base/Buttons/Button2/Text": "キャンセル",
- "Base/Have/InnerBase/Bottom/Caution/WarningText/Text": "所持上限を超える場合はプレゼントボックスに送られます",
- "Base/Have/InnerBase/ItemNum/HaveLabel": "所持数",
- "Base/Have/InnerBase/Ticket/HaveLabel": "所持数",
- "Base/Have/Message": "〇〇〇を消費して、\n以下のアイテムと交換しますか？",
- "Base/NoGet/InnerBase/TicketNum/HaveLabel": "所持数",
- "Base/NoGet/Message": "〇〇〇を消費して、\n以下のキャラと交換しますか？",
- "Base/Title/SubTitleText": "- EXCHANGE CONFIRMATION -",
- "Base/Title/TitleText": "交換確認"
+ "Base/Buttons/Button1/Text": "Exchange",
+ "Base/Buttons/Button2/Text": "Cancel",
+ "Base/Have/InnerBase/Bottom/Caution/WarningText/Text": "Items over the limit are sent to the Present Box",
+ "Base/Have/InnerBase/ItemNum/HaveLabel": "Owned",
+ "Base/Have/InnerBase/Ticket/HaveLabel": "Owned",
+ "Base/Have/Message": "Use 〇〇〇 to exchange\nfor the following item?",
+ "Base/NoGet/InnerBase/TicketNum/HaveLabel": "Owned",
+ "Base/NoGet/Message": "Use 〇〇〇 to exchange\nfor the following character?",
+ "Base/Title/SubTitleText": "- 交換確認 -",
+ "Base/Title/TitleText": "Exchange Confirmation"
 }
