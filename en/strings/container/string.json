@@ -4238,6 +4238,16 @@
   "0": "Anisotropic Filtering",
   "1": "Sets how sharp textures look when viewed at an angle."
  },
+ "IFPort_Reconnect": {
+  "0": "Reconnecting to the server"
+ },
+ "IFPort_Comeback": {
+  "0": "A battle was interrupted.\nResume the battle?\n\nChoosing \"No\" abandons the battle.",
+  "1": "Resume Battle"
+ },
+ "IFPort_TitleCall": {
+  "0": "A Certain Magical Index: Imaginary Fest"
+ },
  "guild_recruit_subtitle": {
   "1": "- スカウト -",
   "2": "- 承認待ちプレイヤー -",
