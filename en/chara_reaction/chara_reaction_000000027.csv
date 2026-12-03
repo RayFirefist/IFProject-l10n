@@ -1,0 +1,31 @@
+APPOINTMENT_REACTION_LATE,遅い。<br>土に還るかと思ったぞ。,,270000001060001,11,1,
+APPOINTMENT_REACTION,準備運動は済ませただろうな？,,270000001060002,10,1,
+APPOINTMENT_REACTION,来たわね。<br>さ、パーティーの時間よ。,,270000001060003,12,1,
+LOGINBONUS_START,ほらよ<br>文句は受け付けないわよ,,270000001020001,11,1,
+LOGINBONUS_NEXT,貰えるものは貰っておきなさい,,270000001020002,10,1,
+PUSH_MEET,シェリー「あんまり待たせんなよ」,,,11,1,
+PUSH_MEET,シェリー「約束の時間、もうすぐじゃなかった？」,,,10,1,
+PUSH_MEET,シェリー「あぁ、待ち合わせ時間にはちょっと早かったか」,,,12,1,
+PUSH_STAMINA,シェリー「体鈍ってきたし、そろそろ行くか」,,,12,1,
+HOME_TRANSITION,A truly wonderful piece can be admired forever.,,270000002020001,10,1,
+HOME_TRANSITION,"Art begins with preparing your tools, you know.",,270000002020002,10,1,
+HOME_TRANSITION,Ellis is... my friend.,,270000002020003,11,1,
+HOME_TRANSITION,"I prefer sculpture over painting, honestly.",,270000002020004,10,1,
+CHARACTER_TAP,A truly wonderful piece can be admired forever.,,270000002020001,10,1,
+CHARACTER_TAP,"Art begins with preparing your tools, you know.",,270000002020002,10,1,
+CHARACTER_TAP,Ellis is... my friend.,,270000002020003,11,1,
+CHARACTER_TAP,"I prefer sculpture over painting, honestly.",,270000002020004,10,1,
+CHARACTER_CARD_TAP,Do you like my golem?,102713001,270001112010001,10,1,
+CHARACTER_CARD_TAP,"I'm going to start a war. I need the spark for it, right? --Ellis.",102731001,270001132010001,10,1,
+CHARACTER_CARD_TAP,"I'm sleepy... but fine. So, what do you want to know?",202730001,270007232010001,10,1,
+CHARACTER_CARD_TAP,"A golem made from chocolate? It'd have durability issues, and who'd eat it anyway?",602730001,270008232010001,10,1,
+CHARACTER_CARD_TAP,"Cooking is like art. You just put your feelings into the object. Simple, but that's why results vary so much from person to person.",602730001,270008232010002,10,1,
+CHARACTER_CARD_TAP,"You want my Valentine's chocolate? I've got some ready for you, but... I didn't expect you to actually be looking forward to it.",602730001,270008232010003,10,1,
+CHARASTORY_TOP,,,,12,1,
+
+
+
+
+
+
+

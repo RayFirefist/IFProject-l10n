@@ -1,0 +1,58 @@
+LIVE2D_HEAD_CP1,"Stop. If you poke this human, what will you do if I fall?",,450007003010001,13,2,
+LIVE2D_HEAD_CP1,"Despite appearances, I have no intention of changing this human's hairstyle or my hat. Give it up.",,450007003010002,21,1,
+LIVE2D_HEAD_CP1,"If you have time to mess with me,<br>why not turn your eyes to a book?<br>It might improve that lacking brain of yours a bit.",,450007003010003,20,1,
+LIVE2D_HEAD_CP1,"You don't think of me as an accessory to this human, do you?",,450007003010004,13,2,
+LIVE2D_HEAD_CP10,This is my place.<br>I have no intention of giving it up.,,450007003010101,21,2,
+#LIVE2D_HEAD_CP10,暑さでやられているのか？<br>「頭を使う」とはそういうことでは<br>ないだろう,,450007003010102,
+LIVE2D_HEAD_CP10,"I don't know what you're expecting, but let me make it clear: the knowledge lies with me, not this human.",,450007003010103,20,2,
+#LIVE2D_HEAD_CP10,寒さで、ある程度の痛みは麻痺<br>するが<br>まさかそれで何かできるとは<br>思っていないだろうな、阿呆,,450007003010104,21,1,
+LIVE2D_HEAD_CP20,You really are restless. I'll yield my spot for a moment.,,450007003010201,16,1,
+LIVE2D_HEAD_CP20,Don't worry. The heat doesn't affect me one bit.<br>Well... I've already changed completely by becoming this form.,,450007003010202,20,2,
+#LIVE2D_HEAD_CP20,充実した秋を期待するなら<br>頭を使って考えるんだな<br>この人間にもよく言い聞かせておけ,,450007003010203,
+#LIVE2D_HEAD_CP20,大丈夫だ<br>この程度の寒さであれば<br>この人間も私も、頭は正常だぞ,,450007003010204,
+LIVE2D_HEAD_CP30,You really are restless. I'll yield my spot for a moment.,,450007003010201,16,1,
+LIVE2D_HEAD_CP30,Don't worry. The heat doesn't affect me one bit.<br>Well... I've already changed completely by becoming this form.,,450007003010202,20,2,
+#LIVE2D_HEAD_CP30,充実した秋を期待するなら<br>頭を使って考えるんだな<br>この人間にもよく言い聞かせておけ,,450007003010203,
+#LIVE2D_HEAD_CP30,大丈夫だ<br>この程度の寒さであれば<br>この人間も私も、頭は正常だぞ,,450007003010204,
+LIVE2D_BODY_CP1,"Hmph... This human is too familiar. I'm maintaining proper decorum, so you should follow suit.",,450007003020001,13,2,
+LIVE2D_BODY_CP1,"Even in this form,<br>I can adjust my perceived temperature as I please.<br>No need to worry, including about this human.",,450007003020002,10,1,
+LIVE2D_BODY_CP1,Where's the offering to celebrate the harvest? Surely you haven't lost respect for me just because I'm no longer a Magic God.,,450007003020003,13,2,
+#LIVE2D_BODY_CP1,寒くなどないと<br>何度言ったら分かるのか……<br>お前の頭の中に<br>雪でも積もってるんじゃないか？,,450007003020004,,,
+LIVE2D_BODY_CP10,Can you even keep your curiosity in check?,,450007003020101,20,1,
+LIVE2D_BODY_CP10,"Isn't changing clothes with the seasons rather troublesome? Well, I can understand the sentiment.",,450007003020102,22,1,
+LIVE2D_BODY_CP10,"Autumn appetite...<br>Even at this size, I eat.<br>Prepare something.<br>This human is unreliable.",,450007003020103,
+LIVE2D_BODY_CP10,"If you're cold, deal with it yourself. Neither this human nor I can look after you that much.",,450007003020104,
+LIVE2D_BODY_CP1,"Hoh. You wish to seek my teachings. Very well, I may share a portion of my knowledge with you.",,450007003020201,12,1,
+LIVE2D_BODY_CP20,Maybe I should change my outfit sometimes. Don't get me wrong—it's not because it's hot.,,450007003020202,17,2,
+LIVE2D_BODY_CP20,"Quality matters for offerings. Unlike some sister, quantity isn't important.",,450007003020203,13,2,
+#LIVE2D_BODY_CP20,デンマークと比べても<br>この程度の寒さは問題ない<br>……ただ、<br>お前の気遣いは覚えておこう,,450007003020204,
+LIVE2D_BODY_CP30,"Hoh. You wish to seek my teachings. Very well, I may share a portion of my knowledge with you.",,450007003020201,12,1,
+LIVE2D_BODY_CP30,Maybe I should change my outfit sometimes. Don't get me wrong—it's not because it's hot.,,450007003020202,17,2,
+LIVE2D_BODY_CP30,"Quality matters for offerings. Unlike some sister, quantity isn't important.",,450007003020203,13,2,
+#LIVE2D_BODY_CP30,デンマークと比べても<br>この程度の寒さは問題ない<br>……ただ、<br>お前の気遣いは覚えておこう,,450007003020204,
+LIVE2D_ARM_CP1,"Even in this form, don't think you can control me, the one who was called a Magic God.",,450007003030001,13,2,
+LIVE2D_ARM_CP1,You make it hotter by complaining about the heat. Learn a little patience.,,450007003030002,20,1,
+#LIVE2D_ARM_CP1,お前、ちゃんと私が見えているか？<br>枯れ葉と共に目が枯れた<br>わけではあるまいな,,450007003030003,,,
+#LIVE2D_ARM_CP1,おい、気安く触ろうとするな<br>この季節に負けない寒さを<br>体験したいわけではあるまい,,450007003030004,,,
+LIVE2D_ARM_CP1,"Hey, stop it!<br>If I fall, that beast might attack again!",,450007003030101,15,2,
+LIVE2D_ARM_CP10,"Are you planning to take me along? If there's a cooler place than here, this human might want to move too.",,450007003030102,12,1,
+LIVE2D_ARM_CP10,"Since it's autumn, I don't mind leading this human for an outing, but be careful how you treat me.",,450007003030103,16,2,
+#LIVE2D_ARM_CP10,いつもであれば<br>落ちることを懸念するところだが<br>……この寒さであれば<br>あのケモノも動きが遅かろう,,450007003030104,20,1,
+LIVE2D_ARM_CP20,"Hold on, hold on!<br>Let me make sure the ground is safe first,<br>so don't get so worked up.",,450007003030201,15,2,
+LIVE2D_ARM_CP20,"Hmm. Well, I suppose moving on my own two feet once in a while is a nice change.",,450007003030202,10,1,
+LIVE2D_ARM_CP1,"Even I never thought I'd end up looking like this, but it has its own charm.",,450007003030203,10,1,
+LIVE2D_ARM_CP20,"Your hands look pretty warm too. Given my current size, they might come in handy as a heat source if things go south.",,450007003030204,12,1,
+LIVE2D_ARM_CP30,"Hold on, hold on!<br>Let me make sure the ground is safe first,<br>so don't get so worked up.",,450007003030201,15,2,
+LIVE2D_ARM_CP30,"Hmm. Well, I suppose moving on my own two feet once in a while is a nice change.",,450007003030202,10,1,
+LIVE2D_ARM_CP30,"Even I never thought I'd end up looking like this, but it has its own charm.",,450007003030203,10,1,
+LIVE2D_ARM_CP30,"Your hands look pretty warm too. Given my current size, they might come in handy as a heat source if things go south.",,450007003030204,12,1,
+
+
+
+
+
+
+
+
+
+

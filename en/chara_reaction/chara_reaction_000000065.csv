@@ -1,0 +1,27 @@
+APPOINTMENT_REACTION_LATE,一分一秒のロスが大きな影響になる。<br>忠告だが、時間は守ったほうがいい。,,650000001060001,10,1,
+APPOINTMENT_REACTION,定刻通りだな。やるべきことは山積みだ。<br>はやく行動に移すぞ。,,650000001060002,10,1,
+APPOINTMENT_REACTION,良い心構えだ。<br>今日はとことん付き合ってやる。,,650000001060003,12,1,
+LOGINBONUS_START,今日の支給だ。よく確認しておけ,,650000001020001,10,1,
+LOGINBONUS_NEXT,良い働きだ。明日の動きにも期待させてもらうぞ,,650000001020002,12,1,
+PUSH_MEET,駒場 利徳「定刻だ、応答しろ」,,650000001090001,10,1,
+PUSH_MEET,駒場 利徳「こちらは到着した。お前はまだか？」,,650000001090002,10,1,
+PUSH_MEET,駒場 利徳「予定が詰まっている。はやくこい」,,650000001090003,10,1,
+PUSH_STAMINA,駒場 利徳「補給は十分だな。行くぞ」,,650000001090005,10,1,
+HOME_TRANSITION,"If it means standing against the strong who torment the weak, I won't shy away from suffering and struggle.",,650000002020001,11,1,
+HOME_TRANSITION,"I like kids, but... there's no ulterior motive. Don't misunderstand.",,650000002020002,20,1,
+HOME_TRANSITION,Qualities as a leader? I've never even thought about that.,,650000002020003,11,1,
+HOME_TRANSITION,Do you have something you want to protect? I do. That's why I fight.,,650000002020004,10,1,
+CHARACTER_TAP,"If it means standing against the strong who torment the weak, I won't shy away from suffering and struggle.",,650000002020001,11,1,
+CHARACTER_TAP,"I like kids, but... there's no ulterior motive. Don't misunderstand.",,650000002020002,20,1,
+CHARACTER_TAP,Qualities as a leader? I've never even thought about that.,,650000002020003,11,1,
+CHARACTER_TAP,Do you have something you want to protect? I do. That's why I fight.,,650000002020004,10,1,
+CHARACTER_CARD_TAP,A Level 0 has his own way of fighting. I won't be a burden.,206520001,650001112010001,11,1,
+CHARACTER_CARD_TAP,The opponent is who they are. I'll take it seriously too.,206530001,650001232010001,10,1,
+CHARACTER_CARD_TAP,The 'Spring Bandage' is like extracting only the motor performance parts of a powered suit and making them independent. The strain on my body... I've accepted it.,206530001,650001232010002,10,1,
+CHARACTER_CARD_TAP,...I have those I must protect. Just because I'm a Level 0 doesn't mean I'll go down without a fight.,206530001,650001232010003,10,1,
+CHARASTORY_TOP,,,,,1,
+
+
+
+
+
