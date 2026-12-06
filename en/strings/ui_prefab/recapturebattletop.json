@@ -21,7 +21,7 @@
  "SafeArea/StageInfo/Base/StageTitle/labelTypeBoss/TextType": "ボスタイプ",
  "SafeArea/StageInfo/Base/StageTitle/labelTypeEnemy/TextType": "エネミータイプ",
  "SafeArea/TeamsBase/Base/LabelBase/LabelTitle": "挑戦可能チーム",
- "SafeArea/TopUI/EventInfoBtn/BtnImage/Text": "i",
+ "SafeArea/TopUI/EventInfoBtn/BtnImage[1]/Text": "i",
  "SafeArea/TopUI/EventLogo/Hard/Text": "ハードモード",
  "SafeArea/TopUI/EventLogo/Normal/Text": "ノーマルモード",
  "SafeArea/TopUI/GuildName/Text": "所属:とある魔術の禁書目録幻想収束",

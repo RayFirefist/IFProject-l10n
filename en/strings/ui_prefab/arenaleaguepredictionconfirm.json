@@ -22,7 +22,8 @@
  "Base/InnerBase/List/ArenaLeaguePredictionListItem4/RankDropdown/Label": "選択",
  "Base/InnerBase/List/ArenaLeaguePredictionListItem4/RankDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
  "Base/InnerBase/List/ArenaLeaguePredictionListItem4/RankingExpected/Base/Text": "予想順位：1位",
- "Base/Text": "1日1回各プレイヤーの順位を予想して報酬をゲットしよう！",
+ "Base/Text[0]": "1日1回各プレイヤーの順位を予想して報酬をゲットしよう！",
+ "Base/Text[1]": "順位予想を確定させます。よろしいでしょうか。",
  "Base/Title/SubTitleText": "- RANKING CONFIRMATION -",
  "Base/Title/TitleText": "投票遊戯・確定確認"
 }

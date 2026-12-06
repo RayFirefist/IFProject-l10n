@@ -1,5 +1,7 @@
 {
- "Boss/ResultUI_Boss1/BossInfo/Base/Details/HPGroup/HPLabel": "エネミーHP",
+ "Boss/ResultUI_Boss1/BossInfo/Base/Details/HPGroup[0]/HPLabel": "ボスHP",
+ "Boss/ResultUI_Boss1/BossInfo/Base/Details/HPGroup[1]/HPLabel": "エネミーHP",
+ "Boss/ResultUI_Boss1/BossInfo/Base/Details/HPGroup[2]/HPLabel": "エネミーHP",
  "Boss/ResultUI_Boss1/BossInfo/Base/Details/Title/Text": "戦闘結果",
  "Boss/ResultUI_Boss1/BossInfo/Base/Details/TotalDamage/LabelText": "トータルダメージ(割合)",
  "Boss/ResultUI_Boss1/BossInfo/Base/RecaptureGauge/TextNowRecapture": "奪還率：",

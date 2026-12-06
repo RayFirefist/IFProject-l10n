@@ -8,8 +8,9 @@
  "Base/ItemDescription/Num": "ゲコ太石1000個",
  "Base/ItemLeft": "<color=#FF0060>毎月１０回限定</color>",
  "Base/ItemName": "セット名前は最大十文字",
- "Base/Limit/LimitedTime/Text": "<color=#FF0060>0000/00/00 00:00</color>",
  "Base/Limit/LimitedTime/Text2": "購入期限：",
+ "Base/Limit/LimitedTime/Text[0]": "購入期限：<color=#FF0060>0000/00/00 00:00</color>",
+ "Base/Limit/LimitedTime/Text[1]": "<color=#FF0060>0000/00/00 00:00</color>",
  "Base/Limit/TicketLimitedTime/Text": "<color=#FF0060>0000/00/00 00:00</color>",
  "Base/Limit/TicketLimitedTime/Text2": "チケット使用期限：",
  "Base/LimitedLabel/Text": "残り1回"

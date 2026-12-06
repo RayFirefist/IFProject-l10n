@@ -1,5 +1,6 @@
 {
-    "Base/Menu/Button/Text": "Music",
+    "Base/Menu/Button[0]/Text": "Movie",
+    "Base/Menu/Button[1]/Text": "Music",
     "Base/MovieMenu/Image/MovieDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
     "Base/MovieMenu/Image/PlayButton/Text": "Play\n[E]",
     "Base/MovieMenu/Image/StopButton/Text": "Stop\n([E])",
@@ -7,6 +8,7 @@
     "Base/SoundMenu/Image/PlayButton/Text": "Play\n[E]",
     "Base/SoundMenu/Image/SoundDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
     "Base/SoundMenu/Image/StopButton/Text": "Stop\n([E])",
-    "Base/SoundMenu/Image/Text": "SOUND",
+    "Base/SoundMenu/Image/Text[0]": "SOUND",
+    "Base/SoundMenu/Image/Text[1]": "Vol",
     "UIButton/Text": "Toggle\nUI\n[U]"
 }

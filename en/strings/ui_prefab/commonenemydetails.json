@@ -1,6 +1,10 @@
 {
  "Right/Base/EnemyNameRoot/EnemyName": "エネミーの名前",
  "Right/Base/Title/Label": "ENEMY INFORMATION",
- "RightMultiple/Base/EnemyNameRoot/EnemyName": "エネミーの名前",
- "RightMultiple/Base/Title/Label": "ENEMY INFORMATION"
+ "RightMultiple/Base[0]/EnemyNameRoot/EnemyName": "エネミーの名前",
+ "RightMultiple/Base[0]/Title/Label": "ENEMY INFORMATION",
+ "RightMultiple/Base[1]/EnemyNameRoot/EnemyName": "エネミーの名前",
+ "RightMultiple/Base[1]/Title/Label": "ENEMY INFORMATION",
+ "RightMultiple/Base[2]/EnemyNameRoot/EnemyName": "エネミーの名前",
+ "RightMultiple/Base[2]/Title/Label": "ENEMY INFORMATION"
 }

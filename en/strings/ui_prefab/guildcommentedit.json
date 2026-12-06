@@ -3,7 +3,8 @@
  "Base/Buttons/Button3/Button3": "キャンセル",
  "Base/InnerBase/BottomMessage": "※1文字以上４０文字以内",
  "Base/InnerBase/BottomWarning/Text": "個人情報や公序良俗に反する内容は入力しないでください",
- "Base/InnerBase/Comment/InputField/Placeholder": "Enter text...",
+ "Base/InnerBase/Comment/InputField[0]/Placeholder": "Self-Introduction",
+ "Base/InnerBase/Comment/InputField[1]/Placeholder": "Enter text...",
  "Base/InnerBase/TopMessage": "組織の紹介文を入力してください。",
  "Base/Title/SubTitleText": "- EDIT COMMENT -",
  "Base/Title/TitleText": "組織紹介文編集"

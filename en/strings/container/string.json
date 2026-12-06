@@ -4190,7 +4190,8 @@
  },
  "IFPort_Option_Tab": {
   "0": "PC",
-  "1": "Graphics"
+  "1": "Graphics",
+  "2": "System"
  },
  "IFPort_Option_Choice": {
   "0": "Auto",
@@ -4228,7 +4229,12 @@
  },
  "IFPort_Option_Msaa": {
   "0": "Anti-Aliasing (MSAA)",
-  "1": "Sets multisample anti-aliasing."
+  "1": "Applies to 3D / Live2D on the home, story and menu screens. Battles are smoothed with FXAA and the battle render resolution."
+ },
+ "IFPort_Option_BattleRes": {
+  "0": "Battle Render Resolution",
+  "1": "Sets the battle scene's render resolution as a share of the screen width. \"Auto\" follows the battle quality. 150% and 200% look sharper but put more load on the GPU. Applies from the next battle.",
+  "2": " (Auto: {0}px)"
  },
  "IFPort_Option_VSync": {
   "0": "Vertical Sync (VSync)",
@@ -4236,7 +4242,31 @@
  },
  "IFPort_Option_Aniso": {
   "0": "Anisotropic Filtering",
-  "1": "Sets how sharp textures look when viewed at an angle."
+  "1": "Sets how sharp textures look when viewed at an angle. \"On\" applies it to every texture."
+ },
+ "IFPort_Mobile": {
+  "0": "Graphics Preset",
+  "1": "Auto (this device: {0})",
+  "2": "Frame Rate",
+  "3": "\"Preset\" follows the graphics preset. 60 fps is smoother but uses more power.",
+  "4": "\"Preset\" follows the graphics preset. 60 fps and {0} fps are smoother but use more power and run hotter.",
+  "5": "Preset",
+  "6": "Battery Saver",
+  "7": "When Low",
+  "8": "Always",
+  "9": "Sets 30 fps, render resolution 70% or less, and turns shadows and MSAA off. \"When Low\" is active only at 20% battery or less while not charging. ({0})",
+  "10": "Now: on",
+  "11": "Now: off",
+  "12": ", battery {0}%",
+  "13": "Standard",
+  "14": "Ultra",
+  "15": "{0}: render resolution {1}%, {2} fps, shadows {3}, FXAA {4}, MSAA {5}, battle render {6}, battle quality {7}",
+  "16": "game setting",
+  "17": "picked in the Battle tab",
+  "18": "follows battle quality",
+  "19": " (battery saver on)",
+  "20": "follows battle quality",
+  "21": "native"
  },
  "IFPort_Reconnect": {
   "0": "Reconnecting to the server"
@@ -4262,5 +4292,21 @@
  },
  "gacha_subtitle": {
   "1": "- ガチャ -"
+ },
+ "IFPort_Redeem": {
+  "0": "Enter Promo Code",
+  "1": "Enter your promo code.",
+  "2": "XXXX-XXXX-XXXX",
+  "3": "OK",
+  "4": "Cancel",
+  "5": "The rewards of the code \"{0}\"\nhave been sent to your Present Box.",
+  "6": "Promo Code",
+  "7": "This code does not exist.",
+  "8": "This code cannot be used at this time.",
+  "9": "You have already used this code.",
+  "10": "This code is not accepted at the moment.",
+  "11": "This code has reached its usage limit.",
+  "12": "The code could not be checked.",
+  "13": "Promo Code"
  }
 }

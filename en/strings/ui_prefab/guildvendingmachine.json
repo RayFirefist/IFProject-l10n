@@ -1,5 +1,5 @@
 {
- "Base/Button/Button/Button2": "キャンセル",
+ "Base/Button/Button[0]/Button2": "Cancel",
  "Base/GetStaminaSelect/Items/GetStaminaListItem/HaveNum/Text": "必要数:",
  "Base/GetStaminaSelect/Items/GetStaminaListItem/ItemIcon/Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
  "Base/GetStaminaSelect/Items/GetStaminaListItem/ItemIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "ランクアップ!",
