@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:５周年記念とあるクイズ,
 #,,,ランシス,,,,
-1,ランシス,83000101,『とあるＩＦ』が５周年なんだ、驚きだねえ。<br>これからも応援よろしく。第９問は私が出そうかな。,900830009,12,,
-2,ランシス,83000101,【新たなる刺客】って勝手にそんな話になったんだけど、<br>レッサーが妄想の中で私に着せた衣装って何だったかな？,900830028,10,
+1,Ransis,83000101,"It's been five years since ""A Certain IF,"" huh? What a surprise.<br>Keep supporting us from here on. I'll take question nine.",900830009,12,,
+2,Ransis,83000101,"They went and called me the ""New Assassin"" on their own, but what was the outfit Lessar made me wear in her delusions?",900830028,10,
 #,,,ボンテージ<br>スクール水着<br>ビキニ<br>ナース服,
-3,ランシス,83000101,正解は白の「スクール水着」。大体この話になったのは、<br>私の胸が小さいからって理由だよね、不服を述べたい！,900830024,11,
+3,Ransis,83000101,"The answer is a white ""school swimsuit."" This whole thing started because my chest is small, right? I want to object!",900830024,11,
 #,,,#END,
 
 

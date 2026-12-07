@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,ステイル,,,,
 #,,,#【青背景】,
-1,,,本日のホワイトデー記念メッセージをくれるのは……。,
-2,ステイル,24000101,この国ではホワイトデーという感謝を伝える文化が<br>あるみたいだね。,900240001,10,
-3,ステイル,24000101,改めて感謝を伝えるようなことはないが……<br>まぁせっかくだし、僕からのも受け取ってくれ。,900240006,12,
+1,,,Today's White Day commemorative message comes from...,
+2,Stiyl,24000101,It seems this country has a culture of expressing gratitude called White Day.,900240001,10,
+3,Stiyl,24000101,"I don't usually go out of my way to express thanks, but... well, since it's a special occasion, please accept this from me.",900240006,12,
 #,,,#END,
 
 

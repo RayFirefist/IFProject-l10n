@@ -3,12 +3,12 @@
 #,,,一方通行,,,,
 #,,,#【1月3日　5:00　～　1月4日　4:59】,
 #,,,#【神社の参道／昼】,
-1,一方通行,13001101,あァ？　別にオマエの事なンざ待ってねェ。<br>チャンスは今日の分を入れてあと８回。,1,10,
-2,一方通行,13001101,おみくじ結果で、貰えるものが変わるって話だが……、<br>ンなもん、どうでもいィから、さっさと引きやがれ。,1,11,
+1,Accelerator,13001101,"Hah? I wasn't waitin' for you or nothin'.<br>You got eight more chances, countin' today.",1,10,
+2,Accelerator,13001101,"They say what you get depends on your fortune, but...<br>Who cares about that? Just hurry up and draw.",1,11,
 #,,,#【おみくじ結果：大大吉の場合】,
-6,一方通行,13001101,あのガキがギャーギャー騒いでやがると思ったら……<br>贅沢すぎる結果だが、たまには良いンじゃねェの？,1,12,
+6,Accelerator,13001101,"Thought that brat was makin' a racket...<br>It's a damn good result, but ain't that fine once in a while?",1,12,
 #,,,#【結果に拘わらず共通の締め】,
-7,一方通行,13001101,オマエ……明日も来るンだろうな。<br>チッ。じゃねェと、あいつが五月蠅ェだろが。,1,10,
+7,Accelerator,13001101,"You're comin' again tomorrow, right?<br>Tch. Otherwise, that kid'll be a pain in the ass.",1,10,
 #,,,#END,
 
 

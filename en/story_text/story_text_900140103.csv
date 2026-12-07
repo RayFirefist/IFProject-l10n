@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2023年ホワイトデー記念メッセージ チャプター05,
 #,,,テッラ,,,,
 #,,,#【青背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,テッラ,95000101,おやおや、これは驚きですねー。<br>私から恵みを賜りたい来訪者ですか。,900950004,10,
-3,テッラ,95000101,いいでしょう。さぁ受け取りなさい。<br>私があなたを導いてあげますよ。,900950006,11,
+1,,,Thank you for logging in!<br>What's today's message...?,
+2,Terra of the Left,95000101,"Oh my, what a surprise.<br>Are you a visitor seeking a blessing from me?",900950004,10,
+3,Terra of the Left,95000101,"Very well. Come, receive it.<br>I shall guide you.",900950006,11,
 #,,,#END,
 
 

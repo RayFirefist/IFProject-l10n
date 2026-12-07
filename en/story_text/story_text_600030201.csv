@@ -1,14 +1,14 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター01：常盤台中学　御坂 美琴　　,
 #,,,アナタに作りたい味は,0,
-1,御坂 美琴,4000102,今日の調理実習は……トルコ宮廷料理だっけ。<br>うーん、作れる気がしないなぁ。,900040015,14,ef_com_00100_002_006_00,
-2,御坂 美琴,4000102,……たまには、シンプルにクッキー作る授業とか、<br>やってくれると嬉しいんだけどなー。,900040016,11,
-3,御坂 美琴,4000102,前に佐天さんのお部屋で作らせてもらったクッキー……。<br>悪くはなかった気がするけど、もっとやれる気がしたし。,0,10,ef_com_00100_002_001_00,
-4,御坂 美琴,4000102,トルコ宮廷料理を作ってあげる訳にもいかないしなー。<br>もしうまく出来たらものすごく喜ぶかもだけど……。,0,14,
-5,御坂 美琴,4000102,でもなー。やっぱり、シンプルなクッキーとかの方が、<br>こっちとしてもあげやすいし、喜んでもらえる……。,0,22,
-6,御坂 美琴,4000102,って、私！　な、なんであげる前提になってんの？<br>て、ていうか、あげるのがあの馬鹿とは限らないし！,900040017,17,ef_com_00100_002_003_00,
-7,御坂 美琴,4000102,必ずもらえると思って調子乗ってんじゃないわよ！<br>うまく出来たってアンタにはあげないかもなんだから！,0,17,
-8,御坂 美琴,4000102,……って、私、なに一人で怒ってんだろ。<br>アイツが聞いてる訳でもないのに……バッカみたい。,900040015,14,ef_com_00100_002_004_00,
+1,Misaka Mikoto,4000102,"Today's cooking class is... Turkish court cuisine, right?<br>Hmm, I don't feel like I can make that.",900040015,14,ef_com_00100_002_006_00,
+2,Misaka Mikoto,4000102,"...Sometimes, I wish they'd have a simple cookie-making class or something,<br>you know?",900040016,11,
+3,Misaka Mikoto,4000102,"Those cookies I made at Saten-san's place before...<br>They weren't bad, but I feel like I could do better.",0,10,ef_com_00100_002_001_00,
+4,Misaka Mikoto,4000102,"I can't exactly make Turkish court cuisine for someone, you know?<br>Though if I did it well, they might be really happy...",0,14,
+5,Misaka Mikoto,4000102,"But still, simple cookies or something are easier to give,<br>and they'd be happier with those...",0,22,
+6,Misaka Mikoto,4000102,"Wait, me! W-Why am I assuming I'm giving them to someone?<br>I-I mean, it's not necessarily that idiot I'd give them to!",900040017,17,ef_com_00100_002_003_00,
+7,Misaka Mikoto,4000102,"Don't get cocky thinking you'll definitely get some!<br>Even if they turn out great, I might not give any to you!",0,17,
+8,Misaka Mikoto,4000102,"...Geez, why am I getting angry all by myself?<br>It's not like he's even listening... I feel like an idiot.",900040015,14,ef_com_00100_002_004_00,
 
 
 

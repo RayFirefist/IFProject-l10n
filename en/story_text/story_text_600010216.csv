@@ -1,14 +1,14 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター16：学生寮前　土御門 元春　土御門 舞夏　,
 #,,,土御門兄妹,
-1,土御門 元春,3000701,んじゃ、留守を頼むぜぇ。,900030028,10,ef_com_00100_002_001_00,
-2,土御門 舞夏,39000101,別に構わないが、また長い間どっか行くのかー？,900390001,10,,
-3,土御門 元春,3000701,今回は数日で帰ってくるにゃー。<br>その間何かあったらお隣さんを頼ってくれ。,900030013,11,
-4,土御門 舞夏,39000101,困る事はないと思うが、了解だー。,900390006,11,
-5,土御門 元春,3000701,随分あっさりだな。寂しいから行かないで～！<br>とか言って引き留めてくれても良いんだぜぇ？,900030015,14,ef_com_00100_002_004_00,
-6,土御門 舞夏,39000101,そうしてやっても良いが、困るのは兄貴だろー？,900390008,20,
-7,土御門 元春,3000701,……ああ、そうだな。,900030002,11,
-8,土御門 舞夏,39000101,まぁ、好きなものでも作って待っててやるから<br>気をつけて行ってくるのだぞー。,900390002,21,
+1,Tsuchimikado Motoharu,3000701,"Well then, I'll leave things to you.",900030028,10,ef_com_00100_002_001_00,
+2,Maika Tsuchimikado,39000101,"I don't mind, but are you going somewhere for a long time again?",900390001,10,,
+3,Tsuchimikado Motoharu,3000701,"I'll be back in a few days this time.<br>If anything happens, rely on the neighbor.",900030013,11,
+4,Maika Tsuchimikado,39000101,"I don't think there'll be any trouble, but got it.",900390006,11,
+5,Tsuchimikado Motoharu,3000701,"You're pretty casual about it. You could try to stop me by saying you'd miss me, you know?",900030015,14,ef_com_00100_002_004_00,
+6,Maika Tsuchimikado,39000101,"I could do that, but wouldn't it be you who'd be troubled, big bro?",900390008,20,
+7,Tsuchimikado Motoharu,3000701,"...Yeah, you're right.",900030002,11,
+8,Maika Tsuchimikado,39000101,"Well, I'll make something you like and wait for you, so go safely.",900390002,21,
 
 
 

@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: 2st Anniversaryリレーメッセージ,
 #,,,一方通行,,,,
 #,,,#【青背景】,
-1,一方通行,13000901,明日が２周年当日なンだろ？　……アリガトよ。<br>……ちッ、言わなきゃアイツがうるせェンだよ。,1,10,
-2,一方通行,13000901,まァ、これで俺のノルマは終わりなンだろ？<br>それじゃァ……,1,11,
-3,一方通行,13000901,そろそろ出番だぜ。　ヒーロー。,1,12,
-4,,,本日の２周年御礼メッセージをくれるのは……,
+1,Accelerator,13000901,"Tomorrow's the 2nd anniversary, right? ...Thanks.<br>...Tch, if I didn't say it, that guy would never shut up.",1,10,
+2,Accelerator,13000901,"Well, that's my quota done, isn't it?<br>Then... let's go.",1,11,
+3,Accelerator,13000901,It's about time for your entrance. Hero.,1,12,
+4,,,Today's 2nd anniversary thank-you message comes from...,
 #,,,#END,
 
 

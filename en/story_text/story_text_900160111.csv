@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,オルソラ,,,,
 #,,,#【青背景】,
-1,オルソラ,28000101,まあまあ、４周年だそうで。<br>これも皆さんの応援の賜物でございますね。,1,12,
-2,オルソラ,28000101,五和さんからの『伝言』？<br>機会があれば料理を教わってみたい……と。,1,10,
-3,オルソラ,28000101,あらあら、大変光栄でございます。でしたら<ruby=わたくし>私</ruby>も、<br>是非五和さんに和食を教わりたいものでございますね。,1,12,,
-4,オルソラ,28000101,<ruby=わたくし>私</ruby>からの『伝言』はこちらでございます。<br>次の方にもどうぞ、よろしくお伝えくださいませ。,1,12,,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Orsola,28000101,"Well, well, so it's the 4th anniversary.<br>This is all thanks to everyone's support.",1,12,
+2,Orsola,28000101,"A ""message"" from Itsuwa?<br>She says she'd like to learn cooking from me if she gets the chance...",1,10,
+3,Orsola,28000101,"Oh my, I'm truly honored. In that case, I'd also<br>love to learn Japanese cuisine from Itsuwa.",1,12,,
+4,Orsola,28000101,"Here is my ""message"" for you.<br>Please pass it along to the next person as well.",1,12,,
+5,,,"If you receive a ""message"" for today's speaker the day before,<br>the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

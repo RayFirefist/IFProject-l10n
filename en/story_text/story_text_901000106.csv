@@ -2,10 +2,10 @@
 #,
 #,,,一方通行,,,,
 #,,,#【絶極領域専用背景】,
-1,一方通行,13000901,必要なパラメータは手に入った。<br>ここから先は逆転する番だ。,900130006,11,
-2,一方通行,13000901,今の俺が何者なのか。<br>善人か、悪人か。人間か怪物か。,0,24,
-3,一方通行,13000901,そンなことは決まってる。<br>俺は俺だ。,900130008,11,
-4,一方通行,13000901,……すぐに終わらせてやる。,900130006,24,
+1,Accelerator,13000901,"I've got the parameters I need.<br>From here on, it's my turn to turn the tables.",900130006,11,
+2,Accelerator,13000901,What am I now?<br>A good man or a bad one? A human or a monster?,0,24,
+3,Accelerator,13000901,That's obvious.<br>I'm me.,900130008,11,
+4,Accelerator,13000901,...I'll end this quickly.,900130006,24,
 #,,,#END,
 
 

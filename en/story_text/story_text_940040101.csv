@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:５周年記念とあるクイズ,
 #,,,インデックス,
-1,インデックス,2000101,今日から『とあるＩＦ』５周年を記念した<br>日替わりクイズがスタートなんだよ！,900020002,12,,
-2,インデックス,2000101,前回と同様に、これまでに登場したイラストを見ながら<br>答えるクイズになっているみたい。,900020006,12,
-3,インデックス,2000101,早速、第１問は私からなんだよ。分からない時は、<br>一度中断して、調べてから再挑戦がオススメかも！,900020035,10,
-4,インデックス,2000101,【イギリス召集】なんだよ。ビーフオアフィッシュ！！<br>私の隣に座っていたのは誰か、覚えているかな？,900020029,10,
+1,Index,2000101,"Starting today, a daily quiz commemorating the 5th anniversary of ""A Certain IF"" begins!",900020002,12,,
+2,Index,2000101,"Like last time, it seems the quiz is based on illustrations that have appeared so far.",900020006,12,
+3,Index,2000101,"Right away, the first question is from me! If you're unsure, I recommend pausing, looking it up, and then trying again!",900020035,10,
+4,Index,2000101,"It's ""Summoned to Britain."" Beef or fish!! Do you remember who was sitting next to me?",900020029,10,
 #,,,上条 当麻<br>神裂 火織<br>ステイル<br>五和,
-5,インデックス,2000101,正解は「<ruby=とうま>上条 当麻</ruby>」。機内食を楽しみにしていたのに、<br>結局、大変な事に巻き込まれて食べられなかったんだよ。,900020023,14,,
+5,Index,2000101,"The answer is ""Kamijou Touma."" I was looking forward to the in-flight meal, but in the end, we got caught up in something terrible and I couldn't eat it.",900020023,14,,
 #,,,#END,
 
 

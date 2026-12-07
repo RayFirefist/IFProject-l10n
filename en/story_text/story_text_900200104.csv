@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2023年ホワイトデー記念メッセージ チャプター06,
 #,,,一方通行,,,,
 #,,,#【青背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,一方通行,13000901,……やっと来たのか。<br>こっちも暇じゃねェンだ。,900130001,22,
-3,一方通行,13000901,ほらよ。さっさと受け取って、帰るンだな。<br>毎回毎回懲りねェなオマエも。,900130002,11,
+1,,,Thanks for logging in!<br>What's today's message...?,
+2,Accelerator,13000901,...So you finally showed up.<br>I don't have time to waste either.,900130001,22,
+3,Accelerator,13000901,"Here. Take it and get going.<br>You never learn, do you?",900130002,11,
 #,,,#END,
 
 

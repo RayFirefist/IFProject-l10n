@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター01：飛行機　シェリー＝クロムウェル　　,
 #,,,チェスの駒,
-1,シェリー,27000101,……これでナイトの駒は完成ね。,900270002,12,
-2,シェリー,27000101,今日は寮が静かだったおかげか、なかなか捗ったな。<br>次はルークでも彫ってみるか。,0,10,ef_com_00100_002_000_00,
-3,シェリー,27000101,と思ったが、このへんにしておこう。<br>今日はオルソラと共に夕食の当番らしいからな。,0,11,ef_com_00100_002_001_00,
-4,シェリー,27000101,さて、何を作るとしようか……。,900270006,20,
+1,Sherry,27000101,...That completes the knight piece.,900270002,12,
+2,Sherry,27000101,"The dorm was quiet today, so I made good progress.<br>Maybe I'll carve a rook next.",0,10,ef_com_00100_002_000_00,
+3,Sherry,27000101,But I think I'll stop here for now.<br>I'm on dinner duty with Orsola today.,0,11,ef_com_00100_002_001_00,
+4,Sherry,27000101,"Now, what should I make...?",900270006,20,
 
 
 

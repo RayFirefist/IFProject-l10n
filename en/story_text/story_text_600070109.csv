@@ -1,14 +1,14 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター09：地下街　滝壺 理后　　,
 #,,,滝壺の休憩,
-1,滝壺 理后,20000101,北北西から妙な信号が来てたけど……見失っちゃった。<br>もう追えないかな……。,900200026,20,
-2,滝壺 理后,20000101,しかも、むぎのたちとはぐれちゃった。<br>どうしよう。,900200015,14,ef_com_00100_002_003_00,
-3,滝壺 理后,20000101,まあ、いいか。……歩きまわったら疲れちゃった。<br>どこかで休憩したいな。,0,11,
-4,滝壺 理后,20000101,どこかないかな。机に突っ伏して寝てても<br>別に騒がれなさそうな喫茶店……。,900200027,10,
-5,滝壺 理后,20000101,……あ。ここ、どうだろ。<br>手書きの看板……店の周りで、猫がウロウロ。,0,20,ef_com_00100_002_001_00,
-6,滝壺 理后,20000101,あ。店内にも猫が寝てる。<br>……と言うか、猫しかいない。お客は？,0,15,
-7,滝壺 理后,20000101,いないな。お店の人っぽいオバサンが一人だけ。<br>なんかいいかも、ここ。安らぐ……あの猫に混じりたい。,0,12,ef_com_00100_002_000_00,
-8,滝壺 理后,20000101,うん、決めた。ここに入ろっと。<br>むぎのたちから連絡あるまで寝かせてもらおう……。,900200002,12,
+1,Takitsubo Rikou,20000101,"There was a strange signal from the north-northwest, but... I lost it.<br>Can I not chase it anymore...?",900200026,20,
+2,Takitsubo Rikou,20000101,"And on top of that, I got separated from Mugino and the others.<br>What should I do?",900200015,14,ef_com_00100_002_003_00,
+3,Takitsubo Rikou,20000101,"Well, whatever. ...Walking around made me tired.<br>I want to rest somewhere.",0,11,
+4,Takitsubo Rikou,20000101,Is there anywhere? A café where I can sleep with my head on the table<br>without causing a fuss...,900200027,10,
+5,Takitsubo Rikou,20000101,...Oh. How about here?<br>A handwritten sign... Cats wandering around the shop.,0,20,ef_com_00100_002_001_00,
+6,Takitsubo Rikou,20000101,"Oh. There's a cat sleeping inside too.<br>...Actually, there are only cats. Where are the customers?",0,15,
+7,Takitsubo Rikou,20000101,There aren't any. Just one lady who seems to be the owner.<br>This place might be nice. It's soothing... I want to join those cats.,0,12,ef_com_00100_002_000_00,
+8,Takitsubo Rikou,20000101,"Yeah, decided. I'll go in here.<br>I'll let myself sleep until Mugino and the others contact me...",900200002,12,
 
 
 

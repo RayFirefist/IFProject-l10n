@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,打ち止め,,,,
 #,,,#【青背景】,
-1,打ち止め,22000101,わーい、４周年ありがとう！　ってミサカはミサカは<br>みんなに感謝を伝えながら喜んでみたり！,1,12,
-2,打ち止め,22000101,あの人からの『伝言』？　えっと……あまり勝手に<br>ウロチョロするなだって、ってミサカはミサカは、,1,10,
-3,打ち止め,22000101,いつものお説教で少しつまんないって思いつつ、ミサカの<br>ことを気に掛けてくれてる感じがしてほっこりしてみる。,1,12,
-4,打ち止め,22000101,じゃあミサカからの『伝言』もよろしくね！<br>ってミサカはミサカはどんな反応か楽しみにしてみたり！,1,12,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Last Order,22000101,"Yay, thanks for the 4th anniversary! Misaka is Misaka, happily expressing her gratitude to everyone!",1,12,
+2,Last Order,22000101,"A ""message"" from that person? Um... don't wander around too much on my own, Misaka is Misaka, thinking it's a bit boring with the usual scolding, but feeling warm that they care about her.",1,10,
+3,Last Order,22000101,"While thinking the usual lecture is a bit dull, Misaka feels warm knowing that person is looking out for her.",1,12,
+4,Last Order,22000101,"Then please pass along Misaka's ""message"" too! Misaka is Misaka, looking forward to seeing how everyone reacts!",1,12,
+5,,,"The day before, if you receive a ""message"" for the next day's greeter, the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

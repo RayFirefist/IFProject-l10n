@@ -1,14 +1,14 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,アンジェレネ,33000101,うぅ……。,900330012,14,ef_com_00100_002_006_00,
-2,アンジェレネ,33000101,苦手なのを知っていて、こんなにたくさん<br>お野菜をお皿に盛るなんて酷いです……！,0,14,ef_com_00100_002_006_00,
-3,アニェーゼ,31000101,…………。,900310025,21,
+1,Angelené,33000101,Ugh...,900330012,14,ef_com_00100_002_006_00,
+2,Angelené,33000101,"You know I don't like them, yet you piled so many vegetables on my plate... That's just cruel!",0,14,ef_com_00100_002_006_00,
+3,Agnese,31000101,............,900310025,21,
 #,,,#SE（フォークで野菜を刺す音：ざくっ）,
-4,アンジェレネ,33000101,え……？,900330022,15,ef_com_00100_002_002_00,
-5,アニェーゼ,31000101,少しだけ引き受けてあげますよ。苦手なものを克服<br>するにしても、流石に量が多すぎると思いましたから。,900310018,10,
-6,アニェーゼ,31000101,でも手伝うのは今日だけです。<br>残りは残さずきちんと食べ切るんですよ。,0,11,
-7,アンジェレネ,33000101,わぁぁ！　アニェーゼ様、ありがとうございます！,900330014,12,ef_com_00100_002_000_00,
+4,Angelené,33000101,Huh?,900330022,15,ef_com_00100_002_002_00,
+5,Agnese,31000101,"I'll take a little off your plate. Even if you're trying to overcome what you dislike, I thought this was too much.",900310018,10,
+6,Agnese,31000101,But I'll only help today. Make sure you eat the rest without leaving any.,0,11,
+7,Angelené,33000101,"Ahh! Thank you so much, Sister Agnese!",900330014,12,ef_com_00100_002_000_00,
 
 
 

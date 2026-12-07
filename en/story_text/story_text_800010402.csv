@@ -2,14 +2,14 @@
 #,,,チュートリアル,
 #,,,[クエスト]⇒[メインストーリー]の遷移,
 #,,,#,
-501,月詠 小萌,6000101,それでは編成したチームで<br>メインストーリーを遊んでみましょう！,900060036,10,
-1,月詠 小萌,6000101,メインストーリーからは物語に沿って進行する<br>クエストを遊ぶことができます。,900060034,10,
-101,月詠 小萌,6000101,今回は練習用にバトルクエストを用意したので、<br>こちらのクエストを選んでくださいね。,900060036,12,
-201,月詠 小萌,6000101,バトルの発生するクエストでは、<br>クエストの情報が表示されるですよー。,900060051,20,
-202,月詠 小萌,6000101,チーム総戦力が推奨総戦力くらいあると<br>戦いやすいので参考にしてくださいね。,,10,
-203,月詠 小萌,6000101,それと出現エネミーの情報も重要ですよー。<br>しっかりと確認してくださいねー。,900060055,11,
-301,月詠 小萌,6000101,バトルに使うチームを選んだらクエスト開始です。,,10,
-302,月詠 小萌,6000101,ここでもチームを編集できるので、<br>クエスト情報に合わせて調整してくださいねー。,900060057,20,
+501,Komoe Tsukuyomi,6000101,"Now, let's play the main story with your formed team!",900060036,10,
+1,Komoe Tsukuyomi,6000101,"From the main story, you can play quests that progress along the story.",900060034,10,
+101,Komoe Tsukuyomi,6000101,"This time, I've prepared a battle quest for practice, so please choose this quest.",900060036,12,
+201,Komoe Tsukuyomi,6000101,"In quests where battles occur, quest information will be displayed.",900060051,20,
+202,Komoe Tsukuyomi,6000101,"If your team's total power is around the recommended power, it'll be easier to fight, so use that as a reference.",,10,
+203,Komoe Tsukuyomi,6000101,"Also, information on appearing enemies is important. Please check it carefully.",900060055,11,
+301,Komoe Tsukuyomi,6000101,"Once you've chosen the team for battle, the quest begins.",,10,
+302,Komoe Tsukuyomi,6000101,"You can edit your team here too, so adjust it to match the quest info.",900060057,20,
 
 
 

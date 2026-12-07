@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,上条 当麻,1000501,今日から『とあるクイズ』がスタートだ。全部で１０問。<br>日替わりで出題されるから、忘れずに挑戦してくれよ！,900010001,10,
-2,上条 当麻,1000501,それじゃ、さっそくまずは俺から肩慣らしの第１問だ。<br>俺の部屋に居候してる猫の名前は？,900010002,12,
-3,上条 当麻,1000501,正解は「スフィンクス」。流石に簡単だったよな？<br>明日のクイズも楽しみにしててくれ。,900010005,10,
+1,Kamijou Touma,1000501,"Starting today, ""A Certain Quiz"" begins! There are 10 questions in total.<br>They change daily, so don't forget to take on the challenge!",900010001,10,
+2,Kamijou Touma,1000501,"Alright, let's start with a warm-up question from me, the first one.<br>What's the name of the cat that's been staying at my place?",900010002,12,
+3,Kamijou Touma,1000501,"The answer is ""Sphinx."" That was easy, right?<br>Look forward to tomorrow's quiz.",900010005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

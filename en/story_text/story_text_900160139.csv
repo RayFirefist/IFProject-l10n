@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,削板 軍覇,,,,
 #,,,#【青背景】,
-1,削板 軍覇,102000301,祝、４周年！　ここまで付いて来てくれたお前ら、<br>すげぇ根性あるじゃねぇか！　これからもよろしくな！,1,12,
-2,削板 軍覇,102000301,俺に『伝言』？　お、あの時の帆風ってやつからか。<br>どれどれ……おぉ、いつかまた手合わせしたいってよ！,1,10,
-3,削板 軍覇,102000301,アイツも真っ直ぐな拳でなかなか根性あるし<br>俺も負けてられねぇな！,1,12,
-4,削板 軍覇,102000301,せっかくだ、ついでに俺からの『伝言』も頼んだぜ。<br>忘れる、なんて根性ねぇことするんじゃねぇぞ。,1,12,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Sogiita Gunha,102000301,Happy 4th anniversary! You guys who've stuck with me this far have some serious guts! Keep it up!,1,12,
+2,Sogiita Gunha,102000301,"A message for me? Oh, from that Kazari girl from before. Let's see... Whoa, she wants to spar again sometime!",1,10,
+3,Sogiita Gunha,102000301,"She's got a straight punch and plenty of guts, so I can't fall behind either!",1,12,
+4,Sogiita Gunha,102000301,"Since we're at it, I've got a message for her too. Don't you dare forget it, got it?",1,12,
+5,,,"If you receive a ""message"" for today's speaker the day before, the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

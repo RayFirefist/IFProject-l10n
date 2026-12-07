@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:とある２０周年記念とあるクイズ,
 #,,,レイヴィニア,,,,
-1,レイヴィニア,43000101,『とある魔術の禁書目録』刊行から２０周年らしいな。<br>それでは、第８問はこの私が出題してやろう。,900430001,12,
-2,レイヴィニア,43000101,【恵方詣り】を覚えているか？<br>私が乗っている人力車を引いているのは誰だったか？,900430029,11,
+1,Leivinia,43000101,"It's apparently been 20 years since A Certain Magical Index was first published.<br>Well then, I shall present the eighth question myself.",900430001,12,
+2,Leivinia,43000101,Do you remember the Setsubun visit?<br>Who was pulling the rickshaw I was riding in?,900430029,11,
 #,,,マーク＝スペース<br>上条 当麻<br>浜面 仕上<br>一方通行,
-3,レイヴィニア,43000101,正解は「マーク＝スペース」。覚えてやってくれ。<br>これからも私達の活躍から目を逸らすんじゃないぞ。,900430002,10,
+3,Leivinia,43000101,"The correct answer is ""Mark Space."" Remember that.<br>Don't take your eyes off our exploits from here on out.",900430002,10,
 #,,,#END,
 
 

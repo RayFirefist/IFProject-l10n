@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2023年バレンタインデー記念メッセージ チャプター06,
 #,,,オルソラ,,,,
 #,,,#【ピンク背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,オルソラ,28000101,バレンタインはいかがでしたか？<br>チョコレート食べ飽きたりされていませんか？,900280029,10,
-3,オルソラ,28000101,<ruby=わたくし>私</ruby>からのチョコレートも用意してございますので<br>宜しかったら受け取ってくださいね。,900280002,17,,
+1,,,Thank you for logging in!<br>What might today's message be...?,
+2,Orsola,28000101,How was Valentine's Day?<br>Have you grown tired of eating chocolate?,900280029,10,
+3,Orsola,28000101,"I have prepared some chocolate for you as well,<br>so please accept it if you'd like.",900280002,17,,
 #,,,#END,
 
 

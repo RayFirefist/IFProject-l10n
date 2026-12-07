@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,ステイル,,,,
 #,,,#【青背景】,
-1,ステイル,24000101,早くも４周年。君たちの応援に感謝するよ。<br>喜ばしい反面、身が引き締まる思いだけどね。,1,12,
-2,ステイル,24000101,<ruby>最大主教</ruby>から『伝言』……また面倒事じゃないだろうね？<br>何々、もっと敬意をもって優しく接するように、だって？,1,10,
-3,ステイル,24000101,あの緩さがなければ、僕も強く言わなくて済むんだが。<br>まあ怒ると何しでかすか分からないし気に留めておくよ。,1,11,
-4,ステイル,24000101,それじゃあ僕からの『伝言』も頼んだよ。<br>僕の分だけ届けるのを忘れるなんてことがないようにね。,1,10,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Stiyl,24000101,"It's already been four years. Thank you for your support.<br>While it's a joy, it also makes me feel more determined.",1,12,
+2,Stiyl,24000101,"A 'message' from the <ruby>Supreme Pontiff</ruby>... It's not another hassle, is it?<br>Let's see, 'Treat him with more respect and kindness,' it says?",1,10,
+3,Stiyl,24000101,"If it weren't for that laxness, I wouldn't have to speak so firmly.<br>Well, I can't predict what he'll do when angry, so I'll keep it in mind.",1,11,
+4,Stiyl,24000101,Then I'll entrust my 'message' to you as well.<br>Make sure you don't forget to deliver only mine.,1,10,
+5,,,"If you receive a 'message' for today's speaker the day before,<br>the number of presents you get will change.",
+6,,,"Now, who will appear in today's fourth anniversary thank-you message...?",
 #,,,#END,
 
 

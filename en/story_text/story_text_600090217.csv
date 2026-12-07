@@ -1,13 +1,13 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,アンジェレネ,33000101,アニェーゼ様！　早く食事を頂きに参りましょう！,900330002,12,ef_com_00100_002_000_00,
-2,アニェーゼ,31000101,私はまだやることがあるので先に行っててください、<br>シスター・アンジェレネ。,900310003,10,
-3,アンジェレネ,33000101,でもでも……今日はオルソラが昼食当番だそうですよ？,900330018,10,
-4,アニェーゼ,31000101,オルソラが……？,900310004,10,
-5,アンジェレネ,33000101,ええ、そうです。ですから作り立てを頂いた方が<br>絶対美味しいと思うんですけどぉ……。,900330005,20,
-6,アニェーゼ,31000101,わかりました、すぐ行きます。,900310005,11,
-7,アンジェレネ,33000101,本当ですか？　良かった！<br>でしたら一緒に参りましょう♪,900330002,12,ef_com_00100_002_007_00,
+1,Angelené,33000101,Sister Agnese! Let's hurry and get something to eat!,900330002,12,ef_com_00100_002_000_00,
+2,Agnese,31000101,"I still have things to do, so please go on ahead, Sister Angelené.",900310003,10,
+3,Angelené,33000101,"But but... I heard Orsola is in charge of lunch today, you know?",900330018,10,
+4,Agnese,31000101,Orsola is...?,900310004,10,
+5,Angelené,33000101,"Yes, that's right. So I think it'd definitely taste better if we had it fresh... you know?",900330005,20,
+6,Agnese,31000101,"Understood, I'll go right away.",900310005,11,
+7,Angelené,33000101,Really? Great! Then let's go together ♪,900330002,12,ef_com_00100_002_007_00,
 
 
 

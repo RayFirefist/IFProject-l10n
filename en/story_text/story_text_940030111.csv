@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:とある２０周年記念とあるクイズ,
 #,,,垣根 帝督,,,,
-1,垣根 帝督,42000101,よぉ、２０周年だってな。クソご苦労な事だな。<br>第１１問はこの俺が出してやろう。,900420001,10,
-2,垣根 帝督,42000101,【潜入捜査】で俺がわざわざ用意してやってる<br>飲み物は次の内どれだったか、覚えているか？,900420002,11,
+1,Kakine Teitoku,42000101,"Yo, so it's the 20th anniversary, huh. What a pain in the ass.<br>I'll take question 11.",900420001,10,
+2,Kakine Teitoku,42000101,"In ""Undercover Investigation,"" I went out of my way to prepare a drink for you. Do you remember which one it was?",900420002,11,
 #,,,コーヒー<br>紅茶<br>ワイン<br>ウィスキー,
-3,垣根 帝督,42000101,正解は「コーヒー」だ。俺が淹れたコーヒーは、<br>そこらの連中のとはひと味違うぜ、味わってみるか？,900420006,12,
+3,Kakine Teitoku,42000101,"The answer is ""coffee."" My coffee's a cut above what those other guys make. Wanna give it a taste?",900420006,12,
 #,,,#END,
 
 

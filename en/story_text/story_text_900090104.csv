@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2022年ホワイトデー記念メッセージ,
 #,,,上里 翔流,,,,
 #,,,#【特殊青背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,一方通行,13000901,ハッ、ったく何がホワイトデーだ。<br>俺には関係ねェイベントだろ。,900130001,10,
-3,一方通行,13000901,……チッ、そういう目をすンじゃねェよ。面倒くせェ。<br>次なンか期待すンじゃねェぞ？　……受け取っとけ。,900130002,11,
+1,,,Thanks for logging in!<br>What's today's message...?,
+2,Accelerator,13000901,"Hah, what's with White Day?<br>That's an event that's got nothing to do with me.",900130001,10,
+3,Accelerator,13000901,"...Tch, don't look at me like that. What a pain.<br>Don't go expecting anything else, got it? ...Just take it.",900130002,11,
 #,,,#END,
 
 

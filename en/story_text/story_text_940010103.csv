@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,ローラ,26000101,ちゃんと忘れずに挑戦しに来たるわね。<br>第３問目は、私からの出題なりけるわ。,900260002,12,
-2,ローラ,26000101,私の日本語は、ある人物から教えてもらったのだけど、<br>その人物とは誰かわかるかしら？,900260006,10,
-3,ローラ,26000101,正解は「土御門 元春」。<br>私、これでも真面目に勉強したりけるのに……。,900260016,14,
+1,Laura,26000101,"I've come to take on the challenge without forgetting, you see.<br>The third question is from me.",900260002,12,
+2,Laura,26000101,"I learned my Japanese from a certain person,<br>but do you know who that person is?",900260006,10,
+3,Laura,26000101,"The correct answer is ""Tsuchimikado Motoharu.""<br>Even though I studied seriously, you know...",900260016,14,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:とある２０周年記念とあるクイズ,
 #,,,食蜂 操祈,,,,
-1,食蜂 操祈,10000101,祝２０周年！　みんなの応援力に驚きなんダゾ☆<br>第１３問は私から出してみようかしらぁ。,900100010,21,
-2,食蜂 操祈,10000101,【お気楽トレーニング】で私が手に持っているのは、<br>次の内どれだったか、覚えているかしらぁ？,900100004,23,
+1,Shokuhou Misaki,10000101,Happy 20th anniversary! I'm amazed by everyone's support☆<br>Let me ask question 13.,900100010,21,
+2,Shokuhou Misaki,10000101,"In 【Casual Training】, what was I holding?<br>Do you remember which one it was?",900100004,23,
 #,,,ホイッスル<br>メガホン<br>ドリンクボトル<br>タオル,
-3,食蜂 操祈,10000101,正解は「メガホン」。もちろん正解できたわよねぇ？<br>これからも私達の事、ちゃんと見守っていなさぁい。,900100002,22,
+3,Shokuhou Misaki,10000101,"The answer is ""megaphone."" You got it right, didn't you?<br>Keep watching over us from now on.",900100002,22,
 #,,,#END,
 
 

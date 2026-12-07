@@ -3,12 +3,12 @@
 #,,,一方通行,,,,
 #,,,#【1月1日　5:00　～　1月2日　4:59】,
 #,,,#【神社の参道／昼】,
-1,一方通行,13001101,ほら、おみくじを引きに来たンだろ？<br>今日から１０日間、毎日１日１回引けるンだと。,900170102_001,10,
-2,一方通行,13001101,おみくじ結果で、貰えるものが変わるって話だが……、<br>ンなもん、どォでもいィから、さっさと引きやがれ。,900020110_002,11,
+1,Accelerator,13001101,"Hey, you came to draw a fortune slip, right?<br>You can draw once a day for the next 10 days.",900170102_001,10,
+2,Accelerator,13001101,They say what you get depends on the result... but who cares about that. Just draw it already.,900020110_002,11,
 #,,,#【おみくじ結果：中吉の場合】,
-4,一方通行,13001101,はい、中吉ィ。　ご苦労ォさン。<br>……こンなもンでオマエの何がわかるってェンだろうな？,900020110_004,10,
+4,Accelerator,13001101,"There, medium fortune. Good work.<br>...What can you even learn about someone from this?",900020110_004,10,
 #,,,#【結果に拘わらず共通の締め】,
-7,一方通行,13001101,オマエ……明日も来るンだろうな。<br>チッ。じゃねェと、あいつが五月蠅ェだろが。,900020110_007,10,
+7,Accelerator,13001101,"You... you'll come again tomorrow, right?<br>Tch. If you don't, that guy will be a pain.",900020110_007,10,
 #,,,#END,
 
 

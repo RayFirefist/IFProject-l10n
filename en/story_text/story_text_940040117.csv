@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:５周年記念とあるクイズ,
 #,,,月詠 小萌,
-1,月詠 小萌,6000101,『とあるＩＦ』が５周年を迎えたですよー。みなさん、<br>いつも応援ありがとなのです。では先生から第１７問。,900060014,12,,
-2,月詠 小萌,6000101,【一教師のお正月】ですねー。先生の隣には、<br>とあるものが積み上がっていたのですが、分かるですか？,900060029,10,
+1,Komoe Tsukuyomi,6000101,"Imaginary Fest has reached its 5th anniversary! Everyone,<br>thank you for your continued support. Now, here's question 17 from me.",900060014,12,,
+2,Komoe Tsukuyomi,6000101,"It's ""A Teacher's New Year,"" isn't it? Next to me,<br>there was a certain something piled up. Can you guess what it was?",900060029,10,
 #,,,煙草<br>紙皿<br>お餅<br>酒枡,
-3,月詠 小萌,6000101,正解は「酒枡」なのです。お正月など特別な日なら、<br>お昼から飲んでも罪悪感を覚えなくて済みますねー。,900060006,20,
+3,Komoe Tsukuyomi,6000101,"The answer is ""masu"" (sake cups). On special days like New Year's,<br>you don't have to feel guilty about drinking from noon, right?",900060006,20,
 #,,,#END,
 
 

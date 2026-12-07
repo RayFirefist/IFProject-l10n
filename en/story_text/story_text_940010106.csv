@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,オルソラ,28000101,まぁまぁ、今日も忘れずに来てくださったのですね。<br>第６問は私から出題させて頂くのでございますよ。,900280001,10,
-2,オルソラ,28000101,<ruby=わたくし>私</ruby>がアンジェレネさんたちにも女子寮で用意している<br>料理の隠し味とは、主に何でございましょう？,900280003,10,
-3,オルソラ,28000101,正解は「オリーブ」。皆様には、美味しくお召し上がり<br>頂いているようですので、光栄ですわ。,900280002,12,
+1,Orsola,28000101,"Well, well, you've come again today without fail.<br>I shall be the one to present the sixth question.",900280001,10,
+2,Orsola,28000101,What is the main secret ingredient in the dishes I prepare<br>for Angelenes and the others at the girls' dormitory?,900280003,10,
+3,Orsola,28000101,"The correct answer is ""olive."" I'm honored that you all<br>seem to be enjoying the meals.",900280002,12,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

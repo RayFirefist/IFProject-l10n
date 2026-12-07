@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,システムメッセージ（初回）,,,,
 #,,,#【青背景】,
-1,オッレルス,100000101,やれやれ、こんな場所に駆り出されるとはね。<br>……私が相手というのもどうかと思うが。,901000018,14,
-2,オッレルス,100000101,それじゃあ改めて、自己紹介でもしようか……。<br>私はオッレルス。『魔神』になるはずだった男だよ。,901000001,10,
-3,オッレルス,100000101,たかだか、その程度の男が使うものだが<br>味わってみるかい？,0,10,
-4,オッレルス,100000101,……学園都市第七位、世界最高の『原石』を圧倒した<br>この『説明のできない力』を。,901000004,12,
+1,Ollerus,100000101,"Good grief, being dragged out to a place like this.<br>...Though I wonder if I'm really the right one to be your opponent.",901000018,14,
+2,Ollerus,100000101,"Well then, let me introduce myself properly...<br>I am Ollerus. The man who was supposed to become a Magic God.",901000001,10,
+3,Ollerus,100000101,"It's just the tool of a man of that caliber, but<br>would you care to have a taste?",0,10,
+4,Ollerus,100000101,"...This 'power that cannot be explained' that overwhelmed<br>Academy City's #7, the world's greatest Gemstone.",901000004,12,
 #,,,#END,
 
 

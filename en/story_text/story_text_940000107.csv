@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,エステル,92000101,段々難しくなってきたと思うが、調子はどうだろうか？<br>私からの第７問目。,900920001,10,
-2,エステル,92000101,代々『死霊術』を操る家系ローゼンタール家、<br>私はそこの現当主なんだが、何代目か知っているか？,900920002,12,
-3,エステル,92000101,正解は「二十三代目」だ。<br>学園都市の事は何かと不慣れだから、色々と教えてくれ。,900920005,10,
+1,Esther,92000101,"I imagine it's getting harder, but how are you holding up?<br>This is question number 7 from me.",900920001,10,
+2,Esther,92000101,"The Rosenthal family has practiced necromancy for generations, and I'm its current head. Do you know which generation I am?",900920002,12,
+3,Esther,92000101,"The answer is the 23rd generation. I'm still unfamiliar with many things in Academy City, so please teach me various things.",900920005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

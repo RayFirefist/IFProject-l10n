@@ -2,71 +2,71 @@
 #,,,組織名 Chapter1,
 #,,,チャプター名,,,,
 #,,,#【背景指定など】,
-1,土御門 元春,,やれやれ、もうだいぶ陽が高いぜい。
-思ったより時間かかっちまったにゃー。,,,,
-2,一方通行,,相手はせいぜい強能力者程度って話だったろォが。
-大能力者が絡ンでいるなンて聞いてねェぞ。,,,,
-3,海原 光貴,,すみません。
-上からの情報に少々手違いがあったようでして。,,,,
-4,結標 淡希,,手違いで危ない目に遭わされるんだから、
-たまったものじゃないわね。,,,,
-5,海原 光貴,,以後、気をつけます。,
-6,土御門 元春,,さて、それじゃ今日のところはこれで解散しよーぜい。,
-7,海原 光貴,,皆さん、車で送りますよ。,
-8,結標 淡希,,お願いするわ。,
-9,土御門 元春,,なぁ、一方通行。腹減ってねーか？,,,,
-10,一方通行,,あァ？,
-11,土御門 元春,,一緒にメシでもどうだ？
-オレ様が奢ってやるぜい。,
-12,一方通行,,……どォいう風の吹き回しだ？,
-13,土御門 元春,,そんなに警戒しなくてもいいぜい。
-純粋にメシに誘ってるだけだにゃー。,
-14,土御門 元春,,お前が馴れ合いを嫌っているのはわかってるし、
-メシくらいで懐柔しようなんて思ってないから安心しろ。,
-15,一方通行,,フン……。,
-16,土御門 元春,,というわけで、オレたちはメシに行くことにするにゃー。,
-17,海原 光貴,,わかりました。
-では、ここでお別れしましょう。,
-18,海原 光貴,,次の依頼が入り次第、また連絡します。,
-19,土御門 元春,,ああ、頼むぜい。,
-20,海原 光貴,,では乗ってください、結標さん。,
-21,結標 淡希,,それじゃあね。,,,,
-22,土御門 元春,,さて、オレたちも移動するかにゃー。,
-23,一方通行,,その前に、オマエ、その耳障りな口調、
-どうにかならねェのかよ。,
-24,土御門 元春,,うにゃー？,
-25,一方通行,,仕事ン時は、そンな喋り方じゃねェだろォが。,
-26,土御門 元春,,そりゃあオンとオフは切り替えないとにゃー。
-むしろこっちが素だにゃー。,
-27,土御門 元春,,まぁ、そのうち慣れるぜよ。,
-28,一方通行,,チッ……それで、どこに行こうってンだ？,
-29,土御門 元春,,オレの行きつけの店だ。
-美味いメシが食える良いところだにゃー。,
-30,土御門 元春,,まだ時間前だが、歩いてるうちに開店時間になるだろう。
-のんびり散歩と行こうぜい。,
+1,Tsuchimikado Motoharu,,"Man, the sun's already high up."
+"Took longer than I thought, nya.",,,,
+2,Accelerator,,"You said the target was at most a Level 3 esper, right?"
+I didn't hear anything about a Level 4 esper being involved.,,,,
+3,Unabara Mitsuki,,Sorry.
+There seems to have been a slight mix-up in the info from above.,,,,
+4,Musujime Awaki,,"Getting put in danger because of a mix-up,"
+is just unbearable.,,,,
+5,Unabara Mitsuki,,I'll be more careful from now on.,
+6,Tsuchimikado Motoharu,,"Alright, let's call it a day and split up.",
+7,Unabara Mitsuki,,I'll give you all a ride in my car.,
+8,Musujime Awaki,,I'll take you up on that.,
+9,Tsuchimikado Motoharu,,"Hey, Accelerator. You hungry?",,,,
+10,Accelerator,,Huh?,
+11,Tsuchimikado Motoharu,,How about we grab a bite together?
+I'll treat you.,
+12,Accelerator,,...What's with the sudden change of heart?,
+13,Tsuchimikado Motoharu,,No need to be so wary.
+"I'm just genuinely inviting you to eat, nya.",
+14,Tsuchimikado Motoharu,,"I know you don't like getting chummy,"
+"Don't worry, I'm not trying to win you over with a meal.",
+15,Accelerator,,Hmph...,
+16,Tsuchimikado Motoharu,,"So anyway, we're gonna go get some food, nya.",
+17,Unabara Mitsuki,,Understood.
+Then let's part ways here.,
+18,Unabara Mitsuki,,I'll contact you again as soon as the next request comes in.,
+19,Tsuchimikado Motoharu,,"Yeah, thanks.",
+20,Unabara Mitsuki,,"Please get in, Musujime.",
+21,Musujime Awaki,,See you then.,,,,
+22,Tsuchimikado Motoharu,,"Well, let's get moving too, nya.",
+23,Accelerator,,"Before that, you with that grating tone,"
+Can't you do something about that?,
+24,Tsuchimikado Motoharu,,Nyaa?,
+25,Accelerator,,You don't talk like that when you're working.,
+26,Tsuchimikado Motoharu,,"Well, you gotta switch between on and off, nya."
+"Actually, this is the real me, nya.",
+27,Tsuchimikado Motoharu,,"Well, you'll get used to it eventually.",
+28,Accelerator,,"Tch... So, where are we headed?",
+29,Tsuchimikado Motoharu,,It's my usual spot.
+"A good place where we can eat some tasty food, nya.",
+30,Tsuchimikado Motoharu,,"It's still early, but by the time we walk there, they'll be open."
+Let's take a leisurely stroll.,
 #,,,#【学園都市・路上Ａ】,,,,
-31,結標 淡希,,あの二人、珍しいこともあるものね。,,,,
-32,海原 光貴,,そうですね。
-ですが、悪いことではないと思いますよ。,,,,
-33,海原 光貴,,我々『グループ』として、馴れ合うのではなく、
-仲間意識を深めるのは大切なことではないでしょうか。,
-34,結標 淡希,,仲間意識ねぇ……。,
-35,海原 光貴,,彼らを見習って、自分たちも、このまま食事にでも
-行きますか？,
-36,結標 淡希,,それはやめておくわ。,
-37,海原 光貴,,即答ですね……。,
-38,結標 淡希,,その代わり、頼みがあるんだけど、聞いてくれる？
-仲間として。,
-39,海原 光貴,,ええ、自分にできることなら。,
-40,結標 淡希,,ある場所へ車を回してほしいの。
-住所は今から伝えるわ。,
-41,海原 光貴,,そこに何があるんです？,
-42,結標 淡希,,ちょっとした野暮用よ。
-それじゃダメ？,
-43,海原 光貴,,……わかりました。
-余計な詮索はしないでおきましょう。,
-44,結標 淡希,,ありがとう。
-それじゃ、頼むわね。,,,,
+31,Musujime Awaki,,"Those two, that's a rare sight.",,,,
+32,Unabara Mitsuki,,Indeed.
+But I don't think it's a bad thing.,,,,
+33,Unabara Mitsuki,,"As 'Group,' rather than just getting along,"
+"Deepening camaraderie is important, isn't it?",
+34,Musujime Awaki,,"Camaraderie, huh...",
+35,Unabara Mitsuki,,"Following their example, shall we also go for a meal"
+or something?,
+36,Musujime Awaki,,I'll pass on that.,
+37,Unabara Mitsuki,,That was quick...,
+38,Musujime Awaki,,"Instead, I have a favor to ask. Will you hear me out?"
+As a comrade.,
+39,Unabara Mitsuki,,"Sure, if it's something I can do.",
+40,Musujime Awaki,,I need you to bring a car to a certain place.
+I'll send you the address now.,
+41,Unabara Mitsuki,,What's there?,
+42,Musujime Awaki,,Just a little errand.
+Is that not okay?,
+43,Unabara Mitsuki,,...Understood.
+Let's not pry into unnecessary matters.,
+44,Musujime Awaki,,Thank you.
+"Then, I'll leave it to you.",,,,
 
 
 

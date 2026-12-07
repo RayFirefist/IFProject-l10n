@@ -2,11 +2,11 @@
 #,,,ストーリーイベント: 2st Anniversaryリレーメッセージ,
 #,,,アニェーゼ,,,,
 #,,,#【青背景】,
-1,アニェーゼ,31000101,どーも。　２周年を迎えられて安心してますし、<br>これまでの応援に感謝してるってトコです。,1,10,
-2,アニェーゼ,31000101,これに満足せず、次は３周年に向けて<br>頑張ろうと思うんで、応援お願いしますよ。,1,12,
-3,アニェーゼ,31000101,さて、『<ruby=スペシャルプレゼンター>次の区切りで挨拶する人</ruby>』は……<br>敵に回した時に厄介だった彼女ですね。,1,10,
-4,,,『<ruby=スペシャルプレゼンター>次の区切りで挨拶する人</ruby>』が誰か予想しましょう！<br>正解すると、ちょっと良いものが貰えますよ。,
-5,,,さて、本日の２周年御礼メッセージと、<br>人物クイズのヒントをくれるのは……,
+1,Agnese,31000101,"Hey there. I'm relieved we made it to the 2nd anniversary, and I want to thank you all for your support so far.",1,10,
+2,Agnese,31000101,"I won't rest on my laurels—I'll keep pushing toward the 3rd anniversary, so please keep cheering us on.",1,12,
+3,Agnese,31000101,"Now, the ""Special Presenter"" for the next milestone... is that girl who was a real pain when she was an enemy.",1,10,
+4,,,"Guess who the ""Special Presenter"" for the next milestone is! Get it right, and you'll get something nice.",
+5,,,"Now, to give us today's 2nd anniversary thank-you message and a hint for the character quiz...",
 #,,,#END,
 
 

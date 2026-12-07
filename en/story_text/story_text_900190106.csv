@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2024年バレンタインデー記念メッセージ,
 #,,,オリアナ,,,,
 #,,,#【特殊ピンク背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,オリアナ,40000701,持ち合わせのプレゼントは一つ。<br>……誰にあげようかしら？,900400005,10,
-3,オリアナ,40000701,なんて、大丈夫よ。はい、お姉さんからのご褒美。<br>たっぷり味わってね？,900400002,12,
+1,,,Thank you for logging in!<br>What's today's message...?,
+2,Oriana,40000701,I have one gift on hand.<br>...Who should I give it to?,900400005,10,
+3,Oriana,40000701,"Just kidding, it's fine. Here, a reward from your big sister.<br>Enjoy it to the fullest, okay?",900400002,12,
 #,,,#END,
 
 

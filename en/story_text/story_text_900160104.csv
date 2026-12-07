@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,去鳴,,,,
 #,,,#【青背景】,
-1,去鳴,155000102,やぁ。今日もちゃんと来てくれてあんがと。<br>４周年まであと４日だよ。,1,10,
-2,去鳴,155000102,『絶滅犯』な私だけど感謝ぐらいちゃんと出来るっての。<br>クソ馬鹿お兄ちゃんからも何か煩く言われそうだしね。,1,12,
-3,去鳴,155000102,でも本当に、ここまで続くのって凄い事なんじゃね？<br>これからも私達の活躍を楽しみにしてて欲しいっしょ。,1,10,
-4,,,本日の４周年御礼メッセージをくれるのは……。,
+1,Sarinari,155000102,"Hey. Thanks for coming today, too.<br>Only four days left until the fourth anniversary.",1,10,
+2,Sarinari,155000102,"I'm an ""Extinction Criminal,"" but I can still show proper gratitude.<br>That stupid big brother of mine would probably nag me about it otherwise.",1,12,
+3,Sarinari,155000102,"But really, isn't it amazing that we've come this far?<br>I hope you'll keep looking forward to our exploits from here on out.",1,10,
+4,,,Today's fourth anniversary thank-you message comes from...,
 #,,,#END,
 
 

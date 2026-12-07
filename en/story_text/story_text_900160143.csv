@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,オティヌス,,,,
 #,,,#【青背景】,
-1,オティヌス,45000101,お前たちのお陰で無事に４周年を迎えることが出来た。<br>たかが４周年と思うかもしれないが簡単なことじゃない。,1,12,
-2,オティヌス,45000101,人間から私に『伝言』？　……ふ、素直じゃないやつめ、<br>日頃の感謝のようなものが書かれている。,1,10,
-3,オティヌス,45000101,こういうのは直接言って欲しいものだが、今後の成長に<br>期待するとしよう。……お互い様というやつだしな。,1,12,
-4,オティヌス,45000101,私もお前に『伝言』を預けてみるとしよう。<br>今後ともよろしく頼む。,1,11,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Othinus,45000101,"Thanks to you all, we've made it to our 4th anniversary.<br>You might think it's just four years, but it's no easy feat.",1,12,
+2,Othinus,45000101,"A ""message"" from a human to me? ...Heh, you're not being straightforward,<br>but it's written with gratitude for the daily support.",1,10,
+3,Othinus,45000101,"I'd prefer you say it directly, but I'll look forward to your growth.<br>...It's a mutual thing, after all.",1,12,
+4,Othinus,45000101,"Let me leave a ""message"" for you as well.<br>I look forward to working with you from here on.",1,11,
+5,,,"If you receive a ""message"" for today's speaker the day before,<br>the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

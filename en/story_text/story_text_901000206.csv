@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,システムメッセージ（初回）,,,,
 #,,,#【青背景】,
-1,オティヌス,45000101,今更、この私がここに立つことになろうとはな。,900450024,11,
-2,オティヌス,45000101,もはや説明は不要だろうが名乗っておくぞ。<br>私はオティヌス。,900450001,10,
-3,オティヌス,45000101,魔術を極めて神の領域までたどり着いた魔術師、<br>そう『魔神』だ。,900450005,20,
-4,オティヌス,45000101,あの人間が味わった世界の破滅を……、<br>貴様も味わってみるが良い。,900450027,13,
+1,Othinus,45000101,To think that I would stand here now.,900450024,11,
+2,Othinus,45000101,"No explanation should be needed, but I'll introduce myself.<br>I am Othinus.",900450001,10,
+3,Othinus,45000101,"A magician who mastered magic and reached the realm of gods,<br>a ""Magic God.""",900450005,20,
+4,Othinus,45000101,The destruction of the world that human experienced...<br>You shall taste it as well.,900450027,13,
 #,,,#END,
 
 

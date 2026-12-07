@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,白井 黒子,,,,
 #,,,#【青背景】,
-1,白井 黒子,5000102,ついに４周年！　皆様には心より感謝いたしますわ。<br>本当に、日頃から応援してくださってるお陰ですわね。,1,12,
-2,白井 黒子,5000102,げっ、婚后光子からわたくしに『伝言』ですの？<br>どうせお姉様絡みで何かよからぬぐぬぬ……ってあら。,1,13,
-3,白井 黒子,5000102,初春たちも含めてわたくしたちへ何かの用事でしょうか？<br>まぁ話を聞くくらいならしてやりますの。,1,15,
-4,白井 黒子,5000102,次の方へわたくしからの『伝言』もお願いしますわ。<br>正直気が進まないのですが……せっかくの機会ですし。,1,11,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Shirai Kuroko,5000102,"Finally, the 4th anniversary! I am truly grateful to all of you.<br>It's all thanks to your continued support.",1,12,
+2,Shirai Kuroko,5000102,"Hmph, Kongou Mitsuko has a ""message"" for me?<br>Knowing her, it's probably something troublesome involving Onee-sama... Oh my.",1,13,
+3,Shirai Kuroko,5000102,"Does she have business with us, including Uiharu and the others?<br>Well, I suppose I can at least hear her out.",1,15,
+4,Shirai Kuroko,5000102,"Please pass along my ""message"" to the next person as well.<br>Honestly, I'm not thrilled about it... but it is a special occasion.",1,11,
+5,,,"If you receive a ""message"" for the day's speaker the day before,<br>the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

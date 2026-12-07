@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,土御門 元春,,,,
 #,,,#【青背景】,
-1,土御門 元春,3000101,４周年、よくここまでやってこれたもんだにゃー。<br>オレたちをいつも応援してくれてること感謝してるぜよ！,1,12,
-2,土御門 元春,3000101,ステイルからオレに『伝言』なんて珍しいにゃー。<br>どれどれ……変わりないかとかそんなことばかりだぜい。,1,10,
-3,土御門 元春,3000101,どうせ<ruby>禁書目録</ruby>やカミやんのことが知りたいんだにゃー。<br>全く素直じゃないぜよ。近況でも教えてやるとするかね。,1,12,
-4,土御門 元春,3000101,それじゃ、オレからの『伝言』も頼んだぜい。<br>これからもオレたちの活躍に期待しててくれよ！,1,12,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Tsuchimikado Motoharu,3000101,"Four years—can't believe we've made it this far, nyaa.<br>Thanks for always cheering us on!",1,12,
+2,Tsuchimikado Motoharu,3000101,"Getting a 'message' from Stiyl for me is rare, nyaa.<br>Let's see... Just stuff like 'doing okay?' or whatever.",1,10,
+3,Tsuchimikado Motoharu,3000101,"He probably wants to know about Index and Kamijou, nyaa.<br>He's never straightforward. Guess I'll fill him in on the latest.",1,12,
+4,Tsuchimikado Motoharu,3000101,"So, I'm counting on you to pass along my 'message' too.<br>Keep expecting great things from us!",1,12,
+5,,,"If you receive a 'message' for today's speaker the day before,<br>the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

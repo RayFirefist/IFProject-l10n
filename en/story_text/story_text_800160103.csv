@@ -2,13 +2,13 @@
 #,,,チュートリアル,
 #,,,所属サイド強化説明,
 ,,,#,,,
-1,オティヌス,45000101,解放された『所属サイド強化』について説明してやろう。,900450032,10,
-101,オティヌス,45000101,『所属サイド強化』とはそれぞれに設定された『科学サイ<br>ド』や『魔術サイド』などの所属サイド自体に対し,900450034,10,
-102,オティヌス,45000101,ランク強化を行ない、所属するサイド別に<br>ランクに応じたステータスボーナスが取得できるものだ。,
-201,オティヌス,45000101,これにより、所属者全員のステータスにボーナスが<br>追加され、今までよりも強くすることが可能だ。,900450051,12,
-301,オティヌス,45000101,強化に必要な『魔術の叡智』『科学の叡智』は、<br>『オリジナルストーリー』で入手できるようだな。,
-401,オティヌス,45000101,『オリジナルストーリー』では、他にも『グレード素材交<br>換チケット』なども入手できるから、確認しておけ。,900450059,10,
-402,オティヌス,45000101,それじゃあ、せいぜい励めよ。,900450052,12,
+1,Othinus,45000101,"Let me explain the unlocked ""Affiliation Enhancement.""",900450032,10,
+101,Othinus,45000101,"Affiliation Enhancement applies rank boosts to your set affiliation, such as the Science Side or Magic Side.",900450034,10,
+102,Othinus,45000101,"Depending on your affiliation's rank, you can obtain status bonuses.",
+201,Othinus,45000101,"This adds bonuses to the stats of all affiliated members, making them stronger than before.",900450051,12,
+301,Othinus,45000101,"The ""Wisdom of Magic"" and ""Wisdom of Science"" needed for enhancement seem to be obtainable in Original Story.",
+401,Othinus,45000101,"In Original Story, you can also get items like ""Grade Material Exchange Tickets,"" so be sure to check.",900450059,10,
+402,Othinus,45000101,"Now then, do your best.",900450052,12,
 
 
 

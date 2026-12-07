@@ -1,11 +1,11 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター09：飛行機　アニェーゼ＝サンクティス　　,
 #,,,悪くない,
-1,アニェーゼ,31000101,こ、これは……！,900310004,15,ef_com_00100_002_001_00,
-2,アニェーゼ,31000101,もしかしてオルソラ＝アクィナスが<br>昨日焼いていたパイですか……！,0,10,
-3,アニェーゼ,31000101,……ここに置いてあるということは<br>自由に食べても良いということですよね？,0,21,
-4,アニェーゼ,31000101,んぐんぐ……やはり美味しいですね。,900310010,12,ef_com_00100_002_000_00,
-5,アニェーゼ,31000101,こんなの食べたら、<br>この生活も悪くないなって思っちまいます。,0,12,
+1,Agnese,31000101,Th-This is...!,900310004,15,ef_com_00100_002_001_00,
+2,Agnese,31000101,Could this be the pie Orsola Aquinas<br>baked yesterday...?!,0,10,
+3,Agnese,31000101,"...The fact that it's sitting here means<br>I can eat it freely, right?",0,21,
+4,Agnese,31000101,Munch munch... It really is delicious.,900310010,12,ef_com_00100_002_000_00,
+5,Agnese,31000101,Eating something like this makes me think<br>this life isn't so bad after all.,0,12,
 
 
 

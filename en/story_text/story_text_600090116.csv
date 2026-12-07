@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター16：飛行機　オルソラ＝アクィナス　　,
 #,,,ロールキャベツ,
-1,オルソラ,28000101,さて、皆様がお戻りになる前に<br>夕食を作るのでございますよ。,900280003,12,
-2,オルソラ,28000101,これだけたくさんの方に食べて頂けるとなると<br>気合いが入るのでございます！,900280002,10,
-3,オルソラ,28000101,今日のメニューは<br>ロールキャベツというものにしてみました。,0,11,
-4,オルソラ,28000101,洋風に作っても美味しいと教えて頂いたので<br>試しに作ってみたのでございます。,0,10,
-5,オルソラ,28000101,……そろそろお戻りになる時間でございますね。,0,20,
-6,オルソラ,28000101,ふふっ。皆様に喜んで頂けると良いのでございますが。,900280002,12,ef_com_00100_002_000_00,
+1,Orsola,28000101,"Now then, before everyone returns,<br>I shall prepare dinner.",900280003,12,
+2,Orsola,28000101,"With this many people to feed,<br>I'm truly motivated!",900280002,10,
+3,Orsola,28000101,Today's menu is something called<br>stuffed cabbage rolls.,0,11,
+4,Orsola,28000101,"I was told they taste delicious even in Western style,<br>so I decided to give them a try.",0,10,
+5,Orsola,28000101,...It's about time for everyone to return.,0,20,
+6,Orsola,28000101,Hehe. I do hope everyone enjoys them.,900280002,12,ef_com_00100_002_000_00,
 
 
 

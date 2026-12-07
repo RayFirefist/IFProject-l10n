@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,アニェーゼ,31000101,今日も忘れずに来るなんて、偉いですね。<br>私から第５問。準備は良いですか？,900310001,10,
-2,アニェーゼ,31000101,『法の書』の件で日本に逃げたオルソラの捜索で<br>私が率いた部隊は何人体制だったか覚えてやがりますか？,900310002,12,
-3,アニェーゼ,31000101,正解は「二五〇人体制」です。<br>まぁ人海戦術ってのが専売特許だったんでね。,900310005,10,
+1,Agnese,31000101,"Coming without fail today, how admirable.<br>Question five from me. Are you ready?",900310001,10,
+2,Agnese,31000101,"Do you remember how many troops I led when searching for Orsola, who fled to Japan over the Book of the Law?",900310002,12,
+3,Agnese,31000101,"The answer is ""250 troops."" Well, numbers were our specialty.",900310005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

@@ -1,14 +1,14 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,フレンダ,19000101,やっぱりやだー！　めんどくさぁーい！,900190015,13,ef_com_00100_002_005_00,
-2,麦野 沈利,11000101,はぁ？　ちゃんと説明してあったのに<br>後から文句ばっかり言うんじゃないわよ。,900110024,13,ef_com_00100_002_005_00,
-3,フレンダ,19000101,うっ……だってぇ！,900190027,14,,
-4,麦野 沈利,11000101,大体、面倒だから報酬が高いんだって、<br>それくらい考えたらわかるでしょ。,900110018,10,
-5,麦野 沈利,11000101,まぁ、やりたくないっていうならフレンダ抜きで<br>滝壺たちと山分けするから別にいいけどね。,0,11,
-6,フレンダ,19000101,えっ！？,900190030,15,ef_com_00100_002_003_00,
-7,麦野 沈利,11000101,フレンダがいなければ一人当たり……<br>へえ結構いい金額になるわね。,900110004,12,ef_com_00100_002_000_00,
-8,フレンダ,19000101,待って待って！　やらないとは言ってないじゃない！<br>やるわよ、やればいいんでしょ～！,900190022,14,ef_com_00100_002_003_00,
+1,Frenda,19000101,I still don't wanna! It's such a pain!,900190015,13,ef_com_00100_002_005_00,
+2,Mugino Shizuri,11000101,"Huh? It was all explained properly,<br>so don't go complaining afterward.",900110024,13,ef_com_00100_002_005_00,
+3,Frenda,19000101,Ugh... but still!,900190027,14,,
+4,Mugino Shizuri,11000101,"The pay's high because it's a pain,<br>you'd get that if you thought about it.",900110018,10,
+5,Mugino Shizuri,11000101,"Well, if you really don't want to, we'll just split it without you,<br>so it's fine by me.",0,11,
+6,Frenda,19000101,What?!,900190030,15,ef_com_00100_002_003_00,
+7,Mugino Shizuri,11000101,"Without Frenda, per person...<br>Hey, that's a pretty good amount.",900110004,12,ef_com_00100_002_000_00,
+8,Frenda,19000101,"Wait, wait! I never said I wouldn't do it!<br>I'll do it, fine, I'll do it!",900190022,14,ef_com_00100_002_003_00,
 
 
 

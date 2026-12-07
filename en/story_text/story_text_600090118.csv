@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,オルソラ,28000101,今日は街でこんなにたくさんのお菓子を<br>頂いてしまったのでございます。,900280002,20,,
-2,オルソラ,28000101,<ruby=わたくし>私</ruby>はただ、道をお教えしたり<br>ほんの少し捜し物のお手伝いをしただけですのに。,0,20,
-3,オルソラ,28000101,この街の皆様は本当に親切でございますね。,900280010,11,
-4,オルソラ,28000101,せっかくですので有難く頂いて、<br>寮の皆様にもお裾分けするのでございますよ。,0,20,
-5,オルソラ,28000101,それにしても、どれも可愛らしいお菓子でございますね。,0,20,
-6,オルソラ,28000101,ふふっ。特に甘い物が大好きな<br>アンジェレネさんが喜びそうでございます。,900280002,10,ef_com_00100_002_000_00,
+1,Orsola,28000101,Today I received so many sweets in town.,900280002,20,,
+2,Orsola,28000101,I merely pointed the way and helped a little with their search.,0,20,
+3,Orsola,28000101,Everyone in this city is truly kind.,900280010,11,
+4,Orsola,28000101,"Since they were so generous, I'll gladly accept and share them with the dorm.",0,20,
+5,Orsola,28000101,"Still, all of these sweets are so adorable.",0,20,
+6,Orsola,28000101,"Hehe. Especially Angelené, who loves sweets, will be delighted.",900280002,10,ef_com_00100_002_000_00,
 
 
 

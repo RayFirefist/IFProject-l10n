@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2024年バレンタインデー記念メッセージ,
 #,,,レッサー,,,,
 #,,,#【特殊ピンク背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,レッサー,80000101,バレンタイン！　と聞いてあなたの頭に浮かんだのは<br>このレッサーだった事でしょう！,900800001,10,
-3,レッサー,80000101,安心してください、ちゃんと用意してますよ。<br>それじゃあ、イギリスのために一緒に頑張りましょう！,900800002,12,
+1,,,Thanks for logging in!<br>What's today's message...?,
+2,Lessar,80000101,"Valentine's! When you hear that, I bet Lessar is the one who comes to mind!",900800001,10,
+3,Lessar,80000101,"Don't worry, I've got it all ready.<br>Now then, let's do our best together for England!",900800002,12,
 #,,,#END,
 
 

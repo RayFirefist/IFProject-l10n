@@ -3,13 +3,13 @@
 #,,,上条 当麻,,,,
 #,,,#【1月1日　5:00　～　1月2日　4:59】,
 #,,,#【神社の参道／昼】,
-1,上条 当麻,1001101,おっ。来たな！　今日から１０日間、毎日、<br>１日１回、おみくじが引けるんだ。,1,10,
-2,上条 当麻,1001101,待ってるやつも毎日違うから<br>欠かさずに来てくれよな。,1,10,
-3,上条 当麻,1001101,おみくじ結果によって、貰えるものが違うらしい。<br>それじゃ、早速！……良い結果になりますように！！,1,12,
+1,Kamijou Touma,1001101,"Oh, you're here! For the next ten days, you can draw a fortune slip once a day.",1,10,
+2,Kamijou Touma,1001101,"The person waiting for you changes each day, so don't miss a single one.",1,10,
+3,Kamijou Touma,1001101,"It seems what you get depends on your fortune. Well then, let's get started!... I hope it's a good one!!",1,12,
 #,,,#【おみくじ結果：大大吉の場合】,
-8,上条 当麻,1001101,おぉーー！　おめでとう！　大大吉だぜ！<br>幸先いいな！最高の一年、過ごそうぜ！,1,12,
+8,Kamijou Touma,1001101,Whoa! Congratulations! It's a Great Great Fortune! What a great start! Let's make this the best year ever!,1,12,
 #,,,#【結果に拘わらず共通の締め】,
-9,上条 当麻,1001101,さてと。それじゃあ明日も忘れずに来てくれよ。<br>食いしん坊のシスターがきっと待ってるぜ。,1,12,
+9,Kamijou Touma,1001101,Alright then. Make sure to come back tomorrow too. A certain gluttonous sister will surely be waiting.,1,12,
 #,,,#END,
 
 

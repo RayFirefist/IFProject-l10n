@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,五和,30000301,今日も忘れずに来てくれてありがとうございます。<br>私から第９問目を出させて頂きますね。,900300001,10,
-2,五和,30000301,上条さんのお部屋で私がお味噌汁を作った時、<br>ある方に匂いだけで気づかれた隠し味は何でしょう？,900300002,12,
-3,五和,30000301,正解は粉末状に削った「乾燥ホタテ」です。<br>お母さんにも看破されたことはなかったのになぁ……。,900300005,10,
+1,Itsuwa,30000301,"Thank you for coming again today, just as promised.<br>Now, I'll give you question number nine.",900300001,10,
+2,Itsuwa,30000301,"When I made miso soup in Kamijou-san's room,<br>what was the secret ingredient that someone noticed just by the smell?",900300002,12,
+3,Itsuwa,30000301,"The answer is powdered ""dried scallop.""<br>Even my mother never saw through it... hmm.",900300005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

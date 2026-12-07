@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: 2st Anniversaryリレーメッセージ,
 #,,,僧正,,,,
 #,,,#【青背景】,
-1,僧正,106000101,うっほほーい！<br>あと６日で、２周年当日らしいのう。,1,10,
-2,僧正,106000101,儂らにとってみれば、小事なれど<br>衆生には感謝せんとなあ。,1,12,
-3,僧正,106000101,ほれ、明日の挨拶も期待すると良いぞ。,1,10,
-4,,,本日の２周年御礼メッセージをくれるのは……,
+1,High Priest,106000101,"Whoo-hoo!<br>In six days, it'll be the second anniversary.",1,10,
+2,High Priest,106000101,"To us, it's a small matter, but<br>we must thank the masses.",1,12,
+3,High Priest,106000101,"Now then, look forward to tomorrow's greeting.",1,10,
+4,,,Today's second anniversary thank-you message comes from...,
 #,,,#END,
 
 

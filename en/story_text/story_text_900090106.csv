@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2022年ホワイトデー記念メッセージ,
 #,,,トール,,,,
 #,,,#【特殊青背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,トール,99000101,あんまり馴れ合いっぽいことはなぁ……と思ったけど<br>お前相手ならまあ、いいか。,900990001,10,
-3,トール,99000101,やるよ、これ。ハッピーホワイトデーってやつだ。<br>いつも俺のやんちゃに付き合ってくれてありがとな。,900990002,12,
+1,,,Thanks for logging in!<br>Today's message is...?,
+2,Thor,99000101,"I didn't think I'd be the type for this sort of thing...<br>But if it's you, I guess it's fine.",900990001,10,
+3,Thor,99000101,"Here, take this. It's a Happy White Day thing.<br>Thanks for always putting up with my antics.",900990002,12,
 #,,,#END,
 
 

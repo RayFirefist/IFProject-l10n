@@ -2,11 +2,11 @@
 #,,,ストーリーイベント: 2st Anniversaryリレーメッセージ,
 #,,,浜面 仕上,,,,
 #,,,#【青背景】,
-1,浜面 仕上,66000101,おおっ！　まさかの２回目登場だぜ！<br>３周年に向けて、これからも応援よろしくな！,1,10,
-2,浜面 仕上,66000101,『<ruby=スペシャルプレゼンター>次の区切りで挨拶する人</ruby>』は……詳しくは知らねぇが<br>俺はもう見た目には騙されねぇって決めてるんだ！,1,12,
-3,浜面 仕上,66000101,美人に見えて、力がゴリラ並みってこともあるしな！<br><ruby>超能力者</ruby>なんてロクなもんじゃねぇ！,1,10,
-4,,,『<ruby=スペシャルプレゼンター>次の区切りで挨拶する人</ruby>』が誰か予想しましょう！<br>正解すると、ちょっと良いものが貰えますよ。,
-5,,,さて、本日の２周年御礼メッセージと、<br>人物クイズのヒントをくれるのは……,
+1,Hamazura Shiage,66000101,"Whoa! Can't believe I'm back for a second time!<br>As we head toward the 3rd anniversary, keep cheering me on!",1,10,
+2,Hamazura Shiage,66000101,"The ""Special Presenter""... I don't know the details,<br>but I've decided not to be fooled by appearances anymore!",1,12,
+3,Hamazura Shiage,66000101,Someone can look pretty and still have gorilla-level strength!<br>Level 5s are nothing but trouble!,1,10,
+4,,,"Let's guess who the ""Special Presenter"" is!<br>Get it right, and you'll receive something nice.",
+5,,,"Now, who's going to give today's 2nd anniversary thank-you message<br>and the hints for the character quiz?",
 #,,,#END,
 
 

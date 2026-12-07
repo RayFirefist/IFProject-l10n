@@ -1,11 +1,11 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,ルチア,32000101,シスター・アンジェレネ！　どこですか！？,900320025,13,
-2,ルチア,32000101,まったく……最近勘が良いというか何というか<br>上手く逃げられてしまいましたね。,900320018,14,ef_com_00100_002_006_00,
-3,ルチア,32000101,お小言ばかり言われるのが嫌なのは<br>私だって当然分かっています。,900320015,11,
-4,ルチア,32000101,でも、あの子を正しい道に導いてやるのも私の勤め。,0,13,
-5,ルチア,32000101,一人前になるまでは<br>決して手を抜くつもりはありませんよ。,900320002,20,ef_com_00100_002_000_00,
+1,Lucia,32000101,Sister Angelene! Where are you?!,900320025,13,
+2,Lucia,32000101,"Honestly... Lately, it's like she has a sixth sense or something.<br>She managed to slip away again.",900320018,14,ef_com_00100_002_006_00,
+3,Lucia,32000101,I know perfectly well that no one likes being scolded all the time.,900320015,11,
+4,Lucia,32000101,But it's my duty to guide that girl down the right path.,0,13,
+5,Lucia,32000101,"Until she's fully grown, I have no intention of letting up.",900320002,20,ef_com_00100_002_000_00,
 
 
 

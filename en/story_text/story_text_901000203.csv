@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,システムメッセージ（初回）,,,,
 #,,,#【青背景】,
-1,僧正,106000101,ほっほっほっ。ようやく、『魔神』の儂が<br>遊べる相手と場が用意されたか。,901060002,12,
-2,僧正,106000101,あの時は、オティヌスがあのまま消滅するような<br>つまらない事であれの方向性が変わっては台無しだと、,0,11,
-3,僧正,106000101,実在する世界に介入させてもらったまでじゃが、<br>儂が普通に現れて世界が壊れてしまっては意味がない。,901060005,10,
-4,僧正,106000101,それでは始めるが、安心せい。この世界で許容可能な<br>ギリギリレベル程度しか、今は力が出せんからのう。,901060011,12,
+1,High Priest,106000101,"Hoh hoh hoh. At last, this old Magic God has a worthy opponent and stage to play with.",901060002,12,
+2,High Priest,106000101,"Back then, I intervened in the real world because I feared that if Othinus simply vanished in such a dull manner, it would ruin everything.",0,11,
+3,High Priest,106000101,"But if I were to appear normally and the world were to break, that would be meaningless.",901060005,10,
+4,High Priest,106000101,"Now then, let us begin. But rest assured, I can only exert power at the maximum level this world can tolerate.",901060011,12,
 #,,,#END,
 
 

@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,ルチア,32000101,もうこんな時間ですか……。,900320015,11,
-2,ルチア,32000101,なのに、どうしてシスター・アンジェレネは<br>未だに起きてくる様子がないのでしょうね。,0,13,ef_com_00100_002_005_00,
-3,ルチア,32000101,大体、朝が弱いというなら<br>自分でそれなりに対策をするべきです。,900320018,13,
-4,ルチア,32000101,これは、改めてお説教をする必要があるようですね。<br>その前に、まずは早く起こしにいかなければ。,0,20,
+1,Lucia,32000101,Is it already this late...?,900320015,11,
+2,Lucia,32000101,"And yet, why does Sister Angelene still show no sign of waking up?",0,13,ef_com_00100_002_005_00,
+3,Lucia,32000101,"If she's weak in the morning, she should take some measures herself.",900320018,13,
+4,Lucia,32000101,"It seems I'll need to give her a proper scolding again. But first, I must go wake her up.",0,20,
 
 
 

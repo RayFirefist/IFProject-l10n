@@ -1,11 +1,11 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:５周年記念とあるクイズ,
 #,,,一方通行,
-1,一方通行,13000201,『とあるＩＦ』が５周年だからって浮かれてる暇はねェ。<br>俺からの最終第２０問だ。油断するンじゃねェぞ。,900130028,22,,
-2,一方通行,13000201,【引率ビーチ】だとよ。……ったく、ガキ共の世話は骨が<br>折れるってもンだが、右手に何を持ってるか当ててみろ。,900130002,20,
+1,Accelerator,13000201,"No time to celebrate just because Imaginary Fest turned five.<br>This is my final question, number 20. Don't let your guard down.",900130028,22,,
+2,Accelerator,13000201,"It's a ""beach trip,"" huh. ...Man, looking after these brats is a pain,<br>but guess what I've got in my right hand.",900130002,20,
 #,,,ビーチボール<br>ゴーグル<br>缶コーヒー<br>スイカ,
-3,一方通行,13000201,正解は「缶コーヒー」。簡単だっただろ？　まァ偶には、<br>こォいうのも悪くねェがな。邪魔するなら容赦しねェぞ。,900130014,10,
-4,一方通行,13000201,今回のクイズはこれで終わりだ。礼ぐらい言ってやる。<br>これからも俺達から目を離すンじゃねェぞ。分かったな。,900130006,11,
+3,Accelerator,13000201,"The answer is ""canned coffee."" Easy, right? Well, every now and then,<br>this kind of thing isn't bad. But if you get in my way, I won't go easy on you.",900130014,10,
+4,Accelerator,13000201,That's it for this quiz. I'll at least say thanks.<br>Don't take your eyes off us from now on. Got it?,900130006,11,
 #,,,#END,
 
 

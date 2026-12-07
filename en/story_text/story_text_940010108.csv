@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,テッラ,95000101,忘れずに挑戦しに来たこと、褒めてあげましょう。<br>第８問は私から。心して考えるんですねー。,900950001,20,
-2,テッラ,95000101,私たち『神の右席』は四大天使に対応していますが、<br>私が司る『神の〇』。どの文字か答えて頂きましょう。,900950006,20,
-3,テッラ,95000101,正解はもちろん「薬」です。まだまだクイズは<br>終わっていませんから、油断しないことですねー。,900950002,11,
+1,Terra of the Left,95000101,"I'll give you credit for coming to challenge me without forgetting.<br>Question 8 is from me. Think carefully, won't you?",900950001,20,
+2,Terra of the Left,95000101,"We of the 'God's Right Seat' correspond to the four archangels,<br>but I govern the 'God's ○'. Which character is it? Answer me.",900950006,20,
+3,Terra of the Left,95000101,"The correct answer is, of course, 'Medicine.' The quiz isn't over yet, so don't let your guard down.",900950002,11,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

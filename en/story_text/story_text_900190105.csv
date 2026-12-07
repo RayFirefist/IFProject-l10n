@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2024年バレンタインデー記念メッセージ,
 #,,,ローラ,,,,
 #,,,#【特殊ピンク背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,ローラ,26000101,そこまで緊張せずともよき事よ。<br>……なに警戒したるの、その顔は？,900260001,10,
-3,ローラ,26000101,ただ、日頃の感謝を伝えんと赴いたまで。<br>特に裏も表もなきにつき、黙って受け取りけるのよ。,900260002,12,
+1,,,Thank you for logging in!<br>What's today's message...?,
+2,Laura,26000101,No need to be so tense.<br>...What are you so wary about with that face?,900260001,10,
+3,Laura,26000101,"I merely came to express my daily gratitude.<br>There's no hidden agenda, so just accept it quietly.",900260002,12,
 #,,,#END,
 
 

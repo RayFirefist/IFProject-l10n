@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,システムメッセージ（初回）,,,,
 #,,,#【青背景】,
-1,トール,99000101,待ってたぜ。<br>俺が『グレムリン』の直接戦闘担当、雷神トール。,900990001,20,
-2,トール,99000101,……と言いたいところだが、今日は初っ端から<br>『全能神トール』として相手になるぜ。,900990006,10,
-3,トール,99000101,裏切り者のオティヌスへの制裁目的で集まった<br>『グレムリン』連中程度ぶっ潰しても物足りなかったが、,900990005,12,
-4,トール,99000101,アンタは楽しませてくれよ、ベイビー。,900990002,12,
+1,Thor,99000101,"Been waiting for you.<br>I'm Thor, Gremlin's direct combat specialist.",900990001,20,
+2,Thor,99000101,"...I'd like to say that, but today, from the get-go,<br>I'll face you as the 'Almighty God Thor.'",900990006,10,
+3,Thor,99000101,"Crushing the Gremlin members who gathered to punish the traitor Othinus wouldn't have been enough, but,",900990005,12,
+4,Thor,99000101,"you better entertain me, baby.",900990002,12,
 #,,,#END,
 
 

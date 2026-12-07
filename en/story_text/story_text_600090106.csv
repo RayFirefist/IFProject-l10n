@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,ルチア,32000101,……どうやら今は、誰も使っていないようですね。,900320015,10,ef_com_00100_002_001_00,
-2,ルチア,32000101,コーヒーのシミが取れなくなってしまう前に<br>洗濯してしまいたかったので助かりました。,0,10,
-3,ルチア,32000101,それにしても学園都市製の洗濯機はすごいですね。,900320009,12,
-4,ルチア,32000101,洗い上がりはもちろん、音が静かなので夜中に<br>洗濯をしても問題ないですし、更には乾燥まで……！,0,12,
-5,ルチア,32000101,神裂火織やシェリー＝クロムウェルは手洗いを<br>推奨しているようですが、私たちにとっては有難いです。,0,11,
-6,ルチア,32000101,効率を考えるなら<br>こういうものも利用していきたいですね。,0,20,
+1,Lucia,32000101,...It seems no one is using it right now.,900320015,10,ef_com_00100_002_001_00,
+2,Lucia,32000101,"I wanted to wash this before the coffee stain set in, so this is a big help.",0,10,
+3,Lucia,32000101,"Still, Academy City's washing machines are amazing.",900320009,12,
+4,Lucia,32000101,"Not only do they clean well, but they're so quiet I can wash at night without issue, and they even dry...",0,12,
+5,Lucia,32000101,"Kanzaki Kaori and Sherry Cromwell seem to recommend hand-washing, but this is a godsend for us.",0,11,
+6,Lucia,32000101,"If we're thinking about efficiency, we should make use of things like this.",0,20,
 
 
 

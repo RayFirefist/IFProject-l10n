@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,闇咲 逢魔,46000101,日々の挑戦に感謝する。第９問は私から出題させて<br>もらうとしよう。果たして覚えているか？,900460014,10,
-2,闇咲 逢魔,46000101,かつて、私はとある魔道書の知識を得るため、<br><ruby>禁書目録</ruby>を攫ったことがあるのだが、その魔道書とは？,900460006,10,
-3,闇咲 逢魔,46000101,正解は「抱朴子」だな。挫折ばかりの人生だが、<br><ruby>禁書目録</ruby>やあの少年のお陰で諦めずに済んだよ。,900460002,11,
+1,Ōma Yamisaki,46000101,"I give thanks for the challenges of each day. Let me pose the ninth question. Do you remember, I wonder?",900460014,10,
+2,Ōma Yamisaki,46000101,"Once, to gain knowledge of a certain grimoire, I kidnapped the Index. What was that grimoire?",900460006,10,
+3,Ōma Yamisaki,46000101,"The answer is ""Baopuzi."" My life has been full of setbacks, but thanks to the Index and that boy, I didn't give up.",900460002,11,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

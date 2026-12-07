@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター10：駅周辺　五和　　,
 #,,,お泊まりセット,
-1,五和,30000101,今日は上条さんに用があって<br>ここまで来たわけですが……,900300006,10,
-2,五和,30000101,天草式のみんなに『必要だから持って行け』<br>って渡された鞄が、妙に重いような……,0,14,ef_com_00100_002_002_00,
-3,五和,30000101,……やることもありませんし、<br>少し中身を確認して――。,0,11,
-4,五和,30000101,ええと……タオルに歯磨きセットに寝間着。<br>それとこれは替えの下着……？,900300030,15,ef_com_00100_002_002_00,
-5,五和,30000101,ってこれ、<br>もしかしてお泊まりセットなんじゃ……！？,900300011,90,
-6,五和,30000101,ちょっと用があるだけだって言っただけなのに、<br>みんなこれをどうしろって言うんですかーっ！？,900300017,90,ef_com_00100_002_003_00,
+1,Itsuwa,30000101,"I came all the way here today because I had business with Kamijou-san, but...",900300006,10,
+2,Itsuwa,30000101,The bag everyone in Amakusa told me to bring because it was necessary feels oddly heavy...,0,14,ef_com_00100_002_002_00,
+3,Itsuwa,30000101,"...I don't have anything else to do, so let me just check what's inside--.",0,11,
+4,Itsuwa,30000101,"Let's see... a towel, a toothbrush set, and pajamas. And these are a change of underwear...?",900300030,15,ef_com_00100_002_002_00,
+5,Itsuwa,30000101,"Wait, could this be an overnight stay set...!?",900300011,90,
+6,Itsuwa,30000101,"I only said I had a little business, so what are you all expecting me to do with this!?",900300017,90,ef_com_00100_002_003_00,
 
 
 

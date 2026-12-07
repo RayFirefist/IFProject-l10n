@@ -1,13 +1,13 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター08：公園　ステイル＝マグヌス　　,
 #,,,鬼ごっこ,
-1,ステイル,24000101,まったくあの人は……<br>僕にはゆっくり煙草を吸う権利もないのかい……！？,900240018,16,ef_com_00100_002_006_00,
-2,ステイル,24000101,毎回毎回人が吸っている姿を見る度<br>しつこく追いかけるのをいいかげんに――。,0,14,
-3,ステイル,24000101,くそっ、目が合った……！,900240016,15,ef_com_00100_002_003_00,
-4,ステイル,24000101,どうして撒いても撒いても<br>きっちり僕の場所を感知して来るんだ？,900240015,13,
-5,ステイル,24000101,……さては、僕のことが<br>気になってたまらないんだね。,0,11,ef_com_00100_002_001_00,
-6,ステイル,24000101,なんておかしな冗談を言ってる場合じゃなかった……。,900240002,10,
-7,ステイル,24000101,さっさと逃げ切らないと、<br>また無駄に長くて正しいお説教をくらうハメになる……。,900240015,14,ef_com_00100_002_003_00,
+1,Stiyl,24000101,"Honestly, that woman...<br>Am I not even allowed to enjoy a quiet smoke...!?",900240018,16,ef_com_00100_002_006_00,
+2,Stiyl,24000101,"Every single time she sees me lighting up,<br>she hounds me relentlessly. I wish she'd give it a rest—.",0,14,
+3,Stiyl,24000101,"Damn, she caught my eye...!",900240016,15,ef_com_00100_002_003_00,
+4,Stiyl,24000101,"No matter how many times I shake her off,<br>how does she always pinpoint my exact location?",900240015,13,
+5,Stiyl,24000101,...I bet she's just dying to know what I'm up to.,0,11,ef_com_00100_002_001_00,
+6,Stiyl,24000101,This is no time for silly jokes....,900240002,10,
+7,Stiyl,24000101,"If I don't make a clean getaway,<br>I'll be stuck listening to another one of her long, righteous lectures...",900240015,14,ef_com_00100_002_003_00,
 
 
 

@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,ステイル,24000101,やぁ、調子はどうだい？<br>第３問目は僕に関することを聞いてみようかな。,900240001,10,
-2,ステイル,24000101,僕が『<ruby>魔女狩りの王</ruby>』などの魔術を扱うとき、<br>使っているカードは何のカードか、覚えているかい？,900240002,12,
-3,ステイル,24000101,正解は「ルーン」。まさか間違えてはいないよね？<br>明日も来るのを忘れないようにね。,900240005,10,
+1,Stiyl,24000101,"Hey, how's it going?<br>For question three, let's ask something about me.",900240001,10,
+2,Stiyl,24000101,"When I use magic like the 'King of Witch Hunts,'<br>do you remember what kind of cards I use?",900240002,12,
+3,Stiyl,24000101,"The answer is 'runes.' You didn't get it wrong, did you?<br>Don't forget to come again tomorrow.",900240005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

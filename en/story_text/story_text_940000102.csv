@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,御坂 美琴,4000202,あ、来た来た。今日も来てくれてありがとう。<br>まだ始まったばっかりだし、私から第２問、いくわよ。,900040001,10,
-2,御坂 美琴,4000202,私が自販機を蹴るきっかけになったある出来事のとき、<br>飲み込まれちゃったお金……いくらだか知ってる？,900040002,12,
-3,御坂 美琴,4000202,正解は「一万円札」よ。<br>思えばあの時に、初めてあの人と出会ったのよね。,900040005,10,
+1,Misaka Mikoto,4000202,"Oh, there you are. Thanks for coming today too.<br>We're just getting started, so here's question two from me.",900040001,10,
+2,Misaka Mikoto,4000202,"When I kicked that vending machine, there was an incident that started it all...<br>Do you know how much money got swallowed up?",900040002,12,
+3,Misaka Mikoto,4000202,"The answer is a ""10,000 yen bill.""<br>Thinking back, that was the first time I met that person.",900040005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

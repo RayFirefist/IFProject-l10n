@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:とある２０周年記念とあるクイズ,
 #,,,オティヌス,,,,
-1,オティヌス,45000101,２０周年……。まぁ長く続くのは良い事だな。<br>第６問は私が出題しよう。よく考えて答えてくれ。,900450009,12,
-2,オティヌス,45000101,【神懸かりアイドル】の私だ。様になっているだろう？<br>ステージに立つ私が手にしていたものは何だったかな？,900450029,10,
+1,Othinus,45000101,"20 years... Well, it's good that things last long.<br>I'll pose the sixth question. Think carefully and answer.",900450009,12,
+2,Othinus,45000101,"It's me, the ""God-Possessed Idol."" I look the part, don't I?<br>What was it that I held in my hands when I stood on stage?",900450029,10,
 #,,,マイク<br>ギター<br>ベース<br>ショルダーキーボード,
-3,オティヌス,45000101,正解は「ギター」だな。しかも特注というやつだ。<br>クイズはまだ始まったばかりだ。油断するなよ。,900450002,11,
+3,Othinus,45000101,"The answer is ""guitar."" And a custom-made one at that.<br>The quiz has only just begun. Don't let your guard down.",900450002,11,
 #,,,#END,
 
 

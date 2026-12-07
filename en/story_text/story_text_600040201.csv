@@ -1,13 +1,13 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター01：駅周辺　初春 飾利　　,
 #,,,寝不足の初春,
-1,初春 飾利,36000101,あふ……ふ……ふわぁあああ。……はっ。,900360015,15,ef_com_00100_002_001_00,
-2,初春 飾利,36000101,し、しまった……つい、凄い大あくびしちゃいました。<br>だ、誰にも見られてないですよね……。,900360027,14,ef_com_00100_002_003_00,
-3,初春 飾利,36000101,昨日……<ruby>風紀委員</ruby>の持ち帰り仕事が終わらず、<br>夜更かししたらこの体たらくです。ふわぁ。,0,11,ef_com_00100_002_006_00,
-4,初春 飾利,36000101,……でも、寝不足くらいでめげてたらダメですね。<br>気合、入れなおさなきゃです。,0,20,
-5,初春 飾利,36000101,この街には、私なんかよりもっと頑張ってる人が<br>たくさん、たくさんいるんですから。,900360005,11,ef_com_00100_002_001_00,
-6,初春 飾利,36000101,その人達を助けるためにも、私にできる事は<br>いくらでもあるはず……寝不足なんて些細な事です！,0,10,
-7,初春 飾利,36000101,よし、佐天さんに教わった『眠気覚まし用酸っぱすぎる<br>レモンジュース』でも作って、眠気を吹き飛ばします！,0,20,ef_com_00100_002_007_00,
+1,Uiharu Kazari,36000101,Ah... ha... haaah. ...Huh?,900360015,15,ef_com_00100_002_001_00,
+2,Uiharu Kazari,36000101,O-oh no... I just yawned really big.<br>D-did anyone see me...?,900360027,14,ef_com_00100_002_003_00,
+3,Uiharu Kazari,36000101,"Yesterday... I couldn't finish my Judgment paperwork,<br>and I stayed up late, so now I'm like this. Haaah.",0,11,ef_com_00100_002_006_00,
+4,Uiharu Kazari,36000101,...But I can't let a little lack of sleep get me down.<br>I need to get my head back in the game.,0,20,
+5,Uiharu Kazari,36000101,There are so many people in this city working harder than me.,900360005,11,ef_com_00100_002_001_00,
+6,Uiharu Kazari,36000101,"To help them, there's plenty I can do...<br>Being sleepy is nothing!",0,10,
+7,Uiharu Kazari,36000101,"Okay, I'll make that 'super sour lemon juice for waking up'<br>that Saten-san taught me and blast this drowsiness away!",0,20,ef_com_00100_002_007_00,
 
 
 

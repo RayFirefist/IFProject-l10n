@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: 2024年バレンタインデー記念メッセージ,
 #,,,オティヌス,,,,
 #,,,#【特殊ピンク背景】,
-1,,,ログインありがとうございます！<br>本日のメッセージは……？,
-2,オティヌス,45000101,バレンタイン……だと？<br>そんなイベントをいちいち気にしていられるか。,900450001,10,
-3,オティヌス,45000101,とはいえ、まぁせっかくだ。<br>ここにあるやつをくれてやるからありがたく貰っておけ。,900450002,12,
+1,,,Thank you for logging in!<br>What's today's message...?,
+2,Othinus,45000101,Valentine's...?<br>Do you think I have time to care about such events?,900450001,10,
+3,Othinus,45000101,"Still, well, since it's a special occasion.<br>I'll give you what's here, so be grateful and take it.",900450002,12,
 #,,,#END,
 
 

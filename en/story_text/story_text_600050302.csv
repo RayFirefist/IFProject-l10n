@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,チャプター02：病院　ラストオーダー　　,
 #,,,伝えたいこと,
-1,打ち止め,22000101,よく眠ってる。って、ミサカはミサカは寝息をたてる<br>あなたを見ながら小さくため息をついてみたり。,900220001,11,
-2,打ち止め,22000101,やっぱり寝ている顔は素直な表情になるんだね。<br>って、ミサカはミサカは改めて感心してみたり。,900220006,12,ef_com_00100_002_001_00,
-3,打ち止め,22000101,……ねえ。いつまでそうして眠ってるの？,900220029,14,ef_com_00100_002_006_00,
-4,打ち止め,22000101,話したいことがたくさんあるの。<br>だから早く目をあけて。,0,11,
-5,打ち止め,22000101,って、ミサカはミサカは眠っていると知りつつ<br>そっと耳元でお願いしてみたり。,900220006,12,
+1,Last Order,22000101,He's sleeping soundly. Misaka sighs softly as she watches you breathe in your sleep.,900220001,11,
+2,Last Order,22000101,I guess people look honest when they're asleep. Misaka finds herself impressed anew.,900220006,12,ef_com_00100_002_001_00,
+3,Last Order,22000101,...Hey. How long are you going to keep sleeping?,900220029,14,ef_com_00100_002_006_00,
+4,Last Order,22000101,I have so much I want to talk about. So open your eyes soon.,0,11,
+5,Last Order,22000101,"Misaka whispers her request in your ear, even though she knows you can't hear her.",900220006,12,
 
 

@@ -2,11 +2,11 @@
 #,,,ストーリーイベント: 2st Anniversaryリレーメッセージ,
 #,,,オルソラ,,,,
 #,,,#【青背景】,
-1,オルソラ,28000101,まぁまぁ、２周年。<br>なんとおめでたいことでございますよ。,1,10,
-2,オルソラ,28000101,せっかくなので皆さんでお祝いでも……と思ったのですが<br>……『<ruby=スペシャルプレゼンター>次の区切りで挨拶する人</ruby>』のヒント？,1,12,
-3,オルソラ,28000101,そうですね……いつもお料理を食べている姿が幸せそうで<br>見ていると、こちらも幸せなのでございますよ。,1,10,
-4,,,『<ruby=スペシャルプレゼンター>次の区切りで挨拶する人</ruby>』が誰か予想しましょう！<br>正解すると、ちょっと良いものが貰えますよ。,
-5,,,さて、本日の２周年御礼メッセージと、<br>人物クイズのヒントをくれるのは……,
+1,Orsola,28000101,"Well, well, the second anniversary.<br>What a wonderful occasion this is.",1,10,
+2,Orsola,28000101,"Since it's a special day, I thought we could all celebrate...<br>...A hint about the 'Special Presenter' who'll speak at the next milestone?",1,12,
+3,Orsola,28000101,Let me see... The way you always look so happy when eating<br>makes me happy just watching you.,1,10,
+4,,,"Let's guess who the 'Special Presenter' for the next milestone is!<br>If you get it right, you'll receive something nice.",
+5,,,"Now, who will give today's second anniversary thank-you message<br>and the hint for the character quiz...",
 #,,,#END,
 
 

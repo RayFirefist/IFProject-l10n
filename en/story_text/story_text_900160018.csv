@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,ステイル,,,,
 #,,,#【青背景】,
-1,ステイル,24000101,早くも４周年。君たちの応援に感謝するよ。<br>喜ばしい反面、身が引き締まる思いだけどね。,900160117_001,12,
-2,ステイル,24000101,それじゃあ僕からの『伝言』も頼んだよ。<br>僕の分だけ届けるのを忘れるなんてことがないようにね。,900160117_004,10,
-3,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-4,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Stiyl,24000101,"It's already been four years. Thank you for your support.<br>While it's a joy, it also makes me feel more determined.",900160117_001,12,
+2,Stiyl,24000101,"Now then, I'll leave my 'message' to you as well.<br>Make sure you don't forget to deliver mine.",900160117_004,10,
+3,,,"If you received a 'message' for today's greeter the day before,<br>the number of presents you receive will change.",
+4,,,"So, who will appear in today's fourth anniversary thank-you message...?",
 #,,,#END,
 
 

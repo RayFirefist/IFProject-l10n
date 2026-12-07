@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター07：公園　ステイル＝マグヌス　　,
 #,,,屋台料理,
-1,ステイル,24000101,ん？　あっちに見えるのは、<br>以前あの子が食べていた屋台の店か。,900240009,15,ef_com_00100_002_001_00,
-2,ステイル,24000101,学園都市ではああいうのが流行っているのかな。,0,10,
-3,ステイル,24000101,僕の好みではないけど、丁度昼時ではあるし、<br>試しに１つ頂いてみようか。,900240005,11,
-4,ステイル,24000101,あの子も随分美味しそうに食べていたことだしね。,0,12,
+1,Stiyl,24000101,Hm? That stall over there—<br>isn't it the one that girl was eating at before?,900240009,15,ef_com_00100_002_001_00,
+2,Stiyl,24000101,I wonder if that sort of thing is popular in Academy City.,0,10,
+3,Stiyl,24000101,"It's not to my taste, but it is around lunchtime,<br>so let's give one a try.",900240005,11,
+4,Stiyl,24000101,She certainly seemed to be enjoying hers.,0,12,
 
 
 

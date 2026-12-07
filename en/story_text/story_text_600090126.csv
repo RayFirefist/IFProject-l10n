@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,アニェーゼ,31000101,ちゃんと全て把握できたんでしょうね？,900310021,13,,
-2,ルチア,32000101,トマトに玉ねぎ、じゃがいもにセロリにでしたよね。<br>全て覚えましたので問題ありません。,900320004,20,
-3,アニェーゼ,31000101,これを手に入れなければ今夜オルソラの<br>ミネストローネにありつけなくなっちまうんですよ。,900310025,10,
-4,アニェーゼ,31000101,そこんとこ、分かってるんでしょうね？,0,13,
-5,ルチア,32000101,勿論です。それでは早急に購入して参ります。,900320002,12,
-6,アニェーゼ,31000101,最優先するべき重大な任務なんです。<br>シスター・ルチア、頼みましたよ！,900310003,20,
+1,Agnese,31000101,"You've got all of that straight, right?",900310021,13,,
+2,Lucia,32000101,"Tomatoes, onions, potatoes, and celery, right?<br>I've memorized everything, so there's no problem.",900320004,20,
+3,Agnese,31000101,"If we don't get these, we won't be having Orsola's minestrone tonight.",900310025,10,
+4,Agnese,31000101,"You understand that, right?",0,13,
+5,Lucia,32000101,Of course. I'll go purchase them right away.,900320002,12,
+6,Agnese,31000101,"This is a top-priority mission.<br>Sister Lucia, I'm counting on you!",900310003,20,
 
 
 

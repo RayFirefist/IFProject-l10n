@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,ストーリーイベント:とある２０周年記念とあるクイズ,
 #,,,打ち止め,,,,
-1,打ち止め,22000101,２０周年ってすごいね！　ってミサカはミサカは<br>驚きを口にしつつ、第５問目を出題してみたり！,900220009,21,
-2,打ち止め,22000101,【初詣参拝】のミサカが手に持っていた食べ物は、<br>お団子と、りんご飴と、あとは何だったでしょうか？,900220008,10,
+1,Last Order,22000101,"Twenty years is amazing! Misaka says so while expressing her surprise, and then she goes and asks the fifth question!",900220009,21,
+2,Last Order,22000101,"What food was Misaka holding during her New Year's shrine visit? It was dango, candied apples, and what else?",900220008,10,
 #,,,チョコバナナ<br>どら焼き<br>お好み焼き<br>たこ焼き,
-3,打ち止め,22000101,正解は「どら焼き」。この後も頑張ってね！<br>ってミサカはミサカは正解発表をしつつ応援してみたり！,900220002,12,
+3,Last Order,22000101,"The correct answer is ""dorayaki."" Keep it up from here on out! Misaka says so while announcing the answer and cheering you on!",900220002,12,
 #,,,#END,
 
 

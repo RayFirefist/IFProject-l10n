@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,ルチア,32000101,また、リビングでうたた寝を……。,900320015,16,ef_com_00100_002_001_00,
-2,ルチア,32000101,シスター・アンジェレネ、起きてください！<br>眠るのであれば寝室へ行って眠りなさい。,0,10,
-3,ルチア,32000101,シスター・アンジェレネ……！,0,10,
-4,ルチア,32000101,……全く起きる素振りがありませんね。,900320018,11,ef_com_00100_002_006_00,
-5,ルチア,32000101,まぁこのまま寝かせておいても、今日は気候も良いですし<br>風邪をひくということはないでしょう。,0,20,
-6,ルチア,32000101,毛布を取ってきてあげます。<br>でもシスター・アンジェレネ、今回だけですよ。,900320015,10,
+1,Lucia,32000101,Falling asleep in the living room again...?,900320015,16,ef_com_00100_002_001_00,
+2,Lucia,32000101,"Sister Angelelene, wake up!<br>If you want to sleep, go to the bedroom.",0,10,
+3,Lucia,32000101,Sister Angelelene...!,0,10,
+4,Lucia,32000101,...No sign of waking up at all.,900320018,11,ef_com_00100_002_006_00,
+5,Lucia,32000101,"Well, even if I leave her sleeping, the weather is nice today,<br>so she won't catch a cold.",0,20,
+6,Lucia,32000101,"I'll get a blanket for you.<br>But Sister Angelelene, this is the only time.",900320015,10,
 
 
 

@@ -1,12 +1,12 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,
 #,
-1,アニェーゼ,31000101,今日は随分と静かですね。,900310004,10,
-2,アニェーゼ,31000101,ああ、なるほど。<br>全員何らかの用で外出中ですか。,0,21,
-3,アニェーゼ,31000101,たまにはこうして、<br>一人静かに過ごすってのも良いじゃないですか。,0,11,
-4,アニェーゼ,31000101,……と、思いましたが、慣れって怖いですね。,900310024,21,
-5,アニェーゼ,31000101,賑やかな空気に慣れすぎて、逆に静かな方に<br>違和感を覚えるようになっちまったみたいです。,0,11,
-6,アニェーゼ,31000101,まったく……迷惑な話ですよ。,900310018,12,
+1,Agnese,31000101,"It's quite quiet today, isn't it?",900310004,10,
+2,Agnese,31000101,"Ah, I see.<br>Everyone's out on some errand or another.",0,21,
+3,Agnese,31000101,It's not bad to spend some time alone in peace like this once in a while.,0,11,
+4,Agnese,31000101,"...Or so I thought, but habits are scary.",900310024,21,
+5,Agnese,31000101,I've gotten so used to the lively atmosphere that the quiet now feels strange.,0,11,
+6,Agnese,31000101,Honestly... what a nuisance.,900310018,12,
 
 
 

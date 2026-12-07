@@ -2,9 +2,9 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,一方通行,,,,
 #,,,#【青背景】,
-1,,,本日のホワイトデー記念メッセージをくれるのは……。,
-2,一方通行,13000201,……あァ！？　ホワイトデーなンぞ、知るかよ。<br>オマエは俺に何を期待してンだ？,900130030,13,
-3,一方通行,13000201,チッ……言っとくが俺からのが最後だからな。<br>これ以上、期待すンじゃねェぞ。,900130013,12,
+1,,,Today's White Day commemorative message comes from...,
+2,Accelerator,13000201,Hah?! Who cares about White Day?<br>What are you expecting from me?,900130030,13,
+3,Accelerator,13000201,"Tch... I'm telling you, mine's last.<br>Don't expect any more than that.",900130013,12,
 #,,,#END,
 
 

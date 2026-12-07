@@ -1,13 +1,13 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,,,r8888,
-0,,,一方通行の誓い,0,
-1,一方通行,13001001,（天井の銃撃を受け、脳に損傷を負った俺は<br>歩行能力・言語機能・演算能力のほぼ全てを失った）,0,11,
-2,一方通行,13001001,（だが、約一万人の『<ruby=シスターズ>妹達</ruby>』が構築するミサカネット<br>ワークの補助を受ける事で力の一部を取り戻してる）,0,23,
-3,一方通行,13001001,（たとえ世界中の全てを敵に回したとしても、<br>コイツを守り抜く事が俺の――）,0,23,
-4,打ち止め,22000101,さっきから黙ってじーっとこっちを見て、<br>なにを考えてるのって、ミサカはミサカは尋ねてみる！,0,21,ef_com_00100_002_007_00,
-5,一方通行,13001001,……なンでもねェよ。,0,11,
-6,打ち止め,22000101,あー、もしかしていやらしいこと考えてたのって、<br>ミサカはミサカは……。,0,20,
-7,一方通行,13001001,黙れボケ。,0,22,
+0,,,Accelerator's Oath,0,
+1,Accelerator,13001001,"(After taking a bullet to the brain from the ceiling, I lost almost all of my walking ability, speech functions, and calculation powers.)",0,11,
+2,Accelerator,13001001,"(But with the support of the Misaka Network built by about ten thousand Sisters, I've regained some of my power.)",0,23,
+3,Accelerator,13001001,"(Even if I make an enemy of the entire world, protecting this brat is my—)",0,23,
+4,Last Order,22000101,"You've been staring at me in silence for a while now—what are you thinking about? Misaka asks, Misaka asks!",0,21,ef_com_00100_002_007_00,
+5,Accelerator,13001001,...Nothin'.,0,11,
+6,Last Order,22000101,"Ah, could it be you were thinking something dirty? Misaka, Misaka...",0,20,
+7,Accelerator,13001001,"Shut up, you idiot.",0,22,
 
 
 

@@ -2,9 +2,9 @@
 #,,,ストーリーイベント:とあるクイズ,
 #,,,キャラクター名,,,,
 #,,,#【青背景】,
-1,アックア,64000101,日々の挑戦、感謝する。<br>私からの第６問であるが……。,900640001,10,
-2,アックア,64000101,我が魔法名『Flere210』。<br>この意味を答えてもらおう。,900640002,11,
-3,アックア,64000101,正解は「その涙の理由を変える者」。<br>明日も忘れずに来ると良い。,900640005,10,
+1,Acqua of the Back,64000101,I thank you for your daily challenges.<br>This is my sixth question...,900640001,10,
+2,Acqua of the Back,64000101,My magic name is 'Flere210.'<br>Tell me what it means.,900640002,11,
+3,Acqua of the Back,64000101,"The answer is ""One who changes the reason for those tears.""<br>Be sure to come again tomorrow.",900640005,10,
 #,,,#【ユーザーへのプレゼント付与ポップアップ表示】,
 #,,,#END,
 

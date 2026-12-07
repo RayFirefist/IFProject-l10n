@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,システムメッセージ（初回）,,,,
 #,,,#【青背景】,
-1,ネフテュス,107000101,はーい、待ってたわ。<br>私が『魔神』ネフテュスよ。,901070001,10,
-2,ネフテュス,107000101,……せっかくの機会だもの。おねいさんも遊びたいし、<br>今回は傍観者の立ち位置ではなくても良いわよね？,901070005,10,
-3,ネフテュス,107000101,やっぱり後腐れのない戦いって大切よね。<br>ジメジメドロドロしたものなんて要らないわよねえ。,0,12,
-4,ネフテュス,107000101,では始めましょう……我に与えられし名はネフテュス。<br>その属性は死と葬儀。神殺しの穢れを祓う者なり。,901070006,10,
+1,Nephthys,107000101,"Hey there, I've been waiting.<br>I'm Nephthys, the Magic God.",901070001,10,
+2,Nephthys,107000101,"...Since it's a rare chance, big sis wants to play too,<br>so it's fine for me to not just be a bystander this time, right?",901070005,10,
+3,Nephthys,107000101,"After all, a fight with no lingering regrets is important.<br>We don't need anything gloomy and murky, do we?",0,12,
+4,Nephthys,107000101,Then let's begin... The name given to me is Nephthys.<br>My attribute is death and funerals. I am the one who purges the defilement of god-slaying.,901070006,10,
 #,,,#END,
 
 

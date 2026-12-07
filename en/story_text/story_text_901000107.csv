@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: ホワイトデー記念メッセージ,
 #,,,システムメッセージ（初回）,,,,
 #,,,#【青背景】,
-1,アレイスター,203000101,やあ。なかなかやるじゃないか。<br>この私を引っ張り出すとは。,902030001,10,
-2,アレイスター,203000101,こう見えても私はアレイスター＝クロウリー。<br>数ある可能性の、その一つだよ。,902030002,20,
-3,アレイスター,203000101,世界でもっとも有名な近代西洋魔術結社を内側から<br>破滅に導いた私が使っていた魔法名を聞いておくか？,902030029,20,
-4,アレイスター,203000101,Beast666。<br>……さて、楽しい時間の始まりだ。,902030011,12,
+1,Aleister,203000101,Hey. Not bad at all.<br>You managed to drag me out here.,902030001,10,
+2,Aleister,203000101,"I may not look it, but I am Aleister Crowley.<br>One of countless possibilities, that is.",902030002,20,
+3,Aleister,203000101,Want to hear the magic name I used when I brought the world's most famous modern Western magic cabal to ruin from within?,902030029,20,
+4,Aleister,203000101,"Beast666.<br>...Now then, let the fun begin.",902030011,12,
 #,,,#END,
 
 

@@ -2,10 +2,10 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,オルソラ,,,,
 #,,,#【青背景】,
-1,オルソラ,28000101,まあまあ、４周年だそうで。<br>これも皆さんの応援の賜物でございますね。,900160111_001,12,
-2,オルソラ,28000101,<ruby=わたくし>私</ruby>からの『伝言』はこちらでございます。<br>次の方にもどうぞ、よろしくお伝えくださいませ。,900160111_004,10,
-3,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-4,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Orsola,28000101,"Well, well, it seems it's the 4th anniversary.<br>This is all thanks to everyone's support.",900160111_001,12,
+2,Orsola,28000101,My 'message' to you is here.<br>Please pass it along to the next person as well.,900160111_004,10,
+3,,,"If you received a 'message' for today's greeter the day before,<br>the number of presents you get will change.",
+4,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

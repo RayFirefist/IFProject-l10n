@@ -2,12 +2,12 @@
 #,,,ストーリーイベント: 4th Anniversaryリレーメッセージ,
 #,,,フレンダ,,,,
 #,,,#【青背景】,
-1,フレンダ,19000101,４周年ありがとー！　結局、日頃の応援のお陰って訳よ。<br>これからもちゃんと私たちに付いて来なさいよね！,1,12,
-2,フレンダ,19000101,え、麦野からの『伝言』？　も、もしかしてまた何か私、<br>麦野を怒らせるようなこと……って、えええっ！？,1,15,
-3,フレンダ,19000101,麦野がお礼なんて、シャケ弁に変なものでも入ってた！？<br>でもまぁ結局、私の有難みにようやく気づいたって訳よ！,1,12,
-4,フレンダ,19000101,はい、私からも次の人に『伝言』。<br>忘れずにちゃんと渡しなさいよね！,1,12,
-5,,,前日に、本日の挨拶者への『伝言』を預かっていると<br>貰えるプレゼントの数が変化します。,
-6,,,さて、本日４周年御礼メッセージに現れるのは……？,
+1,Frenda,19000101,"Thanks for 4 years! It's all thanks to your daily support, you know.<br>Keep following us from now on, got it?!",1,12,
+2,Frenda,19000101,"Huh, a 'message' from Mugino? D-don't tell me I did something to make her mad again... Wait, what?!",1,15,
+3,Frenda,19000101,"Mugino thanking me? Did she put something weird in my salmon bento?! Well, in the end, she finally realized how grateful she should be for me!",1,12,
+4,Frenda,19000101,"Okay, here's my 'message' for the next person. Don't forget to pass it on properly!",1,12,
+5,,,"If you receive a 'message' for the day's speaker the day before, the number of presents you get will change.",
+6,,,"Now, who will appear in today's 4th anniversary thank-you message...?",
 #,,,#END,
 
 

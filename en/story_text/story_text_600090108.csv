@@ -1,10 +1,10 @@
 #ID,名称,CharaID,メッセージ,ボイスID,表情差分,エモーション,
 #,スポット会話,,チャプター08：飛行機　アニェーゼ＝サンクティス　　,
 #,,,寮での共同生活,
-1,アニェーゼ,31000101,ルチアやアンジェレネだけなら<br>慣れちまってるので構わないです。,900310004,10,
-2,アニェーゼ,31000101,でもその他の奴と共同生活ってのは少々面倒ですね。,0,14,ef_com_00100_002_006_00,
-3,アニェーゼ,31000101,助けて貰った恩もありますし、<br>他に行く所もないので文句は言えませんけど。,0,10,
-4,アニェーゼ,31000101,まぁ、こうなればしょうがないでしょう。<br>毎日過ごしていればそのうち慣れるってもんです。,900310006,12,
+1,Agnese,31000101,"If it's just Lucia and Angelené,<br>I'm used to them, so it's no problem.",900310004,10,
+2,Agnese,31000101,But living together with the others is a bit of a hassle.,0,14,ef_com_00100_002_006_00,
+3,Agnese,31000101,"I owe them for saving me, and<br>I've got nowhere else to go, so I can't complain.",0,10,
+4,Agnese,31000101,"Well, if it's come to this, there's no helping it.<br>Spend every day with them, and you'll get used to it eventually.",900310006,12,
 
 
 
