@@ -1,12 +1,12 @@
 {
- "Base/Buttons/Button1/Text": "強化する",
- "Base/Buttons/Button2/Text": "キャンセル",
- "Base/InnerBase/BottomWarning/Text": "以上の素材を消費して、おまかせ強化を行います。よろしいですか？",
- "Base/InnerBase/CautionText": "現在の条件では、強化できません。",
+ "Base/Buttons/Button1/Text": "Power Up",
+ "Base/Buttons/Button2/Text": "Cancel",
+ "Base/InnerBase/BottomWarning/Text": "Auto Power Up will consume the above materials. Is that OK?",
+ "Base/InnerBase/CautionText": "Can't power up under the current conditions.",
  "Base/Title/DecorationText": "- CUSTOM REINFORCEMENT -",
- "Base/Title/TitleText": "おまかせ強化",
- "Base/Top/CheckBoxLatentAbility/Label": "潜在能力強化",
- "Base/Top/CheckBoxRank/Label": "ランク強化",
- "Base/Top/CheckBoxSkill/Label": "スキル強化",
- "Base/Top/CheckBoxStatus/Label": "グレード強化"
+ "Base/Title/TitleText": "Auto Power Up",
+ "Base/Top/CheckBoxLatentAbility/Label": "Potential Boost",
+ "Base/Top/CheckBoxRank/Label": "Rank Up",
+ "Base/Top/CheckBoxSkill/Label": "Skill Enhancement",
+ "Base/Top/CheckBoxStatus/Label": "Grade Up"
 }

@@ -1,11 +1,11 @@
 {
- "Window/BtnRound/Label": "１回戦",
+ "Window/BtnRound/Label": "Round 1",
  "Window/BtnRound/Template/Viewport/Content/Item/Item Label": "Option A",
- "Window/CloseBtn/Text": "閉じる",
- "Window/Label/PlayerName": "前日までのマッチングを確認できます",
- "Window/RankingBase/InnerBase/MatchingBase/Matching/Info/MatchingCount": "第1回戦",
+ "Window/CloseBtn/Text": "Close",
+ "Window/Label/PlayerName": "You can check matchings up to the previous day",
+ "Window/RankingBase/InnerBase/MatchingBase/Matching/Info/MatchingCount": "Round 1",
  "Window/RankingBase/InnerBase/MatchingBase/Matching/Info/MatchingText": "TORNAMENT",
- "Window/RankingBase/InnerBase/MatchingBase/Matching/Text": "○回戦目 戦歴はありません",
+ "Window/RankingBase/InnerBase/MatchingBase/Matching/Text": "No battle record for round ○",
  "Window/Title/DecorationText": "- MATCHING HISTORY -",
- "Window/Title/TitleText": "マッチング履歴"
+ "Window/Title/TitleText": "Matching History"
 }

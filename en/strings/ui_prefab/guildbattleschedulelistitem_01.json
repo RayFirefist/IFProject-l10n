@@ -1,11 +1,11 @@
 {
- "Base/BattleFormatText": "バトル方式の名称１２文字",
- "Base/BossNameText": "【二つ名二つ名二つ名】\nボス名ボス名略称１２文字",
- "Base/BossNameText2/DoubleBoss": "ダブルボスバトル",
- "Base/BossNameText2/TripleBoss": "トリプルボスバトル",
- "Base/NoticeBase/ Notice": "2020/12/31 12:00 ~ 12/31 12:00まで　\n",
- "Base/Overlay/Label/Text": "未開放",
+ "Base/BattleFormatText": "Battle Mode Name 12 characters",
+ "Base/BossNameText": "[Epithet Epithet Epithet]\nBoss Name Abbrev 12 characters",
+ "Base/BossNameText2/DoubleBoss": "Double Boss Battle",
+ "Base/BossNameText2/TripleBoss": "Triple Boss Battle",
+ "Base/NoticeBase/ Notice": "2020/12/31 12:00 ~ 12/31 12:00  \n",
+ "Base/Overlay/Label/Text": "Locked",
  "Base/Overlay/Label/Text/Decoration": "-  L O C K E D  -",
- "Base/Overlay/UnlockConditionText": "開放条件キャラクターのCPランクを999にする\n開放条件キャラクターのCPランクを999にする",
- "Base/Title/Days": "1日目"
+ "Base/Overlay/UnlockConditionText": "Unlock: Raise the character's CP Rank to 999\nUnlock: Raise the character's CP Rank to 999",
+ "Base/Title/Days": "Day 1"
 }

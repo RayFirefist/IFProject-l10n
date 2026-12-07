@@ -1,14 +1,14 @@
 {
- "Base/Bottom/Text/BottomText/Text": "アイテムを受け取りました。",
- "Base/Bottom/Text/GachaBonusWarning02Text/Text": "おまけアイテムはプレゼントボックスにて受け取りください",
- "Base/Bottom/Text/GachaBonusWarningText/Text": "おまけはプレゼントボックスにて受け取りください",
- "Base/Bottom/Text/GachaUnsettledWarning/Text1/Text": " 未確定のため獲得していません",
- "Base/Bottom/Text/GachaUnsettledWarning/Text2/Text": "入手済みのものは覚醒結晶に変換されます",
- "Base/Bottom/Text/GekotaWarningText/Text": "ゲコ太石はプレゼントボックスに送られます。",
- "Base/Bottom/Text/ItemShortageWarningText/Text": "アイテムが不足しています。",
- "Base/Bottom/Text/PlayerLvMaxWarningText/Text": "獲得したプレイヤーEXPは試練コインに変換されました。",
- "Base/Bottom/Text/PresentBoxMaxWarningText/Text": "プレゼントボックスに送られたアイテムがあります。",
- "Base/InnerBase/ItemText": "アイテムの名前ｘ999",
+ "Base/Bottom/Text/BottomText/Text": "You received the item.",
+ "Base/Bottom/Text/GachaBonusWarning02Text/Text": "Bonus items can be claimed from the Present Box",
+ "Base/Bottom/Text/GachaBonusWarningText/Text": "Please collect the bonus from the Present Box",
+ "Base/Bottom/Text/GachaUnsettledWarning/Text1/Text": " Not yet confirmed, so not earned",
+ "Base/Bottom/Text/GachaUnsettledWarning/Text2/Text": "Characters you already own will be converted into Awakening Crystals",
+ "Base/Bottom/Text/GekotaWarningText/Text": "Gekota Stones will be sent to the Present Box.",
+ "Base/Bottom/Text/ItemShortageWarningText/Text": "You do not have enough items.",
+ "Base/Bottom/Text/PlayerLvMaxWarningText/Text": "The Player EXP you obtained was converted into Trial Coins.",
+ "Base/Bottom/Text/PresentBoxMaxWarningText/Text": "Some items were sent to the Present Box.",
+ "Base/InnerBase/ItemText": "Item Name x999",
  "Base/Title/DecorationText": "- RECEIVED RESULT -",
- "Base/Title/TitleText": "アイテム受け取り結果"
+ "Base/Title/TitleText": "Item Receipt Results"
 }

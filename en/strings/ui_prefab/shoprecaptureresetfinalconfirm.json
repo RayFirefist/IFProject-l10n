@@ -1,10 +1,10 @@
 {
- "Base/Buttons/CancelButton/Text": "閉じる",
- "Base/Buttons/DecideButton/Text": "リセットする",
- "Base/InnerBase/Base/ConsumeMoney/Label": "所持数",
- "Base/InnerBase/Base/GetMoney/Label": "所持数",
- "Base/InnerBase/Message": "本当に奪還コインをリセットしてもよろしいですか？\r\n全ての奪還コインは組織コインに変換されます。\r",
- "Base/Title/SubTitleText": "- EVENTCOIN EXCHANGE -",
- "Base/Title/TitleText": "リセットと交換の最終確認",
- "Base/Warning/WarningText": "所持上限です。超過した{0}枚は破棄されます。"
+ "Base/Buttons/CancelButton/Text": "Close",
+ "Base/Buttons/DecideButton/Text": "Reset",
+ "Base/InnerBase/Base/ConsumeMoney/Label": "Owned",
+ "Base/InnerBase/Base/GetMoney/Label": "Owned",
+ "Base/InnerBase/Message": "Are you sure you want to reset your Recapture Coins?\nAll Recapture Coins will be converted into Organization Coins.",
+ "Base/Title/SubTitleText": "- リセットと交換の最終確認 -",
+ "Base/Title/TitleText": "Final Confirmation of Reset and Exchange",
+ "Base/Warning/WarningText": "Possession limit reached. {0} over the limit will be discarded."
 }

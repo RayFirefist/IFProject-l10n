@@ -1,7 +1,7 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/InnerBase/Empty": "ランキングはまだ集計されていません",
- "Window/InnerBase/Text": "グループランキング",
+ "Window/Button/Text": "Close",
+ "Window/InnerBase/Empty": "Rankings have not been tallied yet",
+ "Window/InnerBase/Text": "Group Ranking",
  "Window/Title/DecorationText": "- RANKING RESULT -",
- "Window/Title/TitleText": "ランキング確認"
+ "Window/Title/TitleText": "Check Ranking"
 }

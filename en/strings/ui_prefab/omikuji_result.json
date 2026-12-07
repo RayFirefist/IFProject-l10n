@@ -34,7 +34,7 @@
  "Right/Result/01/InnerBase/Item/ItemIcon[4]/Body/PurchaseLabel/Text": "Paid",
  "Right/Result/01/InnerBase/Item/ItemIcon[4]/Body/StatusUpTicket/Grade": "g999",
  "Right/Result/01/InnerBase/Item/ItemIcon[4]/Body/StatusUpTicket/Rank": "r999",
- "Right/Result/01/InnerBase/LuckyItem": "【ラッキーアイテム】WWWWWWWWWWWW",
- "Right/Result/01/InnerBase/WarningText/Text": "ゲコ太石はプレゼントボックスに送られます。",
- "Right/Result/02/InnerBase/LuckyItem": "【ラッキーアイテム】WWWWWWWWWWWW"
+ "Right/Result/01/InnerBase/LuckyItem": "[Lucky Item] WWWWWWWWWWWW",
+ "Right/Result/01/InnerBase/WarningText/Text": "Gekota Stones will be sent to the Present Box.",
+ "Right/Result/02/InnerBase/LuckyItem": "[Lucky Item] WWWWWWWWWWWW"
 }

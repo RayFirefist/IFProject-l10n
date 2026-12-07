@@ -1,9 +1,9 @@
 {
- "Base/Bottom/Consumption/AssistLimitBreakPiece/Blue/HaveLabel": "所持数",
- "Base/Bottom/Consumption/BattleLimitBreakPiece/Red/HaveLabel": "所持数",
+ "Base/Bottom/Consumption/AssistLimitBreakPiece/Blue/HaveLabel": "Owned",
+ "Base/Bottom/Consumption/BattleLimitBreakPiece/Red/HaveLabel": "Owned",
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button2/Button2": "キャンセル",
- "Base/Message": "以下の覚醒結晶を全て分解しますか？",
- "Base/Title/SubTtileText": "- CONFIRMATION -",
- "Base/Title/TitleText": "まとめて分解確認"
+ "Base/Buttons/Button2/Button2": "Cancel",
+ "Base/Message": "Dismantle all of the following Awakening Crystals?",
+ "Base/Title/SubTtileText": "- まとめて分解確認 -",
+ "Base/Title/TitleText": "Bulk Dismantle Confirmation"
 }

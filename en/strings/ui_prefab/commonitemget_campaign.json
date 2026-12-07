@@ -1,7 +1,7 @@
 {
- "Base/Bottom/Text/BottomText/Text": "報酬がプレゼントボックスに送られました",
- "Base/Buttons/Button/Button": "閉じる",
- "Base/InnerBase/ItemText": "アイテム名　×999",
- "Base/Title/SubTitleText": "- CAMPAIGN RESULT -",
- "Base/Title/TitleText": "加入キャンペーン結果"
+ "Base/Bottom/Text/BottomText/Text": "Rewards were sent to the Present Box",
+ "Base/Buttons/Button/Button": "Close",
+ "Base/InnerBase/ItemText": "Item Name ×999",
+ "Base/Title/SubTitleText": "- 加入キャンペーン結果 -",
+ "Base/Title/TitleText": "Join Campaign Result"
 }

@@ -1,7 +1,7 @@
 {
- "Base/Buttons/Button/text": "閉じる",
- "Base/InnerBase/ItemText": "アイテム名×999",
- "Base/Text": "<color=#ff9103>999日</color>ぶりにログインしました！\n<color=#ff0060>24時間以内</color>にプレゼントボックスから\nお受取りください！",
- "Base/Title/SubTitleText": "- COME BACK LOGIN\n -",
- "Base/Title/TitleText": "カムバックログイン"
+ "Base/Buttons/Button/text": "Close",
+ "Base/InnerBase/ItemText": "Item Name ×999",
+ "Base/Text": "You logged in for the first time in <color=#ff9103>999 days</color>!\nClaim your reward from the Present Box\nwithin <color=#ff0060>24 hours</color>!",
+ "Base/Title/SubTitleText": "- カムバックログイン -",
+ "Base/Title/TitleText": "Comeback Login"
 }

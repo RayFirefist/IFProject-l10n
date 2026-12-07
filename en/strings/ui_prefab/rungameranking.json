@@ -1,14 +1,14 @@
 {
- "DetailsBase/BestScoreButton/Text": "ベストスコア",
- "DetailsBase/BreadNumBG01/Label/Text": "食べた数",
- "DetailsBase/BreadNumBG02/Label/Text": "食べた数",
- "DetailsBase/ClearStageNumBG/Label/Text": "クリアステージ数",
- "DetailsBase/EnemyKillBG/Label/Text": "倒した数",
- "DetailsBase/PlayerName/PlayerNameText": "プレイヤー名７８９０",
- "DetailsBase/ScoreBG/Label/Text": "スコア",
+ "DetailsBase/BestScoreButton/Text": "Best Score",
+ "DetailsBase/BreadNumBG01/Label/Text": "Eaten",
+ "DetailsBase/BreadNumBG02/Label/Text": "Eaten",
+ "DetailsBase/ClearStageNumBG/Label/Text": "Stages Cleared",
+ "DetailsBase/EnemyKillBG/Label/Text": "Defeated",
+ "DetailsBase/PlayerName/PlayerNameText": "PlayerName7890",
+ "DetailsBase/ScoreBG/Label/Text": "Score",
  "PlayerRanking/Rank/Unit": "i",
- "RankingBase/InnerBase/Blank": "現在ランキング集計中です",
+ "RankingBase/InnerBase/Blank": "Rankings are currently being tallied",
  "RankingBase/TimeBG/Time": "YYYY/MM/DD HH:MM",
- "RankingBase/TimeBG/Title": "集計日時：",
- "RankingBase/Title/Text": "ランキングTOP100"
+ "RankingBase/TimeBG/Title": "Tallied at:",
+ "RankingBase/Title/Text": "Ranking TOP 100"
 }

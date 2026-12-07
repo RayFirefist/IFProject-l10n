@@ -1,6 +1,6 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/Info": "レイドを撃破した際\n与えたダメージに応じて獲得できる報酬です\r",
+ "Window/Button/Text": "Close",
+ "Window/Info": "Rewards you can earn based on the damage dealt\nwhen a raid is defeated",
  "Window/Title/DecorationText": "- MESSAGE -",
- "Window/Title/TitleText": "貢献度報酬一覧\r"
+ "Window/Title/TitleText": "Contribution Reward List"
 }

@@ -1,8 +1,8 @@
 {
- "GachaButton/Label /Text02/Text02": "回",
- "GachaButton/Label /Text03": "まわす",
- "Label/Text": "集めたチケットで豪華景品のカプセルボックスをまわそう！",
- "PrizeListButton/Text": "景品一覧",
- "Schedule/Base/Schedule_GacheTitle": "オープン期間:",
- "Schedule/Base/Schedule_GetCoinTitle": "チケット収集期間:"
+ "GachaButton/Label /Text02/Text02": "times",
+ "GachaButton/Label /Text03": "Spin",
+ "Label/Text": "Spin the capsule box with great prizes using the tickets you collected!",
+ "PrizeListButton/Text": "Prize List",
+ "Schedule/Base/Schedule_GacheTitle": "Open Period:",
+ "Schedule/Base/Schedule_GetCoinTitle": "Ticket collection period:"
 }

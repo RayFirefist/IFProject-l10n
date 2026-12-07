@@ -1,17 +1,17 @@
 {
  "Base/Buttons/Button1/Text": "OK",
- "Base/Buttons/Button2/Text": "閉じる",
- "Base/CampaignBadge/Num": "あと<size=20>◯</size>名加入で\n報酬◯が成立！",
+ "Base/Buttons/Button2/Text": "Close",
+ "Base/CampaignBadge/Num": "Join with <size=20>◯</size> more members to\nunlock reward ◯!",
  "Base/CampaignInfo/InfoBtn/BtnImage/Text": "i",
- "Base/CampaignInfo/Message/Text": "メンバー増員キャンペーン開催中！",
- "Base/FollowButton/Text": "フォロー管理からスカウト",
- "Base/InnerBase/ListMsg ": "リストに表示するプレイヤーがいません",
+ "Base/CampaignInfo/Message/Text": "Member Boost Campaign in progress!",
+ "Base/FollowButton/Text": "Scout from Follow Management",
+ "Base/InnerBase/ListMsg ": "No players to show in the list",
  "Base/Param1/Num": "<color=#cccccc>00</color>999",
- "Base/Param1/Text": "紹介中",
+ "Base/Param1/Text": "Introducing",
  "Base/Param2/Num": "<color=#cccccc>00</color>999",
- "Base/Param2/Text": "残り紹介枠",
- "Base/SortButton/Text": "最終プレイ:▲昇順",
- "Base/Title/SubTitleText": "- ORGANIZATION INTRODUCTION -",
- "Base/Title/TitleText": "組織紹介リスト",
- "Base/UpdateButton/Text": "リスト更新"
+ "Base/Param2/Text": "Introduction Slots Left",
+ "Base/SortButton/Text": "Last Played: ▲ Ascending",
+ "Base/Title/SubTitleText": "- 組織紹介リスト -",
+ "Base/Title/TitleText": "Organization Introduction List",
+ "Base/UpdateButton/Text": "Refresh List"
 }

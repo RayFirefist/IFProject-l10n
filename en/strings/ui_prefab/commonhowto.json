@@ -1,5 +1,5 @@
 {
- "Base/CloseButton/CloseButton": "閉じる",
- "Base/TitleBase/SubTitleText": "- HOW TO PLAY -",
- "Base/TitleBase/TitleText": "遊び方説明"
+ "Base/CloseButton/CloseButton": "Close",
+ "Base/TitleBase/SubTitleText": "- 遊び方説明 -",
+ "Base/TitleBase/TitleText": "How to Play"
 }

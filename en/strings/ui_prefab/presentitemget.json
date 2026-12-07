@@ -1,11 +1,11 @@
 {
- "Base/Buttons/Button1/Text": "肯定的ボタン",
- "Base/Buttons/Button2/Text": "閉じる",
+ "Base/Buttons/Button1/Text": "Confirm Button",
+ "Base/Buttons/Button2/Text": "Close",
  "Base/Icon/Amount": "x999",
- "Base/InnerBase/ItemText": "アイテム名　×999",
- "Base/Text/BottomText/Text": "プレゼントを受け取りました。",
- "Base/Text/WarningText_01/Text": "アイテムボックスはアイテム一覧で使用できます",
- "Base/Text/WarningText_02/Text": "所持数の上限により受け取れないアイテムがありました",
+ "Base/InnerBase/ItemText": "Item Name ×999",
+ "Base/Text/BottomText/Text": "You received the present.",
+ "Base/Text/WarningText_01/Text": "The Item Box can be used from the item list",
+ "Base/Text/WarningText_02/Text": "Some items could not be received due to the possession limit",
  "Base/Title/DecorationText": "- RECEIVED RESULT -",
- "Base/Title/TitleText": "受け取り結果"
+ "Base/Title/TitleText": "Claim Result"
 }

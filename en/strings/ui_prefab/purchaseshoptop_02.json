@@ -1,14 +1,14 @@
 {
- "Base/Base/BaseMissionPass/ButtonCaution/Button3": "ミッションパス注意事項",
- "Base/Base/BaseMissionPass/ExplanationButton/Text": "支払/提供時期・解除・期限",
- "Base/Base/BaseMissionPass/Text": "現在販売している商品がありません。",
- "Base/Base/BaseNormal/Text": "現在販売している商品がありません。",
- "Base/Buttons/Button/Button3": "閉じる",
- "Base/TabRoot/TabMissionPass/Text": "ミッションパス",
- "Base/TabRoot/TabNormal/Text": "ゲコ太石",
- "Base/Title/SubTitleText": "- GEKOTA ＆ MISSION-PASS SHOP -",
- "Base/Title/TitleText": "ゲコ太石・その他ショップ",
- "Base/TopButtons/Button1/Text": "所持ゲコ太石",
- "Base/TopButtons/Button2/Text": "使用履歴",
- "Base/TopButtons/Button3/Text": "資金決済法及び特定商取引法に基づく表示"
+ "Base/Base/BaseMissionPass/ButtonCaution/Button3": "Mission Pass Notes",
+ "Base/Base/BaseMissionPass/ExplanationButton/Text": "Payment / Provision Timing, Cancellation, Time Limits",
+ "Base/Base/BaseMissionPass/Text": "There are no products on sale right now.",
+ "Base/Base/BaseNormal/Text": "There are no products on sale right now.",
+ "Base/Buttons/Button/Button3": "Close",
+ "Base/TabRoot/TabMissionPass/Text": "Mission Pass",
+ "Base/TabRoot/TabNormal/Text": "Gekota Stones",
+ "Base/Title/SubTitleText": "- ゲコ太石・その他ショップ -",
+ "Base/Title/TitleText": "Gekota Stone & Other Shop",
+ "Base/TopButtons/Button1/Text": "Gekota Stones Owned",
+ "Base/TopButtons/Button2/Text": "Usage History",
+ "Base/TopButtons/Button3/Text": "Disclosure based on Payment Services Act and Specified Commercial Transactions Act"
 }

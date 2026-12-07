@@ -1,11 +1,11 @@
 {
- "Base/CloseBtn/CloseBtn": "閉じる",
- "Base/Infomation/Text1": "異能頂上決戦終了にともない クラスリフレッシュを行います。",
- "Base/Infomation/Text2": "クラス値が一定値未満の為 クラス値の変動はございません。",
- "Base/InnerBase/After/ClassName/Text": "プラチナⅣ",
- "Base/InnerBase/After/Label/Text": "クラス値",
- "Base/InnerBase/Before/ClassName/Text": "プラチナⅣ",
- "Base/InnerBase/Before/Label/Text": "クラス値",
- "Base/Title/SubTitleText": "- CLASS REFRESH -",
- "Base/Title/TitleText": "クラスリフレッシュ"
+ "Base/CloseBtn/CloseBtn": "Close",
+ "Base/Infomation/Text1": "A class refresh will be performed now that the Esper Summit Battle has ended.",
+ "Base/Infomation/Text2": "Your class value is below the threshold, so it will not change.",
+ "Base/InnerBase/After/ClassName/Text": "Platinum Ⅳ",
+ "Base/InnerBase/After/Label/Text": "Class Value",
+ "Base/InnerBase/Before/ClassName/Text": "Platinum Ⅳ",
+ "Base/InnerBase/Before/Label/Text": "Class Value",
+ "Base/Title/SubTitleText": "- クラスリフレッシュ -",
+ "Base/Title/TitleText": "Class Refresh"
 }

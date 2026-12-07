@@ -1,13 +1,13 @@
 {
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/Buttons/Button3/Button3": "Cancel",
  "Base/InnerBase/Buttons/Max/Text": "MAX",
  "Base/InnerBase/Buttons/Minus/Text": "ー",
- "Base/InnerBase/Buttons/Reset/Text": "リセット",
+ "Base/InnerBase/Buttons/Reset/Text": "Reset",
  "Base/InnerBase/Cp/Label/Text": "CP",
- "Base/InnerBase/CpRank/Label/Text": "CPランク",
- "Base/Name": "アイテムの名前",
- "Base/Title/SubTitleText": "- GIFT CONFIRMATION -",
- "Base/Title/TitleText": "ギフト確認",
- "Base/Title2/TitleText": "渡したいアイテムを選んでください"
+ "Base/InnerBase/CpRank/Label/Text": "CP Rank",
+ "Base/Name": "Item Name",
+ "Base/Title/SubTitleText": "- ギフト確認 -",
+ "Base/Title/TitleText": "Gift Confirmation",
+ "Base/Title2/TitleText": "Select the item you want to give"
 }

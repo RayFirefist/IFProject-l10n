@@ -1,10 +1,10 @@
 {
- "Base/2Buttons/Button1/Button1": "もう一度強化する",
- "Base/2Buttons/Button2/Button2": "閉じる",
- "Base/2Buttons/Button3/Button3": "強化履歴",
- "Base/AfterList/Text": "強化後の覚醒能力",
- "Base/BeforeList/Text": "強化前の覚醒能力",
- "Base/Title/SubTitleText": "- REINFORCEMENT RESULT -",
- "Base/Title/TitleText": "覚醒能力の強化結果",
- "Base/TopText": "強化の結果、覚醒能力の効果が上昇しました。"
+ "Base/2Buttons/Button1/Button1": "Power Up Again",
+ "Base/2Buttons/Button2/Button2": "Close",
+ "Base/2Buttons/Button3/Button3": "Power Up History",
+ "Base/AfterList/Text": "Awakening Ability After",
+ "Base/BeforeList/Text": "Awakening Ability Before",
+ "Base/Title/SubTitleText": "- 覚醒能力の強化結果 -",
+ "Base/Title/TitleText": "Awakening Ability Power-Up Result",
+ "Base/TopText": "The power up increased the Awakening Ability's effect."
 }

@@ -1,8 +1,8 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/InnerBase/ReplayBtn/Title": "リプレイ",
- "Window/PlayerDetail/PlayerLv/Text": "プレイヤーLv.",
- "Window/PlayerDetail/PrayerName/PlayerNameText": "プレイヤー名７８９０",
+ "Window/Button/Text": "Close",
+ "Window/InnerBase/ReplayBtn/Title": "Replay",
+ "Window/PlayerDetail/PlayerLv/Text": "Player Lv.",
+ "Window/PlayerDetail/PrayerName/PlayerNameText": "PlayerName7890",
  "Window/Title/DecorationText": "- MATCH HISTORY DETAIL -",
- "Window/Title/TitleText": "対戦履歴詳細"
+ "Window/Title/TitleText": "Match History Details"
 }

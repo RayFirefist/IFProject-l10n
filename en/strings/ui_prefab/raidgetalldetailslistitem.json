@@ -1,6 +1,6 @@
 {
- "Label/BonusLabel": "スキップボーナス",
- "Label/NumberLabel/Number": "999戦目",
+ "Label/BonusLabel": "Skip Bonus",
+ "Label/NumberLabel/Number": "Match 999",
  "Score/Num": "999999999(MVP)",
- "Score/Text": "スコア"
+ "Score/Text": "Score"
 }

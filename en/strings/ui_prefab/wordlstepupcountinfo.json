@@ -1,5 +1,5 @@
 {
- "Base/Button/Button": "閉じる",
- "Base/Title/SubTitleText": "- COUNT -",
- "Base/Title/TitleText": "カウントについて"
+ "Base/Button/Button": "Close",
+ "Base/Title/SubTitleText": "- カウントについて -",
+ "Base/Title/TitleText": "About the Count"
 }

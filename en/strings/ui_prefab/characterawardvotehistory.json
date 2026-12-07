@@ -1,7 +1,7 @@
 {
- "Window/Button/Button/Button2": "閉じる",
- "Window/InnerBase/Blank": "投票履歴はありません。",
+ "Window/Button/Button/Button2": "Close",
+ "Window/InnerBase/Blank": "No voting history.",
  "Window/Title/DecorationText": "- VOTING HISTORY -",
- "Window/Title/TitleText": "投票履歴",
- "Window/WarningText/Text": "投票履歴の最大表示は50件、及び過去7日間で表示されます"
+ "Window/Title/TitleText": "Voting History",
+ "Window/WarningText/Text": "Voting history shows up to 50 entries from the past 7 days"
 }

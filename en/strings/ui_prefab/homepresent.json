@@ -1,9 +1,9 @@
 {
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button3/Button3": "キャンセル",
- "Base/InnerBase/CPMaxText": "CPランク上限に達しているため\n渡せるアイテムがありません",
- "Base/InnerBase/NoPresentText": "渡せるアイテムがありません",
- "Base/Title/SubTitleText": "- GIFT -",
- "Base/Title/TitleText": "ギフト",
- "Base/Title2/TitleText": "プレゼントしたいアイテムを選んでください"
+ "Base/Buttons/Button3/Button3": "Cancel",
+ "Base/InnerBase/CPMaxText": "You've reached the CP Rank cap,\nso there are no items you can give",
+ "Base/InnerBase/NoPresentText": "No items to give",
+ "Base/Title/SubTitleText": "- ギフト -",
+ "Base/Title/TitleText": "Gift",
+ "Base/Title2/TitleText": "Select the item you want to give"
 }

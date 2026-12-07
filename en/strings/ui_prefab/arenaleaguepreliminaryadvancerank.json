@@ -1,9 +1,9 @@
 {
- "Base/Buttons/Button2/Text": "閉じる",
- "Base/InnerBase/Conditions1/FirstAdvanceRankTitle": "一部トーナメント進出条件\r",
- "Base/InnerBase/Conditions2/SecondAdvanceRankTitle": "二部トーナメント進出条件\r",
- "Base/InnerBase/Ranking/InfoBase/Text": "8192位以内で二部トーナメント進出",
+ "Base/Buttons/Button2/Text": "Close",
+ "Base/InnerBase/Conditions1/FirstAdvanceRankTitle": "First Division Tournament Qualification",
+ "Base/InnerBase/Conditions2/SecondAdvanceRankTitle": "Second Division Tournament Qualification",
+ "Base/InnerBase/Ranking/InfoBase/Text": "Top 8192 advance to the Second Division Tournament",
  "Base/InnerBase/Ranking/RankingBase/LowRank": "9999999i",
- "Base/Title/SubTitleText": "- INFORMATION -",
- "Base/Title/TitleText": "異能頂上決戦・進出条件\r\n"
+ "Base/Title/SubTitleText": "- 異能頂上決戦・進出条件 -",
+ "Base/Title/TitleText": "Esper Summit Battle Qualification\n"
 }

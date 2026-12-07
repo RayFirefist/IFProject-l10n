@@ -1,13 +1,13 @@
 {
- "Base/After/InnerBase/DetailAfter": "あああ\nああ\nあ\nあ\nああ\nあああ",
- "Base/After/Text1": "変更後の組織異名",
- "Base/After/Text2": "組織異名獲得条件",
- "Base/Before/InnerBase/DetailBefore": "あああ\nああ\nあ\nあ\nああ\nあああ",
- "Base/Before/Text1": "設定中の組織異名",
- "Base/Before/Text2": "組織異名獲得条件",
- "Base/BottomText": "設定している組織異名を変更しますか？",
+ "Base/After/InnerBase/DetailAfter": "AAA\nAA\nA\nA\nAA\nAAA",
+ "Base/After/Text1": "New Organization Title",
+ "Base/After/Text2": "Organization Title Conditions",
+ "Base/Before/InnerBase/DetailBefore": "AAA\nAA\nA\nA\nAA\nAAA",
+ "Base/Before/Text1": "Current Organization Title",
+ "Base/Before/Text2": "Organization Title Conditions",
+ "Base/BottomText": "Change the current organization title?",
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button3/Button3": "キャンセル",
- "Base/Title/SubTitleText": "- CHANGE ORGANIZATION NICK NAME -",
- "Base/Title/TitleText": "組織異名変更"
+ "Base/Buttons/Button3/Button3": "Cancel",
+ "Base/Title/SubTitleText": "- 組織異名変更 -",
+ "Base/Title/TitleText": "Change Organization Title"
 }

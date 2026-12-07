@@ -1,15 +1,15 @@
 {
  "Panel/Button1/Button1": "OK",
- "Panel/Button2/Button2": "キャンセル",
- "Panel/ResetButton/Button/Label": "リセット",
+ "Panel/Button2/Button2": "Cancel",
+ "Panel/ResetButton/Button/Label": "Reset",
  "Panel/Title/DecorationText": "-MESSAGE -",
- "Panel/Title/TitleText": "フィルタ・ソート",
- "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/InputField/Placeholder": "キャラクター名を入力してください",
+ "Panel/Title/TitleText": "Filter / Sort",
+ "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/InputField/Placeholder": "Enter character name",
  "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/Name/Name": "WWWWWWWWWW",
- "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/NameToggle/Label": "キャラクター名",
- "Panel/ToggleRoot/FilterPanel/Title/Text": "絞り込み",
- "Panel/ToggleRoot/SortPanel/Panel/IDToggle/ToggleTarget/Label": "50音順",
- "Panel/ToggleRoot/SortPanel/Panel/OrderToggle/ToggleTarget/Label": "人物順",
- "Panel/ToggleRoot/SortPanel/Panel/VoteToggle/ToggleTarget/Label": "個人票の多い順",
- "Panel/ToggleRoot/SortPanel/Title/Text": "表示順"
+ "Panel/ToggleRoot/FilterPanel/Panel/CharacterName/NameToggle/Label": "Character Name",
+ "Panel/ToggleRoot/FilterPanel/Title/Text": "Filter",
+ "Panel/ToggleRoot/SortPanel/Panel/IDToggle/ToggleTarget/Label": "Aiueo Order",
+ "Panel/ToggleRoot/SortPanel/Panel/OrderToggle/ToggleTarget/Label": "Character Order",
+ "Panel/ToggleRoot/SortPanel/Panel/VoteToggle/ToggleTarget/Label": "By most individual votes",
+ "Panel/ToggleRoot/SortPanel/Title/Text": "Sort By"
 }

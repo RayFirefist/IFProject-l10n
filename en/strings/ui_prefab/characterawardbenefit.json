@@ -1,11 +1,11 @@
 {
- "Base/Button/Button/Button2": "閉じる",
- "Base/TabRoot /Tab1/Text": "魔術サイド部門",
- "Base/TabRoot /Tab1/TextOn": "魔術サイド部門",
- "Base/TabRoot /Tab2/Text": "科学サイド部門",
- "Base/TabRoot /Tab2/TextOn": "科学サイド部門",
- "Base/TabRoot /Tab3/Text": "特別部門",
- "Base/TabRoot /Tab3/TextOn": "特別部門",
- "Base/Title/SubTitleText": "- REWARDS -",
- "Base/Title/TitleText": "入賞特典"
+ "Base/Button/Button/Button2": "Close",
+ "Base/TabRoot /Tab1/Text": "Magic Side Division",
+ "Base/TabRoot /Tab1/TextOn": "Magic Side Division",
+ "Base/TabRoot /Tab2/Text": "Science Side Division",
+ "Base/TabRoot /Tab2/TextOn": "Science Side Division",
+ "Base/TabRoot /Tab3/Text": "Special Division",
+ "Base/TabRoot /Tab3/TextOn": "Special Division",
+ "Base/Title/SubTitleText": "- 入賞特典 -",
+ "Base/Title/TitleText": "Prize Perks"
 }

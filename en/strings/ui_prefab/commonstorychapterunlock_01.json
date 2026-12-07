@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/Title/SubTitleText": "- INFORMATION -",
- "Base/Title/TitleText": "インフォメーション",
- "Base/TopText": "新しいチャプターが解放されました。"
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/Title/SubTitleText": "- インフォメーション -",
+ "Base/Title/TitleText": "Information",
+ "Base/TopText": "A new chapter has been unlocked."
 }

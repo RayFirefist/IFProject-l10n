@@ -1,7 +1,7 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/InnerBase/ListMsg": "ダメージログはありません。",
- "Window/MaxWarningText/Text": "最新のダメージログが50件表示されます。",
+ "Window/Button/Text": "Close",
+ "Window/InnerBase/ListMsg": "No damage log.",
+ "Window/MaxWarningText/Text": "The latest 50 damage log entries are shown.",
  "Window/Title/DecorationText": "- DAMAGE LOG -",
- "Window/Title/TitleText": "ダメージログ"
+ "Window/Title/TitleText": "Damage Log"
 }

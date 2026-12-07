@@ -1,12 +1,12 @@
 {
- "Base/Bottom/Text/BottomText/Text": "アイテムを受け取りました",
- "Base/Bottom/Text/GachaBonusWarning02Text/Text": "アイテムの消費期限をご確認ください",
- "Base/Bottom/Text/GachaBonusWarningText/Text": "おまけはプレゼントボックスにて受け取りください",
- "Base/Bottom/Text/GekotaWarningText/Text": "ゲコ太石はプレゼントボックスに送られます。",
- "Base/Bottom/Text/ItemShortageWarningText/Text": "アイテムが不足しています。",
- "Base/Bottom/Text/PlayerLvMaxWarningText/Text": "獲得したプレイヤーEXPは試練コインに変換されました。",
- "Base/Bottom/Text/PresentBoxMaxWarningText/Text": "プレゼントボックスに送られたアイテムがあります。",
- "Base/InnerBase/ItemText": "アイテムの名前ｘ999",
+ "Base/Bottom/Text/BottomText/Text": "Items received",
+ "Base/Bottom/Text/GachaBonusWarning02Text/Text": "Please check the expiration date of the items",
+ "Base/Bottom/Text/GachaBonusWarningText/Text": "Please collect the bonus from the Present Box",
+ "Base/Bottom/Text/GekotaWarningText/Text": "Gekota Stones will be sent to the Present Box.",
+ "Base/Bottom/Text/ItemShortageWarningText/Text": "You do not have enough items.",
+ "Base/Bottom/Text/PlayerLvMaxWarningText/Text": "The Player EXP you obtained was converted into Trial Coins.",
+ "Base/Bottom/Text/PresentBoxMaxWarningText/Text": "Some items were sent to the Present Box.",
+ "Base/InnerBase/ItemText": "Item Name x999",
  "Base/Title/DecorationText": "- RECEIVED RESULT -",
- "Base/Title/TitleText": "アイテム受け取り結果"
+ "Base/Title/TitleText": "Item Receipt Results"
 }

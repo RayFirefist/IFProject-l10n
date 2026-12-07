@@ -1,7 +1,7 @@
 {
  "Button/Title/Text": "BATTLE",
- "Button/TotalPower/Label": "必須総戦力:",
+ "Button/TotalPower/Label": "Required Combat Power:",
  "Overlay/Label/Decoration": "-  W A I T I N G  F O R  R E S U L T  -",
- "Overlay/Label/Text": "戦闘継続中",
- "Overlay/TimerTitle": "残り"
+ "Overlay/Label/Text": "Battle in progress",
+ "Overlay/TimerTitle": "Left"
 }

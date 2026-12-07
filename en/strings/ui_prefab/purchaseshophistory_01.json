@@ -1,10 +1,10 @@
 {
- "Base/BottomButtons/Button/Button3": "閉じる",
- "Base/Button2/Text": "年齢設定確認と使用額\r",
- "Base/InnerBase/PresentNoneMessage": "利用履歴はありません。",
- "Base/TabRoot/TabProfile/Text": "ゲコ太石・ミッションパス入手",
- "Base/TabRoot/TabProgress/Text": "ゲコ太石使用",
- "Base/Title/SubTitleText": "- SHOP HISTORY -",
- "Base/Title/TitleText": "履歴",
- "Base/TopText": "※過去100件まで表示"
+ "Base/BottomButtons/Button/Button3": "Close",
+ "Base/Button2/Text": "Age Setting Confirmation & Spending",
+ "Base/InnerBase/PresentNoneMessage": "No usage history.",
+ "Base/TabRoot/TabProfile/Text": "Get Gekota Stones / Mission Pass",
+ "Base/TabRoot/TabProgress/Text": "Use Gekota Stones",
+ "Base/Title/SubTitleText": "- 履歴 -",
+ "Base/Title/TitleText": "History",
+ "Base/TopText": "*Shows up to the last 100 entries"
 }

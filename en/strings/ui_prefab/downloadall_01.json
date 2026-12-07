@@ -1,12 +1,12 @@
 {
- "Base/BottomWarning/Text": "Wi-Fi環境でのダウンロードを推奨します。",
- "Base/Buttons/Button1/Button1": "一括ダウンロード",
- "Base/Buttons/Button3/Button3": "後で",
- "Base/CheckBox01/Voice/Label": "ストーリーボイスもダウンロードする",
- "Base/CheckBox02/Image/Label": "ストーリーシーングラフィックもダウンロードする",
+ "Base/BottomWarning/Text": "We recommend downloading over a Wi-Fi connection.",
+ "Base/Buttons/Button1/Button1": "Bulk Download",
+ "Base/Buttons/Button3/Button3": "Later",
+ "Base/CheckBox01/Voice/Label": "Also download story voices",
+ "Base/CheckBox02/Image/Label": "Also download story scene graphics",
  "Base/DataSize": "( 0 MB )",
- "Base/MidMessage": "一括ダウンロードを行うことでプレイ中の通信量の節約ができ、\n\r快適にゲームをプレイすることができます。\n\r※ゲーム内のメニュー画面からでも一括ダウンロードは可能です。",
- "Base/Title/SubTitleText": "- DATA DOWNLOAD -",
- "Base/Title/TitleText": "データダウンロード",
- "Base/TopMessage": "アプリに必要なデータの一括ダウンロードを行いますか？"
+ "Base/MidMessage": "By performing a bulk download, you can save data usage during play\n\rand enjoy a smoother gaming experience.\n\r※ Bulk download is also available from the in-game menu.",
+ "Base/Title/SubTitleText": "- データダウンロード -",
+ "Base/Title/TitleText": "Data Download",
+ "Base/TopMessage": "Would you like to perform a bulk download of all required app data?"
 }

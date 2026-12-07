@@ -1,7 +1,7 @@
 {
- "Base/Button/Button2": "閉じる",
- "Base/InnerBase/Text01": "強敵クエスト：削板軍覇の",
- "Base/InnerBase/Text02": "【CHALLENGE】クエストをクリアしました！",
- "Base/Title/SubTitleText": "- QUEST NOTICE -",
- "Base/Title/TitleText": "【CHALLENGE】クエスト クリア"
+ "Base/Button/Button2": "Close",
+ "Base/InnerBase/Text01": "Strong Enemy Quest: Sogiita Gunha",
+ "Base/InnerBase/Text02": "You cleared 【CHALLENGE】Quest!",
+ "Base/Title/SubTitleText": "- 【CHALLENGE】クエスト クリア -",
+ "Base/Title/TitleText": "【CHALLENGE】Quest Clear"
 }

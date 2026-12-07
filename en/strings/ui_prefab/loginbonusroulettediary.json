@@ -1,6 +1,6 @@
 {
  "Right/Tap/Tap": "TAP",
- "Right/TermBase/Text": "開催期間：YYYY/MM/DD hh:mm　～　YYYY/MM/DD hh:mm",
- "Right/TitleBase/SubText": "ROULETTE DIARY",
- "Right/TitleBase/Text": "ルーレットダイアリー"
+ "Right/TermBase/Text": "Event period: YYYY/MM/DD hh:mm ~ YYYY/MM/DD hh:mm",
+ "Right/TitleBase/SubText": "ルーレットダイアリー",
+ "Right/TitleBase/Text": "Roulette Diary"
 }

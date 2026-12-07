@@ -1,12 +1,12 @@
 {
- "ChangeInfo/InfoLabel": "キャラランク",
- "FilterButton/Button/Label": "ソート",
- "ListBase/CautionText": "絞り込みに該当するキャラクターはいません",
- "PairInfo/Image/PairType": "設定中\n<size=18>アシスト</size>",
- "PairInfo/Position/Position": "メインメンバー",
- "ToggleGroup/Asisst/Background/Checkmark/LabelOn": "アシストキャラ",
- "ToggleGroup/Asisst/Label": "アシストキャラ",
- "ToggleGroup/Battlle/Background/Checkmark/LabelOn": "バトルキャラ",
- "ToggleGroup/Battlle/Label": "バトルキャラ",
+ "ChangeInfo/InfoLabel": "Chara. Rank",
+ "FilterButton/Button/Label": "Sort",
+ "ListBase/CautionText": "No characters match the filter",
+ "PairInfo/Image/PairType": "Assigned\n<size=18>Assist</size>",
+ "PairInfo/Position/Position": "Main Member",
+ "ToggleGroup/Asisst/Background/Checkmark/LabelOn": "Assist Chara.",
+ "ToggleGroup/Asisst/Label": "Assist Chara.",
+ "ToggleGroup/Battlle/Background/Checkmark/LabelOn": "Battle Chara.",
+ "ToggleGroup/Battlle/Label": "Battle Chara.",
  "TortalInfo/TotalInfo": "<size=22\n\n\n>099</size>/999"
 }

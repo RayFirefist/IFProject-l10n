@@ -1,7 +1,7 @@
 {
  "Base/Buttons/Button1/Text": "OK",
- "Base/Buttons/Button2/Text": "閉じる",
- "Base/InnerBase/ListMsg ": "除名できるメンバーがいません",
- "Base/Title/SubTitleText": "- MEMBER EXPULSION -",
- "Base/Title/TitleText": "メンバー除名"
+ "Base/Buttons/Button2/Text": "Close",
+ "Base/InnerBase/ListMsg ": "No members can be removed",
+ "Base/Title/SubTitleText": "- メンバー除名 -",
+ "Base/Title/TitleText": "Remove Member"
 }

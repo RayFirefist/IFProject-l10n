@@ -1,11 +1,11 @@
 {
  "ReardBase/ItemIcon/Body/CardRoot/Frame/FrameLabel/CardType/Text": "BATTLE",
- "ReardBase/ItemIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "ランクアップ!",
- "ReardBase/ItemIcon/Body/CardRoot/RankUpAnimation/ExpRankUp": "ランクアップ!",
- "ReardBase/ItemIcon/Body/LimitLabel/Text": "有効期限<size=13>あり</size>",
- "ReardBase/ItemIcon/Body/PurchaseLabel/Text": "有償",
+ "ReardBase/ItemIcon/Body/CardRoot/RankUpAnimation/CpRankUp": "RANK UP!",
+ "ReardBase/ItemIcon/Body/CardRoot/RankUpAnimation/ExpRankUp": "RANK UP!",
+ "ReardBase/ItemIcon/Body/LimitLabel/Text": "Expiry Date<size=13> Set</size>",
+ "ReardBase/ItemIcon/Body/PurchaseLabel/Text": "Paid",
  "ReardBase/ItemIcon/Body/StatusUpTicket/Grade": "g999",
  "ReardBase/ItemIcon/Body/StatusUpTicket/Rank": "r999",
- "ReardBase/RankBase/Rank": "自販機ランク：10",
- "ReardBase/RecaptureNum/Text": "全体奪還率100.0%"
+ "ReardBase/RankBase/Rank": "Vending Machine Rank: 10",
+ "ReardBase/RecaptureNum/Text": "Overall Recapture Rate 100.0%"
 }

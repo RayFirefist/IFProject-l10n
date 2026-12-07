@@ -1,7 +1,7 @@
 {
- "Base/Buttons/Button1/Button1": "分解",
- "Base/Buttons/Button3/Button3": "キャンセル",
- "Base/InnerBase/MessageText": "[キャラクタ名７８９０１２]\nの覚醒結晶を分解しようとしています。\n\n\r\r本当に分解しますか？",
- "Base/Title/SubTitleText": "- MESSAGE -",
- "Base/Title/TitleText": "分解確認"
+ "Base/Buttons/Button1/Button1": "Dismantle",
+ "Base/Buttons/Button3/Button3": "Cancel",
+ "Base/InnerBase/MessageText": "You are about to dismantle the\nAwakening Crystal of [Character Name 7890 12].\n\nDismantle it for real?",
+ "Base/Title/SubTitleText": "- 分解確認 -",
+ "Base/Title/TitleText": "Dismantle Confirmation"
 }

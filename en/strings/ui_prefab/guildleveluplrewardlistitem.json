@@ -1,4 +1,4 @@
 {
- "ReardBase/LevelBase/Level": "レベル1",
- "ReardBase/Reward": "１行２０文字が２行０１２３４５６７８９０\n１行２０文字が２行０１２３４５６７８９０"
+ "ReardBase/LevelBase/Level": "Level 1",
+ "ReardBase/Reward": "20 characters per line, 2 lines 0123456789\n20 characters per line, 2 lines 0123456789"
 }

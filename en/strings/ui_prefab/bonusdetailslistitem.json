@@ -1,5 +1,5 @@
 {
- "EXPGet/Text": "プレイヤーEXP",
- "Label/BonusLabel": "スキップボーナス",
- "Label/NumberLabel/Number": "999回目"
+ "EXPGet/Text": "Player EXP",
+ "Label/BonusLabel": "Skip Bonus",
+ "Label/NumberLabel/Number": "#999"
 }

@@ -1,9 +1,9 @@
 {
- "Base/Buttons/CloseButton/CloseButton": "閉じる",
+ "Base/Buttons/CloseButton/CloseButton": "Close",
  "Base/Complete/Label": "COMPLETE",
- "Base/DetailBtn/Label": "内訳詳細",
+ "Base/DetailBtn/Label": "Breakdown Details",
  "Base/Lose/Label": "LOSE",
  "Base/Title/DecorationText": "- RESULT -",
- "Base/Title/TitleText": "リザルト",
- "Base/WarningText/Text": "他プレイヤーが挑戦中のバトルの報酬はバトル終了後に別途表示されます"
+ "Base/Title/TitleText": "Result",
+ "Base/WarningText/Text": "Rewards for battles other players are challenging will be shown separately after the battle ends"
 }

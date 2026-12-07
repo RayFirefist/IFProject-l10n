@@ -1,7 +1,7 @@
 {
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/InnerBase/Message": "組織レベルがあがりました！",
- "Base/InnerBase/PlayerLvLabel/Text": "組織Lv.\n",
- "Base/Title/SubTitleText": "- ORGANIZATION LV. UP -",
- "Base/Title/TitleText": "組織Lv.アップ"
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/InnerBase/Message": "Your organization level went up!",
+ "Base/InnerBase/PlayerLvLabel/Text": "Org Lv.\n",
+ "Base/Title/SubTitleText": "- 組織Lv.アップ -",
+ "Base/Title/TitleText": "Org Lv. Up"
 }

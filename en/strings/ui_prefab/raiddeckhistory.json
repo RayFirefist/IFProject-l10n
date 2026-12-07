@@ -1,7 +1,7 @@
 {
- "Base/Buttons/CloseButton/Label": "閉じる",
- "Base/Buttons/CopyButton/Label": "このチームを使う",
- "Base/Title/SubTitleText": "- RECENT TEAM -",
- "Base/Title/TitleText": "最近使用したチーム",
- "Base/Warning/Text": "最近のバトルで使用したチームを選択して現在のチームに上書きします。"
+ "Base/Buttons/CloseButton/Label": "Close",
+ "Base/Buttons/CopyButton/Label": "Use This Team",
+ "Base/Title/SubTitleText": "- 最近使用したチーム -",
+ "Base/Title/TitleText": "Recently Used Teams",
+ "Base/Warning/Text": "Select a team used in a recent battle to overwrite your current team."
 }

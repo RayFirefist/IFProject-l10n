@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button3/Button3": "キャンセル",
- "Base/Buttons/RankUpBtn/Button1": "強化する",
+ "Base/Buttons/Button3/Button3": "Cancel",
+ "Base/Buttons/RankUpBtn/Button1": "Power Up",
  "Base/InnerBase[0]/ExpListItem1/HaveLabel/Label": "Owned",
  "Base/InnerBase[0]/ExpListItem1/NeedLabel/Label": "Required",
  "Base/InnerBase[0]/ExpListItem2/HaveLabel/Label": "Owned",
@@ -12,8 +12,8 @@
  "Base/InnerBase[1]/Buttons/ResetBtn/Text": "Reset",
  "Base/InnerBase[1]/Label": "NEXT:",
  "Base/InnerBase[1]/Rank/Label/Text": "Rank",
- "Base/MessageText": "強化後のランクを指定してください",
- "Base/Title/SubTitleText": "- RANK REINFORCEMENT -",
- "Base/Title/TitleText": "ランク一括強化",
- "Base/WarningText/Text": "強化素材が不足しているため、これ以上強化することができません。"
+ "Base/MessageText": "Specify the rank after power up",
+ "Base/Title/SubTitleText": "- ランク一括強化 -",
+ "Base/Title/TitleText": "Bulk Rank Up",
+ "Base/WarningText/Text": "Not enough materials, so you can't power up any further."
 }

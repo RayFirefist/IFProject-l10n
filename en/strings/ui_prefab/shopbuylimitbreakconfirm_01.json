@@ -1,15 +1,15 @@
 {
  "Base/Buttons/Button1/Text": "OK",
- "Base/Buttons/Button2/Text": "キャンセル",
+ "Base/Buttons/Button2/Text": "Cancel",
  "Base/InnerBase[0]/HaveMoney/HaveLabel": "Owned",
  "Base/InnerBase[0]/ItemNum/HaveLabel": "Owned",
  "Base/InnerBase[0]/Max/Text": "MAX",
  "Base/InnerBase[0]/Reset/Text": "Reset",
- "Base/InnerBase[0]/TotalBase/HaveLabel": "必要数",
+ "Base/InnerBase[0]/TotalBase/HaveLabel": "Required",
  "Base/InnerBase[1]/InfoBtn/Text": "i",
- "Base/InnerBase[1]/Text": "現在の結晶の欠片1個あたりの単価：",
+ "Base/InnerBase[1]/Text": "Current price per Crystal Shard:",
  "Base/ItemName/Name": "WWWWWWWWWWWWWWWWWWWWWWWWW",
- "Base/Message": "以下のアイテムと交換しますか？",
- "Base/Title/SubTitleText": "- EXCHANGE CONFIRMATION -",
- "Base/Title/TitleText": "交換確認\n"
+ "Base/Message": "Exchange for the following items?",
+ "Base/Title/SubTitleText": "- 交換確認 -",
+ "Base/Title/TitleText": "Exchange Confirmation\n"
 }

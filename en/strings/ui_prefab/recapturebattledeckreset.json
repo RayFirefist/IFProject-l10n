@@ -1,12 +1,12 @@
 {
- "Base/BottomWarning/Warning01/WarningText": "前日からのバトルは日付変更後に終了したため、\n当日分の挑戦としてカウントされました",
- "Base/BottomWarning/Warning02/WarningText": "挑戦可能チームは毎日5：00にリセットされます。\r",
+ "Base/BottomWarning/Warning01/WarningText": "The battle from the previous day ended after the date change,\nso it counted as today's challenge",
+ "Base/BottomWarning/Warning02/WarningText": "Challenge teams reset every day at 5:00.",
  "Base/Buttons/CancelButton/CancelButtonText": "OK",
- "Base/InnerBase/CostBase/MoneyCost/Label": "所持数",
- "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
- "Base/InnerBase/CostBase/TeamCost/Label/Text": "挑戦可能チーム",
- "Base/InnerBase/Fitter/Message1": "挑戦可能チームがリセットされました。\r\n",
- "Base/InnerBase/Message2": "※ 無償アイテムを優先して消費します。",
- "Base/Title/SubTitleText": "-INFORMATION-\n",
- "Base/Title/TitleText": "挑戦可能チームのリセット通知\r\n"
+ "Base/InnerBase/CostBase/MoneyCost/Label": "Owned",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "Stamina",
+ "Base/InnerBase/CostBase/TeamCost/Label/Text": "Available Teams",
+ "Base/InnerBase/Fitter/Message1": "Challenge teams have been reset.\n",
+ "Base/InnerBase/Message2": "* Free items are consumed first.",
+ "Base/Title/SubTitleText": "- 挑戦可能チームのリセット通知 -",
+ "Base/Title/TitleText": "Challenge Team Reset Notice\n"
 }

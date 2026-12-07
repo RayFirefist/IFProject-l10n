@@ -1,9 +1,9 @@
 {
  "Base/Buttons/Button1/Text": "OK",
- "Base/Buttons/Button2/Text": "閉じる",
- "Base/CautionMessage": "※この組織イベントは本戦出場者でないと参加できないため、\r\nトーナメントランキングの表示のみとなっております。",
- "Base/MemberList/InnerBase/ListMsg ": "履歴がありません",
+ "Base/Buttons/Button2/Text": "Close",
+ "Base/CautionMessage": "*Only tournament finalists can join this organization event,\nso only the tournament ranking is shown.",
+ "Base/MemberList/InnerBase/ListMsg ": "No history",
  "Base/RankingDropdown/Template/Viewport/Content/Item/Item Label": "Option A",
- "Base/Title/SubTitleText": "- BATTLR RANKING -",
- "Base/Title/TitleText": "組織頂上決戦 ランキング"
+ "Base/Title/SubTitleText": "- 組織頂上決戦 ランキング -",
+ "Base/Title/TitleText": "Organization Summit Battle Ranking"
 }

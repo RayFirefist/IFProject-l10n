@@ -1,11 +1,11 @@
 {
- "Base/BuyButton/Label": "購入する\n",
+ "Base/BuyButton/Label": "Buy\n",
  "Base/InfoBtn/Label": "i",
- "Base/Item/Text": "作成中",
- "Base/ItemCost/Label": "値段:",
- "Base/ItemDescription/Bonus": "おまけでゲコ太石100個",
- "Base/ItemDescription/Num": "ゲコ太石1000個",
- "Base/ItemLeft": "残り1回",
- "Base/ItemName": "セット名前は最大十文字",
- "Base/LimitedLabel/Text": "１回限定"
+ "Base/Item/Text": "Creating",
+ "Base/ItemCost/Label": "Price:",
+ "Base/ItemDescription/Bonus": "Plus 100 bonus Gekota Stones",
+ "Base/ItemDescription/Num": "1000 Gekota Stones",
+ "Base/ItemLeft": "1 left",
+ "Base/ItemName": "Set name up to 10 characters",
+ "Base/LimitedLabel/Text": "Once only"
 }

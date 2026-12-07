@@ -1,10 +1,10 @@
 {
- "Base/Buttons/Button2/Text": "閉じる",
- "Base/InnerBase/Text": "受け取れるプレゼントはありません。",
- "Base/Text/BottomText/Text": "プレゼントを受け取りました。",
- "Base/Text/WarningText_01/Text": "アイテムボックスはアイテム一覧で使用できます",
- "Base/Text/WarningText_02/Text": "所持数の上限により受け取れないアイテムがありました",
- "Base/Text/WarningText_03/Text": "スタミナを受け取らない設定になっています",
+ "Base/Buttons/Button2/Text": "Close",
+ "Base/InnerBase/Text": "No presents to claim.",
+ "Base/Text/BottomText/Text": "You received the present.",
+ "Base/Text/WarningText_01/Text": "The Item Box can be used from the item list",
+ "Base/Text/WarningText_02/Text": "Some items could not be received due to the possession limit",
+ "Base/Text/WarningText_03/Text": "You are set not to receive stamina",
  "Base/Title/DecorationText": "- RECEIVED RESULTS -",
- "Base/Title/TitleText": "受け取り結果"
+ "Base/Title/TitleText": "Claim Result"
 }

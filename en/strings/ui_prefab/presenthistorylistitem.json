@@ -1,8 +1,8 @@
 {
- "Base/Button1/Text": "済み",
+ "Base/Button1/Text": "Done",
  "Base/Icon/Amount": "x999",
- "Base/ItemDescription": "受け取り理由",
- "Base/ItemName": "アイテム名",
- "Base/Label1/Text": "獲得日時",
- "Base/Label2/Text": "受取日時"
+ "Base/ItemDescription": "Claim Reason",
+ "Base/ItemName": "Item Name",
+ "Base/Label1/Text": "Obtained At",
+ "Base/Label2/Text": "Claimed At"
 }

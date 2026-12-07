@@ -1,7 +1,7 @@
 {
- "Base/CloseButton/Button2": "閉じる",
- "Base/InnerBase/Text": "※連続ログイン10日目以降は同じ報酬内容になります。",
- "Base/InnerBase/Title/DayBG/DayText": "連続◯日目",
- "Base/Title/SubTitleText": "- LOGIN BONUS LIST -",
- "Base/Title/TitleText": "連続ログインボーナス獲得数リスト"
+ "Base/CloseButton/Button2": "Close",
+ "Base/InnerBase/Text": "*From the 10th consecutive login day on, the reward content stays the same.",
+ "Base/InnerBase/Title/DayBG/DayText": "Day ◯ in a row",
+ "Base/Title/SubTitleText": "- 連続ログインボーナス獲得数リスト -",
+ "Base/Title/TitleText": "Consecutive Login Bonus List"
 }

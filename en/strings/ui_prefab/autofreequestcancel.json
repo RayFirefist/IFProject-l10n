@@ -1,8 +1,8 @@
 {
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button2/Button2": "キャンセル",
- "Base/InnerBase/Count/Label": "挑戦回数",
- "Base/InnerBase/Message": "フルオートで連続挑戦中です。\n連続挑戦を止めて、通常の操作に戻りますか？",
- "Base/Title/SubTitleText": "- CONTINUOUS BATTLE -",
- "Base/Title/TitleText": "連続共闘中"
+ "Base/Buttons/Button2/Button2": "Cancel",
+ "Base/InnerBase/Count/Label": "Challenge Count",
+ "Base/InnerBase/Message": "Currently challenging continuously on full auto.\nStop continuous challenges and return to normal controls?",
+ "Base/Title/SubTitleText": "- 連続共闘中 -",
+ "Base/Title/TitleText": "Consecutive Co-op"
 }

@@ -44,6 +44,6 @@
     "Panel/ScrollArea/Viewport/Content/SortPanel/SubButton/AscendingOrder": "▲ Ascending",
     "Panel/ScrollArea/Viewport/Content/SortPanel/SubButton/DownOrder": "▼ Descending",
     "Panel/ScrollArea/Viewport/Content/SortPanel/Title/Text": "Sort",
-    "Panel/Title/DecorationText": "- フィルタ・ソート -",
+    "Panel/Title/DecorationText": "- Filter / Sort -",
     "Panel/Title/TitleText": "Filter / Sort"
 }

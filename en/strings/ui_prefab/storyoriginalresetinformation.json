@@ -1,9 +1,9 @@
 {
- "Base/Buttons/Button1/Button1": "オリジナルストーリー",
- "Base/Buttons/Button2/Button2": "閉じる",
- "Base/Point/Text": "挑戦ポイント",
- "Base/Text": "リセットされるまで",
- "Base/Title/SubTitleText": "- INFORMATION -",
- "Base/Title/TitleText": "お知らせ",
- "Base/WarningText": "『挑戦ポイント』は1週間ごとにリセットされます"
+ "Base/Buttons/Button1/Button1": "Original Story",
+ "Base/Buttons/Button2/Button2": "Close",
+ "Base/Point/Text": "Challenge Points",
+ "Base/Text": "Until reset",
+ "Base/Title/SubTitleText": "- お知らせ -",
+ "Base/Title/TitleText": "Notices",
+ "Base/WarningText": "\"Challenge Points\" reset every week"
 }

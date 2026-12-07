@@ -1,6 +1,6 @@
 {
- "Base/Button/Button/Button": "閉じる",
- "Base/InnerBase/Message/Text": "全体奪還率が<color=#13bf86>最大</color>になりました！",
- "Base/Title/SubTitleText": "- RECAPTURE RATE NOTICE -",
- "Base/Title/TitleText": "全体奪還率の確認"
+ "Base/Button/Button/Button": "Close",
+ "Base/InnerBase/Message/Text": "The overall recapture rate reached <color=#13bf86>MAX</color>!",
+ "Base/Title/SubTitleText": "- 全体奪還率の確認 -",
+ "Base/Title/TitleText": "Check Overall Recapture Rate"
 }

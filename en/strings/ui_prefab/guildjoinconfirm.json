@@ -1,11 +1,11 @@
 {
- "Base/Base/Buttons/Button1/Text": "申請する",
- "Base/Base/Buttons/Button2/Text": "キャンセル",
- "Base/Base/Comment/Text": "よろしくお願いします。",
- "Base/Base/Label": "組織の紹介文",
- "Base/Base/Message": "【組織名】\nに対して<color=#FF0060>加入申請</color>を行います。",
- "Base/NoJoinRequest/Button/Text": "閉じる",
- "Base/NoJoinRequest/Message": "申請中の組織はありません。",
- "Base/Title/SubTitleText": "- REQUEST APPLICATION -",
- "Base/Title/TitleText": "加入申請"
+ "Base/Base/Buttons/Button1/Text": "Apply",
+ "Base/Base/Buttons/Button2/Text": "Cancel",
+ "Base/Base/Comment/Text": "Nice to meet you.",
+ "Base/Base/Label": "Organization Description",
+ "Base/Base/Message": "Send a <color=#FF0060>join request</color> to\n[Organization Name].",
+ "Base/NoJoinRequest/Button/Text": "Close",
+ "Base/NoJoinRequest/Message": "No pending organizations.",
+ "Base/Title/SubTitleText": "- 加入申請 -",
+ "Base/Title/TitleText": "Join Request"
 }

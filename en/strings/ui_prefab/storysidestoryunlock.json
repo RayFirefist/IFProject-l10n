@@ -1,7 +1,7 @@
 {
- "Base/BottomText": "該当キャラクター",
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/STR_TOP_TEXT": "該当キャラクターの中から1体のCPランクを上げることで\n\rサイドストーリーが解放されます",
- "Base/Title/SubTitleText": "- UNLOCK CONDITIONS -",
- "Base/Title/TitleText": "解放条件キャラクター"
+ "Base/BottomText": "Eligible Characters",
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/STR_TOP_TEXT": "Raise the CP Rank of one of the eligible characters\nto unlock the side story",
+ "Base/Title/SubTitleText": "- 解放条件キャラクター -",
+ "Base/Title/TitleText": "Unlock Condition Characters"
 }

@@ -1,14 +1,14 @@
 {
- "DifficultsBase/Title/Title/DifficultsText": "ダンジョンの名前ダンジョンの名前\n<color=\"#5370ec\">Normal</color>",
- "DifficultsBase/Title/Title/DungeonNameText": "ダンジョンの名前ダンジョンの名前",
+ "DifficultsBase/Title/Title/DifficultsText": "Dungeon Name Dungeon Name\n<color=\"#5370ec\">Normal</color>",
+ "DifficultsBase/Title/Title/DungeonNameText": "Dungeon Name Dungeon Name",
  "FooterInfo/Stamina/Label/ChallengeCount": "<color=\"#ff0060\">0</color>/2",
- "FooterInfo/Stamina/Label/Text": "残り挑戦回数",
- "RegulationInfo /RuleText": "ルールの詳細が入ります。\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n１２３４５６７８９０１２３４５６７８９０１２３４５\n\n",
- "RegulationInfo /Title/Text": "特殊ルール：ここにルールが入ります",
- "TicketButtons/BoostTicket/Points/Label/Text": "所持数",
- "TicketButtons/BoostTicket/RewardTicket/Label": "報酬2倍チケットを使用する",
- "TicketButtons/CampaignBadge/BadgeBG/Text01": "MC<color=#FF0060>2倍</color>キャンペーン実施中",
- "TicketButtons/CampaignBadge/BadgeBG/Text02": "チケット使用で獲得MC合計<color=#FF0060>3倍</color>！",
- "TicketButtons/ClearTicket/Points/Label/Text": "所持数",
- "TicketButtons/ClearTicket/SkipTicket/Label": "仮想試練クリアチケットを使用する"
+ "FooterInfo/Stamina/Label/Text": "Challenges Left",
+ "RegulationInfo /RuleText": "Rule details go here.\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345\n1234567890123456789012345",
+ "RegulationInfo /Title/Text": "Special Rule: Rules go here",
+ "TicketButtons/BoostTicket/Points/Label/Text": "Owned",
+ "TicketButtons/BoostTicket/RewardTicket/Label": "Use Double Reward Ticket",
+ "TicketButtons/CampaignBadge/BadgeBG/Text01": "MC <color=#FF0060>x2</color> Campaign in progress",
+ "TicketButtons/CampaignBadge/BadgeBG/Text02": "Use a ticket to get <color=#FF0060>3x</color> total MC!",
+ "TicketButtons/ClearTicket/Points/Label/Text": "Owned",
+ "TicketButtons/ClearTicket/SkipTicket/Label": "Use Virtual Trial Clear Ticket"
 }

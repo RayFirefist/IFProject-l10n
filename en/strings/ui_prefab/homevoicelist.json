@@ -1,7 +1,7 @@
 {
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button3/Button3": "キャンセル",
- "Base/Title/SubTitleText": "- VOICE PLAYBACK -",
- "Base/Title/TitleText": "ボイス",
- "Base/Title2/TitleText": "リストをタップするとボイスが再生されます"
+ "Base/Buttons/Button3/Button3": "Cancel",
+ "Base/Title/SubTitleText": "- ボイス -",
+ "Base/Title/TitleText": "Voice",
+ "Base/Title2/TitleText": "Tap the list to play the voice"
 }

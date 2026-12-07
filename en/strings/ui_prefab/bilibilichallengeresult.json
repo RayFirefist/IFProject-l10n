@@ -1,7 +1,7 @@
 {
- "Base/BottomWarning/Text": "ゲコ太石はプレゼントボックスへ送られます",
- "Base/CloseButton/Button": "閉じる",
- "Base/Text": "以下の景品を獲得しました！",
- "Base/Title/SubTitleText": "- RESULT -",
- "Base/Title/TitleText": "獲得景品一覧"
+ "Base/BottomWarning/Text": "Gekota Stones will be sent to the Present Box",
+ "Base/CloseButton/Button": "Close",
+ "Base/Text": "You obtained the following prizes!",
+ "Base/Title/SubTitleText": "- 獲得景品一覧 -",
+ "Base/Title/TitleText": "Prizes Obtained"
 }

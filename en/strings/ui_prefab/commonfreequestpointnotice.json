@@ -1,11 +1,11 @@
 {
- "Base/Buttons/Button1/Button1": "協力クエストへ",
- "Base/Buttons/Button2/Button2": "閉じる",
- "Base/CheckBox/Label": "今後表示しない",
- "Base/FreeQuestPointDetail/GaugeBase/Text": "挑戦回数:",
- "Base/FreeQuestPointDetail/Warning/WarningText": "回数が上限に達しています",
- "Base/InnerBase/Message": "挑戦回数が上限に達しています\n\rこれ以上ポイントを貯めることはできません",
- "Base/InnerBase/Message2": "挑戦回数が増加しました\n\rフリークエストに挑戦できます",
- "Base/Title/SubTitleText": "- MESSAGE -",
- "Base/Title/TitleText": "メッセージ"
+ "Base/Buttons/Button1/Button1": "To Co-op Quests",
+ "Base/Buttons/Button2/Button2": "Close",
+ "Base/CheckBox/Label": "Don't show again",
+ "Base/FreeQuestPointDetail/GaugeBase/Text": "Challenges:",
+ "Base/FreeQuestPointDetail/Warning/WarningText": "Count limit reached",
+ "Base/InnerBase/Message": "Challenge count is at its limit\nYou can't accumulate any more points",
+ "Base/InnerBase/Message2": "Your challenge count increased\nYou can take on free quests",
+ "Base/Title/SubTitleText": "- メッセージ -",
+ "Base/Title/TitleText": "Message"
 }

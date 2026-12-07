@@ -1,6 +1,6 @@
 {
- "Base/Date": "時間前",
- "Base/HistoryDetailButton/Text": "対戦詳細",
- "Base/PlayerLv/Text": "プレイヤーLv.",
- "Base/PrayerName/PlayerNameText": "プレイヤー名７８９０"
+ "Base/Date": "hours ago",
+ "Base/HistoryDetailButton/Text": "Match Details",
+ "Base/PlayerLv/Text": "Player Lv.",
+ "Base/PrayerName/PlayerNameText": "PlayerName7890"
 }

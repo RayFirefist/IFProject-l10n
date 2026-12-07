@@ -1,6 +1,6 @@
 {
- "Base/Combo/Num": "6COMBOで物異攻Upx2.0！ 物異防Upx2.0！",
- "Base/ForceButton/Text": "開始",
- "Base/Info": "プレイヤー検索中...",
- "Button/Text": "キャンセル"
+ "Base/Combo/Num": "6 COMBO: Phys/Esper ATK Up x2.0! Phys/Esper DEF Up x2.0!",
+ "Base/ForceButton/Text": "Start",
+ "Base/Info": "Searching for players...",
+ "Button/Text": "Cancel"
 }

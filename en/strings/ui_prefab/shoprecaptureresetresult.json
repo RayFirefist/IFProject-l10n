@@ -1,9 +1,9 @@
 {
- "Base/Buttons/CloseButton/Text": "閉じる",
- "Base/InnerBase/Base/ConsumeMoney/Label": "所持数",
- "Base/InnerBase/Base/GetMoney/Label": "所持数",
- "Base/InnerBase/Message": "奪還コインをリセットして、組織コインに変換しました。",
- "Base/Title/SubTitleText": "- EVENTCOIN EXCHANGE -",
- "Base/Title/TitleText": "奪還コインのリセットと変換完了",
- "Base/Warning/WarningText": "組織コインの超過分の組織コインは破棄されました。"
+ "Base/Buttons/CloseButton/Text": "Close",
+ "Base/InnerBase/Base/ConsumeMoney/Label": "Owned",
+ "Base/InnerBase/Base/GetMoney/Label": "Owned",
+ "Base/InnerBase/Message": "Your Recapture Coins were reset and converted into Organization Coins.",
+ "Base/Title/SubTitleText": "- 奪還コインのリセットと変換完了 -",
+ "Base/Title/TitleText": "Recapture Coin Reset and Conversion Complete",
+ "Base/Warning/WarningText": "Organization Coins over the limit were discarded."
 }

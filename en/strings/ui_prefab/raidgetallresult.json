@@ -1,9 +1,9 @@
 {
- "Base/CloseBtn/Label": "閉じる",
- "Base/DetailBtn/Label": "内訳詳細",
- "Base/ListBase/EXPGet/Text": "プレイヤーEXP",
- "Base/ListBase/MCGet/Text": "獲得数",
+ "Base/CloseBtn/Label": "Close",
+ "Base/DetailBtn/Label": "Breakdown Details",
+ "Base/ListBase/EXPGet/Text": "Player EXP",
+ "Base/ListBase/MCGet/Text": "Obtained",
  "Base/Title/DecorationText": "- MESSAGE -",
- "Base/Title/TitleText": "レイドバトルクリア結果",
- "Base/UsedTicket/Text": "使用数"
+ "Base/Title/TitleText": "Raid Battle Clear Result",
+ "Base/UsedTicket/Text": "Used"
 }

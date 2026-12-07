@@ -1,7 +1,7 @@
 {
  "Base/Buttons/Button1/Text": "OK",
- "Base/Buttons/Button2/Text": "閉じる",
- "Base/ScoutList/InnerBase/NoScoutText": "現在スカウトはありません。",
- "Base/Title/SubTitleText": "- SCOUT LIST -",
- "Base/Title/TitleText": "スカウト状況"
+ "Base/Buttons/Button2/Text": "Close",
+ "Base/ScoutList/InnerBase/NoScoutText": "No scouts right now.",
+ "Base/Title/SubTitleText": "- スカウト状況 -",
+ "Base/Title/TitleText": "Scout Status"
 }

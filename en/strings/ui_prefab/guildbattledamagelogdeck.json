@@ -1,6 +1,6 @@
 {
- "Window/Button/Text": "閉じる",
+ "Window/Button/Text": "Close",
  "Window/Title/DecorationText": "- USED TEAM -",
- "Window/Title/TitleText": "挑戦チーム",
- "Window/TotalPower/Text": "チーム総戦力"
+ "Window/Title/TitleText": "Challenge Team",
+ "Window/TotalPower/Text": "Team Combat Power"
 }

@@ -1,11 +1,11 @@
 {
- "Button/BossName": "ボスの名前６７８９０１２３４５",
+ "Button/BossName": "Boss Name 67890 12345",
  "Button/Difficulty/EXTREME/Text": "EXTREME",
  "Button/Difficulty/HARD/Text": "HARD",
  "Button/Difficulty/NORMAL/Text": "NORMAL",
  "Button/Difficulty/VERYHARD/Text": "VERYHARD",
- "Button/HpGauge/Text": "残りHP",
- "Button/PlayerName/Contents/Text": "ユーザー名前7890",
+ "Button/HpGauge/Text": "Remaining HP",
+ "Button/PlayerName/Contents/Text": "User Name 7890",
  "Button/Rank/Label": "Rank",
  "Button/Title/Text": "BATTLE"
 }

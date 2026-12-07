@@ -1,12 +1,12 @@
 {
- "Window/CloseButton/CloseButton": "閉じる",
- "Window/Message": "入れ替えたいチームを２つ選択して下さい。",
- "Window/Team1/Title": "チーム１",
- "Window/Team1/TotalPower/Text": "チーム総戦力",
- "Window/Team2/Title": "チーム2",
- "Window/Team2/TotalPower/Text": "チーム総戦力",
- "Window/Team3/Title": "チーム3",
- "Window/Team3/TotalPower/Text": "チーム総戦力",
- "Window/Title/SubTitleText": "- TEAM CHANGE -",
- "Window/Title/TitleText": "チーム入れ替え"
+ "Window/CloseButton/CloseButton": "Close",
+ "Window/Message": "Select the two teams you want to swap.",
+ "Window/Team1/Title": "Team 1",
+ "Window/Team1/TotalPower/Text": "Team Combat Power",
+ "Window/Team2/Title": "Team 2",
+ "Window/Team2/TotalPower/Text": "Team Combat Power",
+ "Window/Team3/Title": "Team 3",
+ "Window/Team3/TotalPower/Text": "Team Combat Power",
+ "Window/Title/SubTitleText": "- チーム入れ替え -",
+ "Window/Title/TitleText": "Swap Teams"
 }

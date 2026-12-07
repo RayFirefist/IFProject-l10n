@@ -1,8 +1,8 @@
 {
- "Base/BoughtOverlay/Limit/LimitText": "これ以上\n\r交換できません",
- "Base/BoughtOverlay/Limit02/LimitText": "本日はこれ以上\n\r交換できません",
- "Base/BoughtOverlay/NotEnough/Text": "MCが\n不足しています",
- "Base/Buy/Text": "交換",
- "Base/HaveBG/HaveTitle": "所持数:",
- "Base/LimitBadge/Text": "8888回限定"
+ "Base/BoughtOverlay/Limit/LimitText": "No more\n\rexchanges possible",
+ "Base/BoughtOverlay/Limit02/LimitText": "You can't exchange\nany more today",
+ "Base/BoughtOverlay/NotEnough/Text": "Not enough\nMC",
+ "Base/Buy/Text": "Exchange",
+ "Base/HaveBG/HaveTitle": "Owned:",
+ "Base/LimitBadge/Text": "Limited to 8888 times"
 }

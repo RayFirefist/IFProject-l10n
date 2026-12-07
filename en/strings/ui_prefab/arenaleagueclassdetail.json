@@ -1,6 +1,6 @@
 {
- "Base/CloseBtn/CloseBtn": "閉じる",
- "Base/Text": "クラス獲得条件",
- "Base/Title/SubTitleText": "- CLASS INFOMATION -",
- "Base/Title/TitleText": "クラス詳細"
+ "Base/CloseBtn/CloseBtn": "Close",
+ "Base/Text": "Class Requirements",
+ "Base/Title/SubTitleText": "- クラス詳細 -",
+ "Base/Title/TitleText": "Class Details"
 }

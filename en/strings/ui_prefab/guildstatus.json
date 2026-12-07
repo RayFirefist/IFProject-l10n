@@ -1,15 +1,15 @@
 {
- "Base/Badge/1LineBase/BadgeBG/BadgeText": "開催中！",
- "Base/Buttons/Button1/Text": "申請する",
- "Base/Buttons/Button2/Text": "キャンセル",
- "Base/GuildAttendanceBonusButton/Text": "組織出席ボーナス",
- "Base/Title/SubTitleText": "- GUILD INFORMATION -",
- "Base/Title/TitleText": "組織情報",
- "Base/VerticalGroup/Contents/HistoryBase/InnerBase/HistoryEmpty": "戦歴はありません",
- "Base/VerticalGroup/Contents/InformationBase/Comment/Label": "組織からのコメント",
+ "Base/Badge/1LineBase/BadgeBG/BadgeText": "Now Open!",
+ "Base/Buttons/Button1/Text": "Apply",
+ "Base/Buttons/Button2/Text": "Cancel",
+ "Base/GuildAttendanceBonusButton/Text": "Organization Attendance Bonus",
+ "Base/Title/SubTitleText": "- 組織情報 -",
+ "Base/Title/TitleText": "Organization Info",
+ "Base/VerticalGroup/Contents/HistoryBase/InnerBase/HistoryEmpty": "No battle history",
+ "Base/VerticalGroup/Contents/InformationBase/Comment/Label": "Comment from the Organization",
  "Base/VerticalGroup/Contents/InformationBase/Comment/Text": "WWWWWWWWWW\nWWWWWWWWWW\nWWWWWWWWWW\nWWWWWWWWWW",
- "Base/VerticalGroup/Contents/Tabs/Tab1/Text": "組織",
- "Base/VerticalGroup/Contents/Tabs/Tab2/Text": "メンバー",
- "Base/VerticalGroup/Contents/Tabs/Tab3/Text": "戦歴",
- "Base/VerticalGroup/Message": "【組織名】に対して<color=#FF0060>加入申請</color>を行います。"
+ "Base/VerticalGroup/Contents/Tabs/Tab1/Text": "Organization",
+ "Base/VerticalGroup/Contents/Tabs/Tab2/Text": "Members",
+ "Base/VerticalGroup/Contents/Tabs/Tab3/Text": "Battle History",
+ "Base/VerticalGroup/Message": "Send a <color=#FF0060>join request</color> to [Organization Name]."
 }

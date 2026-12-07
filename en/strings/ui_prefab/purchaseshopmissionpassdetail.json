@@ -1,8 +1,8 @@
 {
- "Base/BottomButtons/Button/Button3": "閉じる",
- "Base/InnerBase/MissionNoneMessage": "追加するミッションはありません。",
- "Base/Title/SubTitleText": "- SHOP DETAILS -",
- "Base/Title/TitleText": "「デイリーボーナスミッションパス」の詳細",
- "Base/Top/CellBase01/Label": "追加されるデイリーミッション",
- "Base/Top/CellBase02/Num": "報酬"
+ "Base/BottomButtons/Button/Button3": "Close",
+ "Base/InnerBase/MissionNoneMessage": "There are no missions to be added.",
+ "Base/Title/SubTitleText": "- 「デイリーボーナスミッションパス」の詳細 -",
+ "Base/Title/TitleText": "About the \"Daily Bonus Mission Pass\"",
+ "Base/Top/CellBase01/Label": "Daily Missions Added",
+ "Base/Top/CellBase02/Num": "Rewards"
 }

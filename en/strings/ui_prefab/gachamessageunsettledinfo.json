@@ -1,8 +1,8 @@
 {
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/InnerBase/Layout /Message": "結果が未確定のガチャがあります\n結果の確定または引き直しを行ってください",
- "Base/InnerBase/Layout /Warning/WarningText": "※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます\n※引き直し可能回数が0になるまで再度抽選に挑戦することができます",
- "Base/Title/SubTitleText": "- INFORMATION -",
- "Base/Title/TitleText": "ガチャ"
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/InnerBase/Layout /Message": "You have a gacha with an unconfirmed result\nPlease confirm the result or redraw",
+ "Base/InnerBase/Layout /Warning/WarningText": "* You can draw again until the number of redraws left reaches 0\n* You can draw again until the number of redraws left reaches 0\n* You can draw again until the number of redraws left reaches 0\n* You can draw again until the number of redraws left reaches 0\n* You can draw again until the number of redraws left reaches 0",
+ "Base/Title/SubTitleText": "- ガチャ -",
+ "Base/Title/TitleText": "Gacha"
 }

@@ -1,8 +1,8 @@
 {
- "Base/Buttons/Button/Button": "閉じる",
- "Base/OrderBtn/OrderLabel": "昇順 ",
- "Base/SortButton/Text": "ソート",
+ "Base/Buttons/Button/Button": "Close",
+ "Base/OrderBtn/OrderLabel": "Ascending ",
+ "Base/SortButton/Text": "Sort",
  "Base/Title[0]/DecorationText": "- ORGANIZATION NICK NAME LIST -",
- "Base/Title[0]/TitleText": "組織異名一覧",
- "Base/Title[1]/TitleText": "現在の組織異名"
+ "Base/Title[0]/TitleText": "Organization Title List",
+ "Base/Title[1]/TitleText": "Current Organization Title"
 }

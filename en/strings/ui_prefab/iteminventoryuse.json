@@ -1,11 +1,11 @@
 {
- "Base/Buttons/Button1/Button1": "使用",
- "Base/Buttons/Button3/Button3": "キャンセル",
+ "Base/Buttons/Button1/Button1": "Use",
+ "Base/Buttons/Button3/Button3": "Cancel",
  "Base/InnerBase/Buttons/MaxBtn/Text": "MAX",
  "Base/InnerBase/Buttons/MinusBtn/Text": "ー",
- "Base/InnerBase/Buttons/ResetBtn/Text": "リセット",
- "Base/InnerBase/HaveItem/Label/Text": "所持数",
- "Base/MessageText": "以下のアイテムを 使用 しますか？",
- "Base/Title/SubTitleText": "- CONFIRMATION -",
- "Base/Title/TitleText": "アイテム使用確認"
+ "Base/InnerBase/Buttons/ResetBtn/Text": "Reset",
+ "Base/InnerBase/HaveItem/Label/Text": "Owned",
+ "Base/MessageText": "Use the following items?",
+ "Base/Title/SubTitleText": "- アイテム使用確認 -",
+ "Base/Title/TitleText": "Item Use Confirmation"
 }

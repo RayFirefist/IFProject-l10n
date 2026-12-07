@@ -1,7 +1,7 @@
 {
- "RightRectScaler/List/DurationText/Remain": "あと◯◯時間",
- "RightRectScaler/List/DurationText/Text": "交換可能期間 ：",
- "RightRectScaler/List/InnerBase/Empty": "開放されていないショップです。\n開放後にラインナップが表示されます。",
- "RightRectScaler/List/WarningText/Text_01": "「ジュース」は期限付きのアイテムです。",
- "RightRectScaler/List/WarningText/Text_02": "キャンペーンが終了すると破棄されますのでご注意ください。"
+ "RightRectScaler/List/DurationText/Remain": "○○ hours left",
+ "RightRectScaler/List/DurationText/Text": "Exchange period :",
+ "RightRectScaler/List/InnerBase/Empty": "This shop has not been unlocked yet.\nThe lineup will be shown once it is unlocked.",
+ "RightRectScaler/List/WarningText/Text_01": "\"Juice\" is a time-limited item.",
+ "RightRectScaler/List/WarningText/Text_02": "It will be discarded when the campaign ends, so please be careful."
 }

@@ -1,9 +1,9 @@
 {
- "Base/Buttons/Button1/Button1": "オリジナルストーリー",
- "Base/Buttons/Button2/Button2": "閉じる",
- "Base/CheckBox/Label": "本日は表示しない",
- "Base/InnerBase/Message": "挑戦ポイントが増加しました\nオリジナルストーリーに挑戦できます",
- "Base/Point/Text": "挑戦ポイント",
- "Base/Title/SubTitleText": "- TRY POINT UPDATES -",
- "Base/Title/TitleText": "挑戦ポイント更新通知"
+ "Base/Buttons/Button1/Button1": "Original Story",
+ "Base/Buttons/Button2/Button2": "Close",
+ "Base/CheckBox/Label": "Don't show today",
+ "Base/InnerBase/Message": "Challenge Points increased\nYou can take on the original story",
+ "Base/Point/Text": "Challenge Points",
+ "Base/Title/SubTitleText": "- 挑戦ポイント更新通知 -",
+ "Base/Title/TitleText": "Challenge Points Update Notice"
 }

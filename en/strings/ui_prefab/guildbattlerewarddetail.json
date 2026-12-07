@@ -1,6 +1,6 @@
 {
- "Base/BackBtn/Label": "戻る",
- "Base/Information": "ボスを撃破した際に、組織メンバー全員が獲得できる報酬です。",
+ "Base/BackBtn/Label": "Back",
+ "Base/Information": "Rewards all organization members get when a boss is defeated.",
  "Base/Title/DecorationText": "- REWARDS -",
- "Base/Title/TitleText": "撃破報酬一覧"
+ "Base/Title/TitleText": "Defeat Reward List"
 }

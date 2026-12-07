@@ -1,9 +1,9 @@
 {
- "Base/Btn/FollowBtn/STR_FOLLOW": "フォロー",
- "Base/Btn/ReleaseBtn/STR_RELEASE": "解除",
- "Base/LastPlay/PointNum": "23時間前",
- "Base/LastPlay/STR_LAST_PLAY": "最終プレイ:",
- "Base/PlayerLv/STR_PLAYER_LV": "プレイヤーLv.",
- "Base/PlayerTotalPower/STR_PLAYER_POWER": "チーム総戦力",
- "Base/PrayerName/PlayerNameText": "プレイヤー名７８９０"
+ "Base/Btn/FollowBtn/STR_FOLLOW": "Follow",
+ "Base/Btn/ReleaseBtn/STR_RELEASE": "Release",
+ "Base/LastPlay/PointNum": "23 hours ago",
+ "Base/LastPlay/STR_LAST_PLAY": "Last Played:",
+ "Base/PlayerLv/STR_PLAYER_LV": "Player Lv.",
+ "Base/PlayerTotalPower/STR_PLAYER_POWER": "Team Combat Power",
+ "Base/PrayerName/PlayerNameText": "PlayerName7890"
 }

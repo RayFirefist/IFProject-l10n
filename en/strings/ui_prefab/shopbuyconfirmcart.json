@@ -1,10 +1,10 @@
 {
- "Base/Bottom/Caution/WarningText/Text": "所持上限を超える場合はプレゼントボックスに送られます",
- "Base/Bottom/Consumption/Money/HaveLabel": "所持数",
+ "Base/Bottom/Caution/WarningText/Text": "Items over your holding limit will be sent to the Present Box",
+ "Base/Bottom/Consumption/Money/HaveLabel": "Owned",
  "Base/Buttons/Button1/Button1": "OK",
- "Base/Buttons/Button2/Button2": "キャンセル",
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/Message": "試練コイン×<color=#5370EC>99,999,999</color>を消費して、以下のアイテムと交換しますか？",
- "Base/Title/SubTtileText": "- EXCHANGE CONFIRMATION -",
- "Base/Title/TitleText": "まとめて交換確認"
+ "Base/Buttons/Button2/Button2": "Cancel",
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/Message": "Spend Trial Coins ×<color=#5370EC>99,999,999</color> to exchange for the following items?",
+ "Base/Title/SubTtileText": "- まとめて交換確認 -",
+ "Base/Title/TitleText": "Bulk Exchange Confirmation"
 }

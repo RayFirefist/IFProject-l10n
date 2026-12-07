@@ -1,5 +1,5 @@
 {
- "Window/CloseButton/Text": "閉じる",
+ "Window/CloseButton/Text": "Close",
  "Window/Title/DecorationText": "- POINT DETAIL -",
- "Window/Title/TitleText": "バトルポイント"
+ "Window/Title/TitleText": "Battle Points"
 }

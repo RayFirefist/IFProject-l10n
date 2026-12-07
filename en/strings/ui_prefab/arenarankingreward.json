@@ -1,8 +1,8 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/Tabs/Tab1/Text": "デイリー報酬",
- "Window/Tabs/Tab2/Text": "ベストランク報酬",
- "Window/Tabs/Tab3/Text": "防衛報酬",
+ "Window/Button/Text": "Close",
+ "Window/Tabs/Tab1/Text": "Daily Rewards",
+ "Window/Tabs/Tab2/Text": "Best Rank Reward",
+ "Window/Tabs/Tab3/Text": "Defense Reward",
  "Window/Title/DecorationText": "-MESSAGE -",
- "Window/Title/TitleText": "報酬一覧"
+ "Window/Title/TitleText": "Reward List"
 }

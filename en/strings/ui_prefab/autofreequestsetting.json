@@ -1,12 +1,12 @@
 {
- "Base/Buttons/Button1/Button1": "マッチング開始",
- "Base/Buttons/Button2/Button2": "キャンセル",
- "Base/CheckBox/Label": "他のプレイヤーがいなくても挑戦を開始する",
+ "Base/Buttons/Button1/Button1": "Start Matching",
+ "Base/Buttons/Button2/Button2": "Cancel",
+ "Base/CheckBox/Label": "Start the challenge even without other players",
  "Base/InnerBase/Buttons/MaxBtn/Text": "MAX",
  "Base/InnerBase/Buttons/MinusBtn/Text": "ー",
- "Base/InnerBase/Buttons/ResetBtn/Text": "リセット",
- "Base/InnerBase/FreeQuestPointDetail/Text": "挑戦回数:",
- "Base/Message": "フルオートで連続挑戦できます。\n連続挑戦回数を設定してください。",
- "Base/Title/SubTitleText": "- CONTINUOUS BATTLE SETTINGS -",
- "Base/Title/TitleText": "連続共闘設定"
+ "Base/InnerBase/Buttons/ResetBtn/Text": "Reset",
+ "Base/InnerBase/FreeQuestPointDetail/Text": "Challenges:",
+ "Base/Message": "You can challenge continuously on full auto.\nSet the number of consecutive challenges.",
+ "Base/Title/SubTitleText": "- 連続共闘設定 -",
+ "Base/Title/TitleText": "Consecutive Co-op Settings"
 }

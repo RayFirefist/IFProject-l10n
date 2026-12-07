@@ -1,5 +1,5 @@
 {
- "Base/Button/Button/Button2": "閉じる",
- "Base/Title/SubTitleText": "- ENEMY INFO -",
- "Base/Title/TitleText": "出現エネミー"
+ "Base/Button/Button/Button2": "Close",
+ "Base/Title/SubTitleText": "- 出現エネミー -",
+ "Base/Title/TitleText": "Enemies"
 }

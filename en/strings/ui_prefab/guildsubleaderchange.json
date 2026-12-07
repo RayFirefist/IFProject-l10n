@@ -1,7 +1,7 @@
 {
  "Base/Buttons/Button1/Text": "OK",
- "Base/Buttons/Button2/Text": "キャンセル",
- "Base/Title/SubTitleText": "- SUBLEADER CHANGE -",
- "Base/Title/TitleText": "サブリーダー変更",
- "Base/TopText ": "サブリーダーになるメンバーを選択してください。"
+ "Base/Buttons/Button2/Text": "Cancel",
+ "Base/Title/SubTitleText": "- サブリーダー変更 -",
+ "Base/Title/TitleText": "Change Sub-Leader",
+ "Base/TopText ": "Select the member to become Sub-Leader."
 }

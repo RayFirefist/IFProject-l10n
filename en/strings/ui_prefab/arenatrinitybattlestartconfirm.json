@@ -1,13 +1,13 @@
 {
- "Window/Buttons/CancelButton/CancelButton": "キャンセル",
- "Window/Buttons/OKButton/OKButton": "バトル開始",
- "Window/Message": "以下のチームでバトルを開始します。\nよろしいですか？\n",
- "Window/TeamList/Team1/Title": "チーム１",
- "Window/TeamList/Team1/TotalPower/Text": "チーム総戦力",
- "Window/TeamList/Team2/Title": "チーム2",
- "Window/TeamList/Team2/TotalPower/Text": "チーム総戦力",
- "Window/TeamList/Team3/Title": "チーム3",
- "Window/TeamList/Team3/TotalPower/Text": "チーム総戦力",
+ "Window/Buttons/CancelButton/CancelButton": "Cancel",
+ "Window/Buttons/OKButton/OKButton": "Start Battle",
+ "Window/Message": "Start the battle with the following team.\nIs that OK?\n",
+ "Window/TeamList/Team1/Title": "Team 1",
+ "Window/TeamList/Team1/TotalPower/Text": "Team Combat Power",
+ "Window/TeamList/Team2/Title": "Team 2",
+ "Window/TeamList/Team2/TotalPower/Text": "Team Combat Power",
+ "Window/TeamList/Team3/Title": "Team 3",
+ "Window/TeamList/Team3/TotalPower/Text": "Team Combat Power",
  "Window/Title/DecorationText": "- BATTLE START -",
- "Window/Title/TitleText": "バトル開始確認"
+ "Window/Title/TitleText": "Confirm Battle Start"
 }

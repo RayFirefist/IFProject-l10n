@@ -6,8 +6,8 @@
  "Base/PlayerStamina/TotalStamina": "/<color=#525252>00</color>9",
  "Base/Title/TweenTop/SubTutorialBtn/TapArea/SubTutorialButton/Text": "i",
  "Base/Title/TweenTop/Title": "WWWW",
- "GekotaOverlay/Charges": "有償ゲコ太石",
- "GekotaOverlay/FreeCharges": "無償ゲコ太石",
- "PlayerStaminaOverlay/TitleExp": "次のプレイヤーLv.まで",
- "PlayerStaminaOverlay/TitleTime": "スタミナ回復まで残り"
+ "GekotaOverlay/Charges": "Gekota Stones (Paid)",
+ "GekotaOverlay/FreeCharges": "Gekota Stones (Free)",
+ "PlayerStaminaOverlay/TitleExp": "Until next Player Lv.",
+ "PlayerStaminaOverlay/TitleTime": "Until stamina recovers"
 }

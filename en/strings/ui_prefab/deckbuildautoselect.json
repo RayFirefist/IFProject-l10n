@@ -1,7 +1,7 @@
 {
- "Base/Buttons/BuildButton/Label": "決定",
- "Base/Buttons/CloseButton/Label": "キャンセル",
- "Base/Label": "オススメ編成を適用する枠を選択してください",
- "Base/Title/SubTitleText": "- TEAM AUTO SELECT -",
- "Base/Title/TitleText": "オススメ編成枠選択"
+ "Base/Buttons/BuildButton/Label": "Confirm",
+ "Base/Buttons/CloseButton/Label": "Cancel",
+ "Base/Label": "Select the slot to apply the recommended team to",
+ "Base/Title/SubTitleText": "- オススメ編成枠選択 -",
+ "Base/Title/TitleText": "Select Recommended Team Slot"
 }

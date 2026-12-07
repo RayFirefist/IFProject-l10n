@@ -1,8 +1,8 @@
 {
- "Base/Button/Button1/Button1": "キャンセル",
+ "Base/Button/Button1/Button1": "Cancel",
  "Base/Button/Button2/Button2": "OK",
- "Base/Message": "このプレイヤーから招待を受けます。\nよろしいですか？",
- "Base/Text": "一度招待を受けると、別のプレイヤーから招待を受けられなくなります",
- "Base/Title/SubTitleText": "- INFORMATION -",
- "Base/Title/TitleText": "招待者プレイヤー確認"
+ "Base/Message": "You will accept an invitation from this player.\nIs that OK?",
+ "Base/Text": "Once you accept an invitation, you can't accept one from another player",
+ "Base/Title/SubTitleText": "- 招待者プレイヤー確認 -",
+ "Base/Title/TitleText": "Confirm Inviting Player"
 }

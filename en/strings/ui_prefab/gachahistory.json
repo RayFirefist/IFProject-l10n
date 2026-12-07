@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/Buttons/Button3/Button3": "Close",
  "Base/Title/DecorationText": "- ACQUISITION HISTORY -",
- "Base/Title/TitleText": "獲得履歴",
- "Base/TopText/Text": "※90日以内の直近10回までのガチャ結果を確認できます。"
+ "Base/Title/TitleText": "Pull History",
+ "Base/TopText/Text": "* You can check your last 10 gacha results within the past 90 days."
 }

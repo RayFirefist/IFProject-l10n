@@ -1,6 +1,6 @@
 {
- "ItemList/Title/Text": "メモリーズタイトル",
- "Series/Button1/Label/Label": "エクストラ",
- "Series/Button2/Label/Label": "原作モチーフ\n ストーリー",
- "Series/Button3/Label/Label": "イベント\nストーリー"
+ "ItemList/Title/Text": "Memories Title",
+ "Series/Button1/Label/Label": "Extra",
+ "Series/Button2/Label/Label": "Original Work Motif\n Story",
+ "Series/Button3/Label/Label": "Event\nStory"
 }

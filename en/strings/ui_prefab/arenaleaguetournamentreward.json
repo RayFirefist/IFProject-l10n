@@ -1,7 +1,7 @@
 {
- "Base/CloseBtn/Text": "閉じる",
- "Base/HelpMessage/Text": "報酬はプレゼントボックスに配布済みです。",
+ "Base/CloseBtn/Text": "Close",
+ "Base/HelpMessage/Text": "Rewards have been sent to your Present Box.",
  "Base/InnerBase/Ranking/RankingBase/LowRank": "9999999i",
- "Base/Title/SubTitleText": "- RANKING REWARD -",
- "Base/Title/TitleText": "一部トーナメント ランキング報酬"
+ "Base/Title/SubTitleText": "- 一部トーナメント ランキング報酬 -",
+ "Base/Title/TitleText": "First Division Tournament Ranking Rewards"
 }

@@ -1,6 +1,6 @@
 {
- "Window/Accumulation/Text01": "蓄積値",
- "Window/Accumulation/Text02": "以上",
- "Window/Activate": "スコア＋XX％",
- "Window/Bonus": "ランクA"
+ "Window/Accumulation/Text01": "Accumulated Value",
+ "Window/Accumulation/Text02": "or more",
+ "Window/Activate": "Score +XX%",
+ "Window/Bonus": "Rank A"
 }

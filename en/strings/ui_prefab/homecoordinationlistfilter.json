@@ -1,7 +1,7 @@
 {
     "Panel/Button1/Button1": "OK",
     "Panel/Button2/Button2": "Cancel",
-    "Panel/Title/DecorationText": "- フィルタ・ソート -",
+    "Panel/Title/DecorationText": "- Filter / Sort -",
     "Panel/Title/TitleText": "Filter / Sort",
     "Panel/ToggleRoot/FilterPanel/Panel01/Name/InputField/Placeholder": "Enter character name",
     "Panel/ToggleRoot/FilterPanel/Panel01/Name/Name": "WWWWWWWWWW",

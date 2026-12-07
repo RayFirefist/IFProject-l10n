@@ -1,8 +1,8 @@
 {
- "Base/BottomButtons/CloseButton/Button": "閉じる",
- "Base/GoShopButton/Button1": "ゲコ太石・その他ショップで\n購入する",
- "Base/Schedule/ScheduleText": "販売期限：",
- "Base/Title/SubTitleText": "- SHOP INFORMATION -",
- "Base/Title/TitleText": "ショップからのお知らせ",
- "Base/TopMessage": "新しいミッションパスが販売されています"
+ "Base/BottomButtons/CloseButton/Button": "Close",
+ "Base/GoShopButton/Button1": "Buy at the Gekota Stone &\nOther Shop",
+ "Base/Schedule/ScheduleText": "Sale ends:",
+ "Base/Title/SubTitleText": "- ショップからのお知らせ -",
+ "Base/Title/TitleText": "Notice from the Shop",
+ "Base/TopMessage": "A new Mission Pass is on sale"
 }

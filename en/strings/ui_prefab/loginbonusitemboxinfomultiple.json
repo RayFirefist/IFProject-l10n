@@ -1,6 +1,6 @@
 {
- "Base/CloseButton/Button": "閉じる",
- "Base/ItemText": "このアイテムボックスは、以下のアイテムセットの中から1つを選択して交換できます",
- "Base/Title/SubTitleText": "- ITEM BOX -",
- "Base/Title/TitleText": "アイテムボックス"
+ "Base/CloseButton/Button": "Close",
+ "Base/ItemText": "You can choose one of the following item sets to exchange this item box for",
+ "Base/Title/SubTitleText": "- アイテムボックス -",
+ "Base/Title/TitleText": "Item Box"
 }

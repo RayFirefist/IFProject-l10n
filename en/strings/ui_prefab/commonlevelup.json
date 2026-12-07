@@ -1,9 +1,9 @@
 {
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/InnerBase/CautionMessage": "スタミナが超過するため、プレゼントボックスに送られます。",
- "Base/InnerBase/Message": "スタミナが回復しました。",
- "Base/InnerBase/PlayerLvLabel/Text": "プレイヤーLv.\n",
- "Base/InnerBase/StaminaLabel/Text": "スタミナ最大値",
- "Base/Title/SubTitleText": "- PLAYER LV. UP -",
- "Base/Title/TitleText": "プレイヤーLv.アップ"
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/InnerBase/CautionMessage": "Stamina would exceed the limit, so it will be sent to the Present Box.",
+ "Base/InnerBase/Message": "Stamina recovered.",
+ "Base/InnerBase/PlayerLvLabel/Text": "Player Lv.\n",
+ "Base/InnerBase/StaminaLabel/Text": "Max Stamina",
+ "Base/Title/SubTitleText": "- プレイヤーLv.アップ -",
+ "Base/Title/TitleText": "Player Lv. Up"
 }

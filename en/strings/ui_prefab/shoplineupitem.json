@@ -1,4 +1,4 @@
 {
- "Base/BoughtOverlay/Limit/LimitText": "これ以上\n\r交換できません",
- "Base/Buy/Text": "交換"
+ "Base/BoughtOverlay/Limit/LimitText": "No more\n\rexchanges possible",
+ "Base/Buy/Text": "Exchange"
 }

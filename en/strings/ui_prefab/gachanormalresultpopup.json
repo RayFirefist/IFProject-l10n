@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button3/Button3": "閉じる",
+ "Base/Buttons/Button3/Button3": "Close",
  "Base/Title/DecorationText": "- NORMAL GACHA RESULT -",
- "Base/Title/TitleText": "ノーマルガチャ結果",
- "Base/TopText/Text": "ノーマルガチャを10回まわしてアイテムを獲得しました\n"
+ "Base/Title/TitleText": "Normal Gacha Results",
+ "Base/TopText/Text": "You pulled the Normal Gacha 10 times and obtained items\n"
 }

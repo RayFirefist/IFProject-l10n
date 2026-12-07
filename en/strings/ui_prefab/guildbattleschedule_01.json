@@ -1,7 +1,7 @@
 {
- "Base/BackBtn/Label": "戻る",
- "Base/BottomWarning/HealCountText": "各デイリーの集計期間は当日5:00～翌4：59までとなります\n予告なく変更になる場合があります",
- "Base/Schedule/DateTime": "開催期間 2020/12/31 00:00～2020/12/31 00:00",
+ "Base/BackBtn/Label": "Back",
+ "Base/BottomWarning/HealCountText": "Each daily tally period runs from 5:00 that day to 4:59 the next day\nSubject to change without notice",
+ "Base/Schedule/DateTime": "Event Period 2020/12/31 00:00 ~ 2020/12/31 00:00",
  "Base/Title/DecorationText": "- SCHEDULE -",
- "Base/Title/TitleText": "第１回 組織戦線 スケジュール"
+ "Base/Title/TitleText": "Organization Front Round 1 Schedule"
 }

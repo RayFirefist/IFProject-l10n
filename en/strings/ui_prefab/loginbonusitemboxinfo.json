@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button1/Button1": "閉じる",
- "Base/ItemText": "以下のアイテムセットに交換できます",
- "Base/Title/SubTitleText": "- ITEM BOX -",
- "Base/Title/TitleText": "アイテムボックス"
+ "Base/Buttons/Button1/Button1": "Close",
+ "Base/ItemText": "You can exchange for the following item set",
+ "Base/Title/SubTitleText": "- アイテムボックス -",
+ "Base/Title/TitleText": "Item Box"
 }

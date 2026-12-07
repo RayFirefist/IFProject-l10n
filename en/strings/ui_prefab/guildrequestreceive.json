@@ -1,9 +1,9 @@
 {
- "Base/BottomWarning/HealCount/HealCountText": "所持上限のためプレゼントボックスへ送られました。",
- "Base/Buttons/CancelButton/CancelButtonText": "閉じる",
- "Base/InnerBase/CostBase/PointCost/Label/Text": "スタミナ",
- "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "スタミナ",
- "Base/InnerBase/Message": "リクエストを達成してスタミナを獲得しました。",
- "Base/Title/SubTitleText": "- RECEIVED -",
- "Base/Title/TitleText": "リクエスト完了"
+ "Base/BottomWarning/HealCount/HealCountText": "Sent to the Present Box because you reached the possession limit.",
+ "Base/Buttons/CancelButton/CancelButtonText": "Close",
+ "Base/InnerBase/CostBase/PointCost/Label/Text": "Stamina",
+ "Base/InnerBase/CostBase/PointCost/LabelHealed/Text": "Stamina",
+ "Base/InnerBase/Message": "You completed the request and earned stamina.",
+ "Base/Title/SubTitleText": "- リクエスト完了 -",
+ "Base/Title/TitleText": "Request Complete"
 }

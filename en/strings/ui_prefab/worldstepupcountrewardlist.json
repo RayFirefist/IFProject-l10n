@@ -1,5 +1,5 @@
 {
- "Base/CloseButton/Button": "閉じる",
- "Base/Title/SubTitleText": "- REWARD LIST -",
- "Base/Title/TitleText": "報酬一覧"
+ "Base/CloseButton/Button": "Close",
+ "Base/Title/SubTitleText": "- 報酬一覧 -",
+ "Base/Title/TitleText": "Reward List"
 }

@@ -1,11 +1,11 @@
 {
- "Base/BottomBox/PointNum/HaveLabel": "挑戦ポイント",
- "Base/BottomBox/StaminaNum/HaveLabel": "スタミナ",
- "Base/BottomBox/TicketNum/HaveLabel": "チケット",
- "Base/CancelBtn/Label": "キャンセル",
+ "Base/BottomBox/PointNum/HaveLabel": "Challenge Points",
+ "Base/BottomBox/StaminaNum/HaveLabel": "Stamina",
+ "Base/BottomBox/TicketNum/HaveLabel": "Tickets",
+ "Base/CancelBtn/Label": "Cancel",
  "Base/ConfirmBtn/Label": "OK",
- "Base/Title/SubTitleText": "- MESSAGE -",
- "Base/Title/TitleText": "クエストクリアチケット選択\r",
- "Base/TopBox/Text[0]": "チケット使用枚数",
+ "Base/Title/SubTitleText": "- クエストクリアチケット選択 -",
+ "Base/Title/TitleText": "Select Quest Clear Ticket\r",
+ "Base/TopBox/Text[0]": "Tickets Used",
  "Base/TopBox/Text[1]": "You can use up to 99 tickets at once."
 }

@@ -1,11 +1,11 @@
 {
- "Base/Button/Button": "閉じる",
- "Base/Information/Text": "既に入手済みのキャラは覚醒結晶として交換できます",
+ "Base/Button/Button": "Close",
+ "Base/Information/Text": "Characters you already own can be exchanged for Awakening Crystals",
  "Base/Title/DecorationText": "- MEDAL EXCHANGE -",
- "Base/Title/TitleText": "ゲコ太メダル交換",
- "Base/Top/2Banners/Title/Title": "該当ガチャ",
- "Base/Top/Attention/Label": "注意事項",
- "Base/Top/BannerList/Title/Title": "該当ガチャ",
- "Base/Top/HowToGetIt/Label": "入手方法",
- "Base/Top/Point/PointBase/PointLabel": "所持数\n"
+ "Base/Title/TitleText": "Gekota Medal Exchange",
+ "Base/Top/2Banners/Title/Title": "Applicable Gacha",
+ "Base/Top/Attention/Label": "Notes",
+ "Base/Top/BannerList/Title/Title": "Applicable Gacha",
+ "Base/Top/HowToGetIt/Label": "How to Obtain",
+ "Base/Top/Point/PointBase/PointLabel": "Owned\n"
 }

@@ -1,6 +1,6 @@
 {
- "Base/BoughtOverlay/Limit/LimitText": "これ以上\n\r交換できません",
- "Base/BoughtOverlay/NotEnough/Text": "MCが\n不足しています",
- "Base/Buy/Text": "交換",
- "Base/HaveBG/HaveTitle": "所持数："
+ "Base/BoughtOverlay/Limit/LimitText": "No more\n\rexchanges possible",
+ "Base/BoughtOverlay/NotEnough/Text": "Not enough\nMC",
+ "Base/Buy/Text": "Exchange",
+ "Base/HaveBG/HaveTitle": "Owned:"
 }

@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button3/Button3": "閉じる",
- "Base/Message": "CPランクを上げると報酬を獲得できます",
+ "Base/Buttons/Button3/Button3": "Close",
+ "Base/Message": "Raise your CP Rank to earn rewards",
  "Base/Title/DecorationText": "- CPRANK REWARDLIST -",
- "Base/Title/TitleText": "CPランク報酬一覧"
+ "Base/Title/TitleText": "CP Rank Reward List"
 }

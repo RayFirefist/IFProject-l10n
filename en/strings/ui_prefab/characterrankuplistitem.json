@@ -1,7 +1,7 @@
 {
- "Base/HaveLabel/Text": "所持",
- "Base/ItemDetail": "EXPを99999上昇させる",
- "Base/LookUpOverlay/LookUpBtn/Text": "入手方法",
- "Base/Title/ItemName": "アイテム名前",
- "Base/UseBtn/Text": "使う"
+ "Base/HaveLabel/Text": "Owned",
+ "Base/ItemDetail": "Increases EXP by 99999",
+ "Base/LookUpOverlay/LookUpBtn/Text": "How to Obtain",
+ "Base/Title/ItemName": "Item Name",
+ "Base/UseBtn/Text": "Use"
 }

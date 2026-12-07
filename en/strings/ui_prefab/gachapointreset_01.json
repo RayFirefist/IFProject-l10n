@@ -1,11 +1,11 @@
 {
- "Base/2Banners/Title/Title": "該当ガチャ",
- "Base/BannerList /Title/Title": "該当ガチャ",
- "Base/BottomText": "所持していたゲコ太メダルはｎ個につき、\nアイテム名×ｎ個に変換されました。",
- "Base/Buttons/Button2/Button2": "閉じる",
- "Base/InnerBase/ItemGet/ItemNum/Item": "アイテム名×",
- "Base/InnerBase/Point/HaveLabel": "所持数",
- "Base/Title/SubTitleText": "- MEDAL EXCHANGE -",
- "Base/Title/TitleText": "ゲコ太メダルリセット",
- "Base/TopText": "ガチャが更新されました。\n所持していたゲコ太メダルはリセットされました。"
+ "Base/2Banners/Title/Title": "Applicable Gacha",
+ "Base/BannerList /Title/Title": "Applicable Gacha",
+ "Base/BottomText": "Your Gekota Medals were converted\ninto Item Name x n for every n medals.",
+ "Base/Buttons/Button2/Button2": "Close",
+ "Base/InnerBase/ItemGet/ItemNum/Item": "Item Name ×",
+ "Base/InnerBase/Point/HaveLabel": "Owned",
+ "Base/Title/SubTitleText": "- ゲコ太メダルリセット -",
+ "Base/Title/TitleText": "Gekota Medal Reset",
+ "Base/TopText": "The gacha has been updated.\nYour Gekota Medals were reset."
 }

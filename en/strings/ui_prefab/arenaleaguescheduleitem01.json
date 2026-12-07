@@ -1,7 +1,7 @@
 {
- "Base/Label/Bonus/Bonus1/BonusText": "ボーナス内容",
- "Base/Label/Bonus/Bonus2/BonusText": "ボーナス内容",
- "Base/Label/Bonus/Bonus3/BonusText": "ボーナス内容",
- "Base/Label/Bonus/TextTitle": "マップボーナス",
- "Base/Label/Date/Text": "0000/00/00 00:00 ～ 00/00 00:00まで"
+ "Base/Label/Bonus/Bonus1/BonusText": "Bonus Details",
+ "Base/Label/Bonus/Bonus2/BonusText": "Bonus Details",
+ "Base/Label/Bonus/Bonus3/BonusText": "Bonus Details",
+ "Base/Label/Bonus/TextTitle": "Map Bonus",
+ "Base/Label/Date/Text": "0000/00/00 00:00 ~ 00/00 00:00"
 }

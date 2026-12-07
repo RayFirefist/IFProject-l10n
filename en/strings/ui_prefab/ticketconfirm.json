@@ -1,9 +1,9 @@
 {
- "Base/BottomBox/BossTicketNum/HaveLabel": "所持",
- "Base/BottomBox/TicketNum/HaveLabel": "所持",
- "Base/CancelBtn/Label": "キャンセル",
+ "Base/BottomBox/BossTicketNum/HaveLabel": "Owned",
+ "Base/BottomBox/TicketNum/HaveLabel": "Owned",
+ "Base/CancelBtn/Label": "Cancel",
  "Base/ConfirmBtn/Label": "OK",
- "Base/SubText": "クエストクリアチケットとボスチケットを\r\n消費してクエストを99回クリアします。",
- "Base/Title/SubTitleText": "- MESSAGE -",
- "Base/Title/TitleText": "クエストクリアチケット確認"
+ "Base/SubText": "Consume Quest Clear Tickets and Boss Tickets\r\nto clear the quest 99 times.",
+ "Base/Title/SubTitleText": "- クエストクリアチケット確認 -",
+ "Base/Title/TitleText": "Quest Clear Ticket Confirmation"
 }

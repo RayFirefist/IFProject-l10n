@@ -1,13 +1,13 @@
 {
- "Base/BottomText": "年齢は月単位で数えており、年齢到達月の翌月を満年齢としています。\n未成年の方は購入に法定代理人（両親等）の同意が必要です。",
- "Base/Buttons/Button1/Button1": "閉じる",
- "Base/CenterInnerBase/Labels/Label1/Cost": "１ヵ月　  5,000円まで",
- "Base/CenterInnerBase/Labels/Label1/Text": "16歳未満の未成年",
- "Base/CenterInnerBase/Labels/Label2/Cost": "１ヵ月　30,000円まで",
- "Base/CenterInnerBase/Labels/Label2/Text": "16歳以上の未成年",
- "Base/CenterInnerBase/Labels/Label3/Cost": "制限無し",
- "Base/CenterInnerBase/Labels/Label3/Text": "成年",
- "Base/Title/SubTitleText": "- AGE CONFIRMATION -",
- "Base/Title/TitleText": "生年月の登録",
- "Base/TopText": "登録完了しました。"
+ "Base/BottomText": "Age is counted in months, and you reach your full age in the month after your birthday month.\nMinors need the consent of a legal guardian (parent, etc.) to make purchases.",
+ "Base/Buttons/Button1/Button1": "Close",
+ "Base/CenterInnerBase/Labels/Label1/Cost": "Up to ¥5,000 per month",
+ "Base/CenterInnerBase/Labels/Label1/Text": "Minors under 16",
+ "Base/CenterInnerBase/Labels/Label2/Cost": "Up to ¥30,000 per month",
+ "Base/CenterInnerBase/Labels/Label2/Text": "Minors 16 and over",
+ "Base/CenterInnerBase/Labels/Label3/Cost": "No limit",
+ "Base/CenterInnerBase/Labels/Label3/Text": "Adult",
+ "Base/Title/SubTitleText": "- 生年月の登録 -",
+ "Base/Title/TitleText": "Register Birth Month",
+ "Base/TopText": "Registration complete."
 }

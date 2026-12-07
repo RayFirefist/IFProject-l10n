@@ -1,8 +1,8 @@
 {
  "Btn/CharacterInfo/Ranking/LowRank": "9999999i",
- "Btn/CharacterInfo/UseRate/Text": "使用率",
- "Btn/PlayerInfo/MaximumDamage/Text": "最高ダメージ",
- "Btn/PlayerInfo/MinimumTurn/Text": "最短ターン",
+ "Btn/CharacterInfo/UseRate/Text": "Usage Rate",
+ "Btn/PlayerInfo/MaximumDamage/Text": "Highest Damage",
+ "Btn/PlayerInfo/MinimumTurn/Text": "Fewest Turns",
  "Btn/PlayerInfo/Ranking/Best": "B1024",
  "Btn/PlayerInfo/Ranking/Rank": "1i"
 }

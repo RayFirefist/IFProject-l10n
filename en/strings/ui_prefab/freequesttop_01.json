@@ -1,5 +1,5 @@
 {
- "FreeQuestPointDetail/GaugeBase/Text": "挑戦回数:",
+ "FreeQuestPointDetail/GaugeBase/Text": "Challenges:",
  "FreeQuestPointDetail/InfoBtn/Text": "i",
- "FreeQuestPointDetail/Warning/WarningText": "回数が上限に達しています"
+ "FreeQuestPointDetail/Warning/WarningText": "Count limit reached"
 }

@@ -1,11 +1,11 @@
 {
- "Base/BottomWarning/Text": "個人情報や公序良俗に反する内容は入力しないでください",
- "Base/Buttons/Button1/Button1": "確認する",
- "Base/Buttons/Button3/Button3": "キャンセル",
- "Base/InnerBase/InputField/Placeholder": "タップして入力",
- "Base/Label/NameInfoText": "1文字以上200文字以内",
- "Base/Label/NameLabel": "連絡",
- "Base/TextCount": "(<color=\"#ff0060\">201</color>/200文字)",
- "Base/Title/SubTitleText": "- MESSAGE BOARD -",
- "Base/Title/TitleText": "連絡ボード"
+ "Base/BottomWarning/Text": "Do not enter personal information or content that violates public morals",
+ "Base/Buttons/Button1/Button1": "Confirm",
+ "Base/Buttons/Button3/Button3": "Cancel",
+ "Base/InnerBase/InputField/Placeholder": "Tap to enter",
+ "Base/Label/NameInfoText": "1 to 200 characters",
+ "Base/Label/NameLabel": "Notice",
+ "Base/TextCount": "(<color=\"#ff0060\">201</color>/200 characters)",
+ "Base/Title/SubTitleText": "- 連絡ボード -",
+ "Base/Title/TitleText": "Notice Board"
 }

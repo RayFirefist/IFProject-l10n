@@ -1,6 +1,6 @@
 {
- "Base/Button/Button/Button2": "閉じる",
+ "Base/Button/Button/Button2": "Close",
  "Base/InnerBase/Details/Base/CharacterVoice/LabelText": "CV",
- "Base/Title/SubTitleText": "- CHARACTER INTRODUCTION -",
- "Base/Title/TitleText": "キャラクター紹介"
+ "Base/Title/SubTitleText": "- キャラクター紹介 -",
+ "Base/Title/TitleText": "Character Profile"
 }

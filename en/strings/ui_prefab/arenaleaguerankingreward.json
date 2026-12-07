@@ -1,8 +1,8 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/Info_01": "獲得した報酬はプレゼントボックスに送られます。",
- "Window/Tabs/Tab1/Text": "一部トーナメント報酬",
- "Window/Tabs/Tab2/Text": "二部トーナメント報酬",
+ "Window/Button/Text": "Close",
+ "Window/Info_01": "Rewards you earned will be sent to the Present Box.",
+ "Window/Tabs/Tab1/Text": "First Division Tournament Rewards",
+ "Window/Tabs/Tab2/Text": "Second Division Tournament Rewards",
  "Window/Title/DecorationText": "- RANKING REWARDS -",
- "Window/Title/TitleText": "ランキング報酬一覧"
+ "Window/Title/TitleText": "Ranking Reward List"
 }

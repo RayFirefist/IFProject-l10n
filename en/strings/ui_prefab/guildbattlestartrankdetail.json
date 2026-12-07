@@ -1,13 +1,13 @@
 {
- "Window/BottomWarning": "スタートランクを指定すると、イベント中のすべてのボスの\n初期ランクは、指定したランクからスタートします。",
- "Window/Button/Text": "閉じる",
- "Window/InnerBase/Info00": "スタートランクを指定することで、イベント開始時の\r\n各ボスの初期ランクを操作することができます。\r\n",
- "Window/InnerBase/Info01": "・ボスの初期ランクが<color=#ff0060>1</color>から始まります。\r\n",
- "Window/InnerBase/Info02": "・ボスの初期ランクが<color=#ff0060>60</color>から始まります。\r",
- "Window/InnerBase/Info03": "・ボスの初期ランクが<color=#ff0060>120</color>から始まります。\r",
- "Window/InnerBase/Title01/Text": "スタートランク１\r",
- "Window/InnerBase/Title02/Text": "スタートランク60",
- "Window/InnerBase/Title03/Text": "スタートランク120",
+ "Window/BottomWarning": "When you set a start rank, all bosses in the event\nstart from the specified rank.",
+ "Window/Button/Text": "Close",
+ "Window/InnerBase/Info00": "By setting the start rank, you can control each boss's\ninitial rank at the start of the event.\n",
+ "Window/InnerBase/Info01": "・Bosses' initial rank starts at <color=#ff0060>1</color>.\n",
+ "Window/InnerBase/Info02": "・Bosses' initial rank starts at <color=#ff0060>60</color>.",
+ "Window/InnerBase/Info03": "・Bosses' initial rank starts at <color=#ff0060>120</color>.",
+ "Window/InnerBase/Title01/Text": "Start Rank 1",
+ "Window/InnerBase/Title02/Text": "Start Rank 60",
+ "Window/InnerBase/Title03/Text": "Start Rank 120",
  "Window/Title/DecorationText": "-STARTRANK DETAILS -",
- "Window/Title/TitleText": "組織頂上決戦 スタートランク詳細"
+ "Window/Title/TitleText": "Organization Summit Battle Start Rank Details"
 }

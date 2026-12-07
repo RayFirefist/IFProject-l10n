@@ -1,7 +1,7 @@
 {
- "Base/BottomWarning/Text": "ゲコ太石はプレゼントボックスへ送られます",
- "Base/CloseButton/Button": "閉じる",
- "Base/Text": "以下の目標をクリアし、報酬を獲得しました！",
- "Base/Title/SubTitleText": "- RESULT -",
- "Base/Title/TitleText": "目標クリア結果"
+ "Base/BottomWarning/Text": "Gekota Stones will be sent to the Present Box",
+ "Base/CloseButton/Button": "Close",
+ "Base/Text": "You cleared the following goals and earned rewards!",
+ "Base/Title/SubTitleText": "- 目標クリア結果 -",
+ "Base/Title/TitleText": "Goal Clear Result"
 }

@@ -1,6 +1,6 @@
 {
- "Window/Button/Text": "閉じる",
- "Window/TicketDetailButton/Text": "交換キャラ詳細",
+ "Window/Button/Text": "Close",
+ "Window/TicketDetailButton/Text": "Exchange Character Details",
  "Window/Title/DecorationText": "- BONUS DETAILS -",
- "Window/Title/TitleText": "おまけ詳細"
+ "Window/Title/TitleText": "Bonus Details"
 }

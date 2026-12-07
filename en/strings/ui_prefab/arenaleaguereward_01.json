@@ -1,8 +1,8 @@
 {
- "Base/CloseBtn/Button3": "閉じる",
- "Base/Day/Text": "✕✕日目（✕✕回目）",
- "Base/HelpMessage/Text": "ゲコ太石はプレゼントボックスに送られます",
- "Base/InnerBase/Text": "ダイヤモンド００報酬【００勝】",
- "Base/Title/SubTitleText": "- BATTLE REWARD -",
- "Base/Title/TitleText": "バトル報酬"
+ "Base/CloseBtn/Button3": "Close",
+ "Base/Day/Text": "Day ✕✕ (Time ✕✕)",
+ "Base/HelpMessage/Text": "Gekota Stones will be sent to the Present Box",
+ "Base/InnerBase/Text": "Diamond 00 Reward [00 Wins]",
+ "Base/Title/SubTitleText": "- バトル報酬 -",
+ "Base/Title/TitleText": "Battle Reward"
 }

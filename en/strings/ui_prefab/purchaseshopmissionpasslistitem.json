@@ -1,12 +1,12 @@
 {
- "Base/BuyButton/Label": "購入する\n",
- "Base/Countdown": "再購入可能まで残り<color=#FF0060>１日</color>",
- "Base/DetailButton/Text": "詳細",
- "Base/EffectDays": "効果期間 XX日分",
- "Base/ItemCost/Label": "値段:",
- "Base/LimitedLabel/Text": "残り1回",
+ "Base/BuyButton/Label": "Buy\n",
+ "Base/Countdown": "<color=#FF0060>1 day</color> until you can buy again",
+ "Base/DetailButton/Text": "Details",
+ "Base/EffectDays": "Effect period: XX days",
+ "Base/ItemCost/Label": "Price:",
+ "Base/LimitedLabel/Text": "1 left",
  "Base/LimitedTime/Text": "<color=#FF0060>0000/00/00 00:00</color>",
- "Base/LimitedTime/Text2": "購入期限：",
- "Base/Title/ItemLeft": "<color=#FF0060>１回限定</color>",
- "Base/Title/ItemName": "デイリーボーナスミッションパスA"
+ "Base/LimitedTime/Text2": "Purchase deadline:",
+ "Base/Title/ItemLeft": "<color=#FF0060>Once only</color>",
+ "Base/Title/ItemName": "Daily Bonus Mission Pass A"
 }

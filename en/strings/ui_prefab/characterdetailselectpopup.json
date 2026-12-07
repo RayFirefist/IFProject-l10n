@@ -1,6 +1,6 @@
 {
- "Base/Buttons/Button2/Button2": "キャラ詳細",
- "Base/Buttons/Button3/Button3": "キャラ強化",
- "Base/Title/SubTitleText": "- INFORMATION -",
- "Base/Title/TitleText": "インフォメーション"
+ "Base/Buttons/Button2/Button2": "Character Details",
+ "Base/Buttons/Button3/Button3": "Power Up Character",
+ "Base/Title/SubTitleText": "- インフォメーション -",
+ "Base/Title/TitleText": "Information"
 }

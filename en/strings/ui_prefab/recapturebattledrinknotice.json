@@ -1,8 +1,8 @@
 {
- "Base/Button/Button/Button": "閉じる",
- "Base/InnerBase/RankNum/Text": "自販機ランク",
- "Base/InnerBase/Text": "『全体奪還報酬』の自販機ランクが上がりました！",
- "Base/Title/SubTitleText": "- RANK UP NOTICE -",
- "Base/Title/TitleText": "全体奪還報酬の確認",
- "Base/WarningText/Text": "『全体奪還報酬』の自販機ランクはイベント終了後に反映されます"
+ "Base/Button/Button/Button": "Close",
+ "Base/InnerBase/RankNum/Text": "Vending Machine Rank",
+ "Base/InnerBase/Text": "The vending machine rank for the 'Overall Recapture Reward' went up!",
+ "Base/Title/SubTitleText": "- 全体奪還報酬の確認 -",
+ "Base/Title/TitleText": "Check Overall Recapture Reward",
+ "Base/WarningText/Text": "The vending machine rank for the 'Overall Recapture Reward' will be applied after the event ends"
 }

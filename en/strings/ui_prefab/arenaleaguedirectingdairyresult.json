@@ -1,6 +1,6 @@
 {
- "Left/ClassNum": "（＋ー100）",
- "Left/ClassText": "クラス値",
- "Title": "ｎ日目　対戦結果（X回目）",
- "White_Button/Button2": "対戦詳細"
+ "Left/ClassNum": "(+/-100)",
+ "Left/ClassText": "Class Value",
+ "Title": "Day n  Match Result (Time X)",
+ "White_Button/Button2": "Match Details"
 }

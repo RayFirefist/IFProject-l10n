@@ -1,5 +1,5 @@
 {
- "Base/CloseButton/Button": "閉じる",
- "Base/Title/SubTitleText": "- PRIZE DETAILS -",
- "Base/Title/TitleText": "景品一覧"
+ "Base/CloseButton/Button": "Close",
+ "Base/Title/SubTitleText": "- 景品一覧 -",
+ "Base/Title/TitleText": "Prize List"
 }

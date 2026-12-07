@@ -1,8 +1,8 @@
 {
- "Base/Buttons/InformationButton/Text": "お知らせ",
- "Base/Buttons/RewardButton/Text": "レベル報酬",
- "Base/Buttons/SettingButton/Text": "設定",
+ "Base/Buttons/InformationButton/Text": "Notices",
+ "Base/Buttons/RewardButton/Text": "Level Rewards",
+ "Base/Buttons/SettingButton/Text": "Settings",
  "Base/EXPMenberNum/EXP/Next": "Next",
- "Base/EXPMenberNum/MemberNum": "99/99人",
- "Base/Name/GuildName": "組織名４５６７８９０"
+ "Base/EXPMenberNum/MemberNum": "99/99 members",
+ "Base/Name/GuildName": "Organization Name 4567890"
 }

@@ -1,11 +1,11 @@
 {
- "Btn/Blank/Text": "対戦者をマッチング中です",
- "Btn/PlayerInfo/ClassPoint/Text": "クラス値",
- "Btn/PlayerInfo/Name/PlayerName": "プレイヤー名",
+ "Btn/Blank/Text": "Matching with an opponent",
+ "Btn/PlayerInfo/ClassPoint/Text": "Class Value",
+ "Btn/PlayerInfo/Name/PlayerName": "Player Name",
  "Btn/PlayerInfo/Ranking/LowRank": "9999999i",
- "Btn/PlayerInfo/Status/Status": "2回戦突破",
- "Btn/PlayerInfo/Status/Text": "状況",
- "Btn/PlayerInfo/WinLose/Status": "○勝○敗",
- "Btn/PlayerInfo/WinLose/Text": "勝敗",
- "Btn/PlayerInfo/WinPoint/Text": "デイリーバトルポイント"
+ "Btn/PlayerInfo/Status/Status": "Clear Round 2",
+ "Btn/PlayerInfo/Status/Text": "Status",
+ "Btn/PlayerInfo/WinLose/Status": "○ Wins ○ Losses",
+ "Btn/PlayerInfo/WinLose/Text": "Win/Loss",
+ "Btn/PlayerInfo/WinPoint/Text": "Daily Battle Points"
 }
