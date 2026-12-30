@@ -1,6 +1,6 @@
 {
- "Base/BottomBox/BossTicketNum/HaveLabel": "Owned",
- "Base/BottomBox/TicketNum/HaveLabel": "Owned",
+ "Base/BottomBox/BossTicketNum/HaveLabel": "Have",
+ "Base/BottomBox/TicketNum/HaveLabel": "Have",
  "Base/CancelBtn/Label": "Cancel",
  "Base/ConfirmBtn/Label": "OK",
  "Base/SubText": "Consume Quest Clear Tickets and Boss Tickets\r\nto clear the quest 99 times.",

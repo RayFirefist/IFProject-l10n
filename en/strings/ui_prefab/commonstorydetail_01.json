@@ -6,7 +6,7 @@
  "Base/PlaySelect/BossTicket/BossPlayCount/Text": "Clears Available",
  "Base/PlaySelect/BossTicket/CancelButton/Text": "Cancel",
  "Base/PlaySelect/BossTicket/EventBossPlayButton/Text": "Prepare Challenge",
- "Base/PlaySelect/BossTicket/Label/LabelRight/Text": "Owned",
+ "Base/PlaySelect/BossTicket/Label/LabelRight/Text": "Have",
  "Base/PlaySelect/Dungeon/CancelButton/Text": "Cancel",
  "Base/PlaySelect/Dungeon/Floor/Text": "Unlocked by clearing Floor 1",
  "Base/PlaySelect/Dungeon/StaminaUseButton/Text": "Prepare Challenge",
