@@ -602,7 +602,7 @@
   "1": "Continue"
  },
  "event_limitbreak_state": {
-  "1": "Not Obtained",
+  "1": "Not yet",
   "2": "Obtainable",
   "3": "Obtained"
  },
